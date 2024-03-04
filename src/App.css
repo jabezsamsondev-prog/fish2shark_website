@@ -1,38 +1,101 @@
-.App {
-  text-align: center;
+/* Font Imports */
+
+@font-face {
+  font-family: "Relevance-Light";
+  src: url("./fonts/Relevance/Relevance-Light.ttf");
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+@font-face {
+  font-family: "Relevance-Regular";
+  src: url("./fonts/Relevance/Relevance-Regular.ttf");
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+@font-face {
+  font-family: "Relevance-Medium";
+  src: url("./fonts/Relevance/Relevance-Medium.ttf");
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+@font-face {
+  font-family: "Relevance-SemiBold";
+  src: url("./fonts/Relevance/Relevance-SemiBold.ttf");
 }
 
-.App-link {
-  color: #61dafb;
+@font-face {
+  font-family: "Relevance-Bold";
+  src: url("./fonts/Relevance/Relevance-Bold.ttf");
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+@font-face {
+  font-family: "Relevance-ExtraBold";
+  src: url("./fonts/Relevance/Relevance-ExtraBold.ttf");
+}
+
+/* End of Font Imports */
+
+/* Root */
+
+:root {
+  /* Fonts */
+  --light: "Relevance-Light";
+  --regular: "Relevance-Regular";
+  --medium: "Relevance-Medium";
+  --semibold: "Relevance-SemiBold";
+  --bold: "Relevance-Bold";
+  --extrabold: "Relevance-ExtraBold";
+  /* Font Size */
+  --font-10: 1rem;
+  --font-12: 1.2rem;
+  --font-14: 1.4rem;
+  --font-16: 1.6rem;
+  --font-18: 1.8rem;
+  --font-20: 2rem;
+  --font-22: 2.2rem;
+  --font-24: 2.4rem;
+}
+
+/* End of Root */
+
+/* Reset Styles */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Relevance-Regular", sans-serif;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+p {
+  font-size: var(--font-14);
+}
+
+a {
+  text-decoration: none !important;
+}
+
+/* Custom Scrollbar */
+
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #888;
 }

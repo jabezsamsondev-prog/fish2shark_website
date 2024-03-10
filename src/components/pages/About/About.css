@@ -1,0 +1,38 @@
+/***** ABOUT *****/
+
+section.about-wrapper .abt-header {
+  margin-bottom: 1rem;
+}
+
+section.about-wrapper .abt-body {
+  margin: 5.5rem 0 0;
+}
+
+section.about-wrapper .abt-body p,
+section.about-wrapper p {
+  font-family: var(--medium);
+  font-size: var(--font-16);
+  color: var(--black-21);
+  line-height: 1.75;
+  padding: 0 0 1.5rem 0;
+  margin: 0;
+}
+
+section.about-wrapper .abt-body p:last-of-type {
+  padding-bottom: 0;
+}
+
+section.about-wrapper .abt-img-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+section.about-wrapper .abt-img-right img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/***** END OF ABOUT *****/

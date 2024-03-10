@@ -1,0 +1,165 @@
+/***** SERVICES *****/
+
+section.services-wrapper p {
+  font-family: var(--medium);
+  font-size: 1.7rem;
+  margin: 5rem 0 3rem;
+  line-height: 1.75;
+}
+
+section.services-wrapper .services-list-wrap {
+  padding: 4rem 0;
+}
+
+section.services-wrapper .services-list-wrap .serv-list-item {
+  position: relative;
+  padding: 1.75rem;
+  border-radius: 16px;
+  background: var(--light-fa);
+  height: calc(100% - 2.5rem);
+  min-height: 30rem;
+  margin-bottom: 3rem;
+  transition: 0.18s ease;
+  border: none;
+}
+
+section.services-wrapper .services-list-wrap .serv-list-item:hover {
+  background: #ffdede;
+  border-color: transparent;
+}
+
+section.services-wrapper .services-list-wrap .serv-list-head {
+  padding: 0;
+}
+section.services-wrapper .services-list-wrap .serv-list-head .serv-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.6rem;
+  height: 3.6rem;
+  min-width: 3.6rem;
+  min-height: 3.6rem;
+  max-width: 3.6rem;
+  max-height: 3.6rem;
+  border-radius: 50%;
+  position: absolute;
+  top: -1.15rem;
+  right: 1.25rem;
+  transform: translateX(-50%);
+  background: rgba(241, 11, 11, 0.75);
+  outline: 5px solid var(--white);
+  padding: 0.5rem;
+  transition: 0.2s ease;
+}
+
+section.services-wrapper .services-list-wrap .serv-list-item:hover .serv-icon {
+  top: -2rem;
+}
+
+section.services-wrapper .services-list-wrap .serv-list-item .serv-icon i {
+  color: var(--white);
+  font-size: var(--font-22);
+  margin: 0;
+}
+
+section.services-wrapper .services-list-wrap .serv-list-head h3 {
+  font-family: var(--bold);
+  font-size: var(--font-20);
+  color: var(--primary-red);
+  margin: 0 0 0.75rem 0;
+  letter-spacing: -0.05rem;
+  transition: 0.2s ease;
+}
+
+section.services-wrapper .services-list-wrap .serv-list-item:hover h3 {
+  color: var(--black-21);
+}
+
+section.services-wrapper .services-list-wrap .serv-list-head h4 {
+  font-family: var(--medium);
+  font-size: var(--font-14);
+  color: var(--black-61);
+  margin: 0;
+  line-height: 1.45;
+}
+
+section.services-wrapper .services-list-wrap .serv-list-item:hover h4 {
+  color: var(--black);
+}
+
+section.services-wrapper .services-list-wrap .serv-list-head h6 {
+  font-family: var(--medium);
+  font-size: var(--font-12);
+  color: var(--black-75);
+  letter-spacing: 1px;
+}
+
+section.services-wrapper .services-list-wrap .serv-list-head h6 span {
+  display: block;
+  font-family: var(--bold);
+  font-size: var(--font-20);
+  color: var(--primary-red);
+  margin: 0.5rem 0;
+  letter-spacing: normal;
+}
+
+section.services-wrapper
+  .services-list-wrap
+  .serv-list-item
+  .serv-list-content {
+  padding: 0;
+  border-radius: 8px;
+  margin: 1.5rem 0 0;
+}
+
+section.services-wrapper
+  .services-list-wrap
+  .serv-list-item
+  .serv-list-content
+  .sr-rt-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background: var(--white);
+  border-radius: 8px;
+  margin: 0.75rem 0;
+}
+
+section.services-wrapper
+  .services-list-wrap
+  .serv-list-item
+  .serv-list-content
+  .sr-rt-item
+  h5 {
+  font-family: var(--semibold);
+  font-size: var(--font-14);
+  color: var(--black-21);
+  margin: 0;
+  letter-spacing: -0.02rem;
+}
+
+section.services-wrapper
+  .services-list-wrap
+  .serv-list-item
+  .serv-list-content
+  .sr-rt-item
+  h4 {
+  font-family: var(--bold);
+  font-size: var(--font-16);
+  color: var(--primary-red);
+  margin: 0;
+}
+
+section.services-wrapper
+  .services-list-wrap
+  .serv-list-item
+  .serv-list-content
+  .sr-rt-item
+  h4
+  a {
+  font-family: var(--bold);
+  color: var(--bs-blue);
+}
+
+/***** END OF SERVICES *****/

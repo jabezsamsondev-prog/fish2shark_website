@@ -159,7 +159,7 @@ section.common-wrapper .common-header {
 
 section.common-wrapper h2 {
   position: relative;
-  font-family: var(--semibold);
+  font-family: var(--bold);
   font-size: 5rem;
   letter-spacing: -0.05rem;
   text-transform: uppercase;

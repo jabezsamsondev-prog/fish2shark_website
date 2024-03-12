@@ -35,17 +35,23 @@ section.about-wrapper .abt-img-left {
 section.about-wrapper .abt-img-left::before {
   content: "";
   position: absolute;
-  top: 3rem;
-  left: -4.5rem;
+  top: -4.5rem;
+  right: 3rem;
+  z-index: 1;
   background: var(--primary-red);
-  width: 10rem;
-  height: 0.75rem;
+  width: 0.75rem;
+  height: 10rem;
 }
 
 section.about-wrapper .abt-img-left img {
   max-width: 100%;
   max-height: 100%;
-  border-radius: 4px;
+  transform: scale(1);
+  transition: 350ms ease transform;
+}
+
+section.about-wrapper .abt-img-left:hover img {
+  transform: scale(1.02);
 }
 
 /***** END OF ABOUT *****/

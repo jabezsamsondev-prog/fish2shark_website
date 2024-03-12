@@ -5,7 +5,7 @@ function FloatingMenu() {
     <section className="floating-menu">
       <ul>
         <a
-          href="https://wa.me/+15198682699"
+          href="https://wa.me/+15488883355"
           target="_blank"
           rel="noreferrer noopener"
         >

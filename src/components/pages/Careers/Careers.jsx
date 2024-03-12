@@ -13,7 +13,7 @@ import careersImg from "../../../images/carr.jpg";
 function Careers() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `Careers - Fish2Shark - Ontorio's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
+    document.title = `Careers - Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
   }, []);
   const careersList = [
     {
@@ -39,9 +39,9 @@ function Careers() {
         <div className="careers-header">
           <Row>
             <Col sm="12" lg="6" md="6">
-              <h6>The perfect start for your career</h6>
+              <h6>The perfect start to your career</h6>
               <h4>
-                Start your <span>career</span> with us
+                Get <span>Paid Internships</span> to kickstart your <span>career</span>
               </h4>
               <h5>
                 North America's Favourite Marketing and Advertising Agency

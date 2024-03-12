@@ -20,12 +20,12 @@ section.careers-wrapper .intern-banner {
 section.careers-wrapper .intern-banner::before {
   content: "";
   position: absolute;
-  top: 3rem;
-  left: -4.5rem;
+  top: -4.5rem;
+  right: 3rem;
   z-index: 1;
   background: var(--primary-red);
-  width: 10rem;
-  height: 0.75rem;
+  width: 0.75rem;
+  height: 10rem;
 }
 
 section.careers-wrapper .intern-banner img {
@@ -35,11 +35,17 @@ section.careers-wrapper .intern-banner img {
   width: 100%;
   max-width: 100%;
   object-fit: contain;
+  transform: scale(1);
+  transition: 350ms ease transform;
+}
+
+section.careers-wrapper .intern-banner:hover img {
+  transform: scale(1.02);
 }
 
 section.careers-wrapper .careers-header h4 {
   font-family: var(--extrabold);
-  font-size: 5.5rem;
+  font-size: 5rem;
   color: var(--black-21);
   letter-spacing: normal;
   line-height: 1.25;

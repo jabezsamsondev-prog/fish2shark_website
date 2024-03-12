@@ -1,4 +1,93 @@
 /***** CONTACT US *****/
+
+section.contact-wrapper .common-header.contact-header h6 {
+  margin-left: 0.25rem;
+}
+
+section.contact-wrapper .contact-info-item-wrap {
+  margin: 6rem 0 2rem;
+  max-width: 95%;
+}
+
+section.contact-wrapper .contact-info-item-wrap .contact-info-item {
+  background: var(--light-fa);
+  margin-bottom: 2rem;
+  padding: 2.5rem;
+  height: calc(100% - 2rem);
+  transition: 0.19s ease;
+  border-left: 4px solid transparent;
+  border-radius: 4px;
+}
+
+section.contact-wrapper .contact-info-item-wrap .contact-info-item:hover {
+  background: var(--white);
+  box-shadow: 0 10px 15px 0 rgba(0, 0, 0, 0.1);
+  border-left: 4px solid var(--primary-red);
+}
+
+section.contact-wrapper .contact-info-item-wrap .contact-info-item i {
+  font-size: var(--font-26);
+  color: var(--primary-blue);
+  transition: 0.19s ease;
+}
+
+section.contact-wrapper .contact-info-item-wrap .contact-info-item:hover i {
+  color: var(--primary-red);
+}
+
+section.contact-wrapper .contact-info-item-wrap .contact-info-item h5 {
+  font-family: var(--semibold);
+  font-size: var(--font-14);
+  color: var(--primary-red);
+  margin: 1.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.19rem;
+}
+
+section.contact-wrapper .contact-info-item-wrap .contact-info-item h4 {
+  font-family: var(--bold);
+  font-size: var(--font-18);
+  color: var(--black);
+  margin: 0;
+  line-height: 1.35;
+}
+
+section.contact-wrapper .contact-info-item-wrap .contact-info-item img {
+  width: 2.8rem;
+  max-width: 2.8rem;
+  min-width: 2.8rem;
+}
+
+section.contact-wrapper .contact-right-img {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 2rem 0 4rem;
+  padding: 0;
+}
+
+section.contact-wrapper .contact-right-img::before {
+  content: "";
+  position: absolute;
+  top: 3rem;
+  left: -4.5rem;
+  z-index: 1;
+  background: var(--primary-red);
+  width: 10rem;
+  height: 0.75rem;
+}
+
+section.contact-wrapper .contact-right-img img {
+  width: 100%;
+  max-width: 100%;
+  transform: scale(1);
+  transition: 350ms ease transform;
+}
+
+section.contact-wrapper .contact-right-img:hover img {
+  transform: scale(1.03);
+}
+
 section.contact-wrapper .contact-form-wrap {
   margin: 3rem 0;
   padding: 2rem;
@@ -108,12 +197,16 @@ section.contact-wrapper
   background: var(--white);
 }
 
-section.contact-wrapper .contact-form-wrap form.contact-form .contact-input span {
+section.contact-wrapper
+  .contact-form-wrap
+  form.contact-form
+  .contact-input
+  span {
   display: inline-block;
   font-family: var(--semibold);
   font-size: var(--font-14);
   color: var(--primary-red);
-  margin-top: .25rem;
+  margin-top: 0.25rem;
 }
 
 section.contact-wrapper

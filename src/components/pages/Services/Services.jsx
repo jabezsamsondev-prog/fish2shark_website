@@ -14,7 +14,7 @@ import servicesImg from "../../../images/services.jpg";
 function Services() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `Our Services - Fish2Shark - Ontorio's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
+    document.title = `Our Services - Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
   }, []);
 
   const servicesList = [
@@ -86,11 +86,11 @@ function Services() {
     {
       title: "Sales and Marketing Workshops / Training",
       subtitle:
-        "Sales is the epicenter of a company's success. We can analyze your company's sales and marketing strategies to attain best results. We will train your sales professionals and also the entire marketing team to boost your sales ultimately raising your brand value in the market.",
+        "Sales is the epicenter of any company's success. We can analyze your company's sales reports and marketing strategies to attain best results. We can train your sales professionals and also the entire marketing team to boost your sales ultimately raising your brand value in the market.",
       iconName: "bar-chart-square",
       categories: [
         {
-          type: "Workshop",
+          type: "Workshop / Training",
           price: "CA$ 499",
         },
         {
@@ -141,7 +141,8 @@ function Services() {
     },
     {
       title: "Podcast and Live Radio",
-      subtitle: "Record Podcast Session and Publish",
+      subtitle:
+        "People love to listen to the radio and what better way it is to let your brand heard loud and clear.We can record an ad podcast and publishing it live in local radio stations across North America.",
       iconName: "podcast",
       categories: [
         {
@@ -161,16 +162,12 @@ function Services() {
     {
       title: "Fulfillment Center Facility",
       subtitle:
-        "Planning to sell your products in bulk here in Canada and worrying about a warehouse facility? We got you covered! We offer warehouse facility at a low cost to store your products safe and sound.",
-      iconName: "podcast",
+        "Planning to sell your products in bulk here in Canada and worrying about a warehouse facility? We got you covered! We offer warehouse facility at pocket-friendly prices to store your products safe and sound.",
+      iconName: "buildings",
       categories: [
         {
-          type: "Recording Podcast",
-          price: "CA$ 49 / per session",
-        },
-        {
-          type: "Publising",
-          price: "CA$ 199",
+          type: "Inventory Storage",
+          price: "CA$ 99 / per month",
         },
         {
           type: "For Enquiry",
@@ -179,8 +176,9 @@ function Services() {
       ],
     },
     {
-      title: "Website Development",
-      subtitle: "Building a website for your business",
+      title: "Website Design, Development & Deployment",
+      subtitle:
+        "A website is the index of your digital presence. Let customers know about your business by showcasing them in beautifully designed web pages tailor-made to fit your business needs.",
       iconName: "code-alt",
       categories: [
         {

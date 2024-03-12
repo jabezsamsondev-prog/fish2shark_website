@@ -154,26 +154,24 @@ header.header .right-contact-options .home-contact-btn {
   align-items: center;
   justify-content: center;
   gap: 7px;
-  padding: 0.75rem 1.75rem;
+  padding: 0.5rem 1.5rem;
   outline-color: transparent;
   border: 2px solid var(--black-2e);
   border-radius: 8px;
-  background: none;
+  background: var(--neon);
   transition: 0.2s ease;
   transform: scale(1);
-  text-transform: uppercase;
   min-height: 4rem;
 }
 
 header.header .right-contact-options .home-contact-btn:hover {
   transform: scale(0.95);
-  background: var(--neon);
 }
 
 header.header .right-contact-options .home-contact-btn img {
-  width: 1.8rem;
-  max-width: 1.8rem;
-  min-width: 1.8rem;
+  width: 2rem;
+  max-width: 2rem;
+  min-width: 2rem;
 }
 /* End of Header */
 
@@ -513,14 +511,14 @@ footer.footer ul.footer-links-info-wrap li a {
   align-items: center;
   font-family: var(--semibold);
   font-size: var(--font-16);
-  color: var(--black-75);
+  color: var(--black-21);
   padding: 0.75rem 0;
   transition: 0.18s ease;
   letter-spacing: -0.02rem;
 }
 
 footer.footer ul.footer-links-info-wrap li a:hover {
-  color: var(--black);
+  color: var(--primary-red);
 }
 
 footer.footer ul.footer-links-info-wrap li i {

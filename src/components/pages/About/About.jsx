@@ -13,7 +13,7 @@ import aboutImg from "../../../images/about.jpg";
 function About() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `About Us - Fish2Shark - Ontorio's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
+    document.title = `About Us - Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
   }, []);
   return (
     <section className="about-wrapper common-wrapper">
@@ -53,28 +53,28 @@ function About() {
                 We came up with the name denoting our ability to transform a
                 company which is initially a fish in the market to becoming a
                 shark, outlasting all competition with smart planning and
-                strategies.
+                strategies. We offer customized solutions which differ from
+                business to business and our market research helps us to find
+                the best strategy/plan there is which suits your business need
+                to the fullest.
               </p>
               <p>
-                We offer customized solutions which differ from business to
-                business and our market research helps us to find the best
-                strategy/plan there is which suits your business need to the
-                fullest. We have a data-driven approach to target the right
-                audience in Ontario Province. Since this Province has proved to
-                be the heart of Canada, our aim is to establish our marketing
-                architecture aligning with the potential audience in this
-                geographical region.
+                We have a data-driven approach to target the right audience in
+                Ontario Province. Since this Province has proved to be the heart
+                of Canada, our aim is to establish our marketing architecture
+                aligning with the potential audience in this geographical
+                region. We have had our fair share of customers who were
+                extremely elated with our service where we offered a customized
+                service to compliment their business needs.
               </p>
               <p>
-                We have had our fair share of customers who were extremely
-                elated with our service where we offered a customized service to
-                compliment their business needs. We have composed many Jingles,
-                Video Shoots, Photo Shoots for various business ranging from
-                food, fashion, medical industries and more. We also offer free
-                consulting to kickstart your business to understand your
-                requirement culminating in precise solutions for your dream
-                business. We have a wide range of marketing solutions to choose
-                from making us the ultimate choice for your marketing needs.
+                We have composed many Jingles, Video Shoots, Photo Shoots for
+                various business ranging from food, fashion, medical industries
+                and more. We also offer free consulting to kickstart your
+                business to understand your requirement culminating in precise
+                solutions for your dream business. We have a wide range of
+                marketing solutions to choose from making us the ultimate choice
+                for your marketing needs.
               </p>
             </Col>
           </Row>

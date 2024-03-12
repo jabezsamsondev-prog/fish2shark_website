@@ -22,6 +22,7 @@ section.services-wrapper .serv-img::before {
   position: absolute;
   top: 3rem;
   left: -4.5rem;
+  z-index: 1;
   background: var(--primary-red);
   width: 10rem;
   height: 0.75rem;
@@ -29,6 +30,12 @@ section.services-wrapper .serv-img::before {
 
 section.services-wrapper .serv-img img {
   max-width: 100%;
+  transform: scale(1);
+  transition: 350ms ease transform;
+}
+
+section.services-wrapper .serv-img:hover img {
+  transform: scale(1.02);
 }
 
 section.services-wrapper .services-list-wrap {
@@ -94,6 +101,7 @@ section.services-wrapper .services-list-wrap .serv-list-head h3 {
   letter-spacing: -0.05rem;
   transition: 0.2s ease;
   max-width: 80%;
+  line-height: 1.35;
 }
 
 section.services-wrapper .services-list-wrap .serv-list-item:hover h3 {

@@ -5,7 +5,6 @@ import { NavLink, Link } from "react-router-dom";
 // Image Imports
 
 import logo from "../../../images/logo.png";
-import whatsappIcon from "../../../images/whatsapp.svg";
 
 // End of Image Imports
 
@@ -100,12 +99,12 @@ function Header() {
                 </button>
               </a>
               <a
-                href="https://wa.me/+15198682699"
+                href="https://wa.me/+15488883355"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <button className="home-contact-btn">
-                  <img src={whatsappIcon} alt="WhatsApp" />
+                  <box-icon type="logo" name="whatsapp" fill="#000"></box-icon>
                   WhatsApp
                 </button>
               </a>

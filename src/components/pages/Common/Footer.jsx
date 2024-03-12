@@ -38,7 +38,7 @@ function Footer({ toggle }) {
               <li>
                 <i class="bx bxs-map-pin"></i>
                 <h6>
-                  909,99, Pond Mills Road, London, <br /> Ontario, Canada N5Z0B4
+                  99, Pond Mills Road, London, <br /> Ontario, Canada N5Z 0B4
                 </h6>
               </li>
             </ul>
@@ -86,13 +86,13 @@ function Footer({ toggle }) {
                 </h6>
               </li>
             </ul>
-            <div className="connect-input">
+            {/* <div className="connect-input">
               <h4>CONNECT WITH US</h4>
               <div className="connect-inp">
                 <input type="text" placeholder="Enter Email Address" />
                 <button className="footer-connect-btn">Connect</button>
               </div>
-            </div>
+            </div> */}
             <ul className="footer-social-links">
               <li>
                 <i class="bx bxl-facebook-circle"></i>

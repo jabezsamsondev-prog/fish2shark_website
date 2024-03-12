@@ -18,7 +18,7 @@ import consulting from "../../../images/consulting.gif";
 function Home() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `Fish2Shark - Ontorio's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
+    document.title = `Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
   }, []);
 
   const services = [
@@ -62,7 +62,7 @@ function Home() {
       desc: `We have experienced professional sales people to take your brand
       to the masses. They will do your job while you sit back and
       relax reaping the benefits of our campaign making your
-      experience hassle-free.`,
+      experience a walk in the park.`,
     },
     {
       title: "Personalized Solutions",
@@ -75,7 +75,7 @@ function Home() {
     {
       title: "Customer-Centric Approach",
       imgURL: wcu_customer,
-      desc: `We always adhere to a customer-centric approach in which we understand your requirement and propose our solutions accordingly for the best experience possible.`,
+      desc: `We always adhere to a customer-centric approach in which we understand your requirement, plan and strategize with personalized inputs and propose our solutions accordingly for the best experience possible.`,
     },
   ];
 
@@ -93,7 +93,7 @@ function Home() {
                 </h1>
                 <h6>
                   Fish2Shark is the only end-to-end advertising and marketing
-                  solution you will ever need to grow your business in North
+                  solution you will ever need to grow your business across North
                   America.
                 </h6>
                 <div className="hero-cta-wrap">
@@ -187,39 +187,55 @@ function Home() {
         </div>
       </section>
       {/* Why Choose Us */}
-      <section className="why-choose-us-wrap section-wrapper">
+      <section className="why-choose-us-wrap section-wrapper common-wrapper">
         <div className="container">
-          <h2>
-            Why <span>Fish2Shark?</span>
-          </h2>
-          <p>
-            We at Fish2Shark are focused to provide the best service out there
-            with personalized marketing solutions along with free consulting and
-            long-term support. We stand apart from the market in offering you a
-            complete package of service ranging from adveristing and marketing
-            plans, strategy, design, content creation, videography and
-            photography without injuring your pockets making us the ultimate marketing
-            solution for your dream business in North America.
-          </p>
-          <div className="wcu-item-wrap">
-            <Row>
-              {wcu.map((item) => {
-                return (
-                  <Col sm="12" lg="3" md="6">
-                    <div className="wcu-item">
-                      <div className="wcu-img">
-                        <img src={item.imgURL} alt="Affordable" />
-                      </div>
-                      <h5>{item.title}</h5>
-                      <div className="wcu-back">
-                        <h6>{item.desc}</h6>
-                      </div>
-                    </div>
-                  </Col>
-                );
-              })}
-            </Row>
-          </div>
+          <Row>
+            <Col sm="12" lg="6" md="6">
+              <div className="common-header">
+                <h6>Choosing us is a no-brainer</h6>
+                <h2>
+                  Why <span>Fish2Shark?</span>
+                </h2>
+                <p>
+                  We at Fish2Shark are focused to provide the best service out
+                  there with personalized marketing solutions along with free
+                  consulting and long-term support. We stand apart from the
+                  market in offering you a complete package of service ranging
+                  from adveristing and marketing plans, strategy, design,
+                  content creation, videography and photography without injuring
+                  your pockets making us the ultimate marketing solution for
+                  your dream business in North America.
+                </p>
+              </div>
+              <Link to="/services" className="d-inline-block">
+                <button className="section-btn">
+                  View our services
+                  <i class="bx bxs-right-arrow-alt"></i>
+                </button>
+              </Link>
+            </Col>
+            <Col sm="12" lg="6" md="6">
+              <div className="wcu-item-wrap">
+                <Row>
+                  {wcu.map((item) => {
+                    return (
+                      <Col sm="12" lg="6" md="6">
+                        <div className="wcu-item">
+                          <div className="wcu-img">
+                            <img src={item.imgURL} alt="Affordable" />
+                          </div>
+                          <h5>{item.title}</h5>
+                          <div className="wcu-back">
+                            <p>{item.desc}</p>
+                          </div>
+                        </div>
+                      </Col>
+                    );
+                  })}
+                </Row>
+              </div>
+            </Col>
+          </Row>
         </div>
       </section>
       {/* About */}

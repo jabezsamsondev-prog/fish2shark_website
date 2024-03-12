@@ -5,6 +5,7 @@ import { NavLink, Link } from "react-router-dom";
 // Image Imports
 
 import logo from "../../../images/logo.png";
+import whatsappIcon from "../../../images/whatsapp.svg";
 
 // End of Image Imports
 
@@ -28,6 +29,45 @@ function Header() {
 
   return (
     <>
+      <div className="header-top">
+        <div className="container header-content">
+          <h6>Fish2Shark Inc., Ontario, CA</h6>
+          <ul className="header-top-right">
+            <li>
+              <a href="mailto:biz@fish2shark.com" className="header-links">
+                <box-icon
+                  type="solid"
+                  color="#fff"
+                  name="envelope"
+                  size="md"
+                ></box-icon>
+                biz@fish2shark.com
+              </a>
+            </li>
+            <li>
+              <a href="tel:+15488883355" className="header-links">
+                <box-icon
+                  type="solid"
+                  color="#fff"
+                  name="phone-call"
+                  size="md"
+                ></box-icon>
+                +1 (548) 888-3355
+              </a>
+            </li>
+            <li>
+              <Link to="/about" className="header-links">
+                About us
+              </Link>
+            </li>
+            <li>
+              <Link to="/contact" className="header-links">
+                Contact us
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </div>
       <header className={`header ${scrolled ? "scrolled" : ""}`}>
         <div className="container">
           <Link to="/">
@@ -43,18 +83,12 @@ function Header() {
               <NavLink to="/services" className="menu-link">
                 <li>Our Services</li>
               </NavLink>
-              <NavLink to="about" className="menu-link">
-                <li>About Us</li>
-              </NavLink>
               <NavLink to="/careers" className="menu-link">
                 <li>Careers</li>
               </NavLink>
-              <NavLink to="contact" className="menu-link">
-                <li>Contact Us</li>
-              </NavLink>
             </ul>
             <div className="right-contact-options">
-              <a href="tel:+15198682699">
+              <a href="tel:+15488883355">
                 <button className="home-contact-btn">
                   <box-icon
                     type="solid"
@@ -63,6 +97,16 @@ function Header() {
                     size="md"
                   ></box-icon>
                   Call Now
+                </button>
+              </a>
+              <a
+                href="https://wa.me/+15198682699"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <button className="home-contact-btn">
+                  <img src={whatsappIcon} alt="WhatsApp" />
+                  WhatsApp
                 </button>
               </a>
             </div>

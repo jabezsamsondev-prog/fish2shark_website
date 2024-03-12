@@ -1,53 +1,57 @@
-
 import { Toaster } from "react-hot-toast";
 
 export default function AppToaster() {
   return (
     <Toaster
-    position="bottom-center"
-    reverseOrder={false}
-    containerClassName=""
-    containerStyle={{}}
-    toastOptions={{
-      // Define default options
+      position="top-center"
+      reverseOrder={false}
+      containerClassName="custom-toast"
+      containerStyle={{}}
+      toastOptions={{
+        // Define default options
+        top: "3rem",
 
-      // Default options for specific types
-      loading: {
-        theme: {
-          primary: "green",
-          secondary: "black",
+        // Default options for specific types
+        loading: {
+          theme: {
+            primary: "green",
+            secondary: "black",
+          },
+          style: {
+            background: "#fff",
+            color: "#212121",
+            width: "100%",
+          },
         },
-        style: {
-          background: "#363636",
-          color: "#fff",
-          width: "100%",
+        success: {
+          duration: 3000,
+          theme: {
+            primary: "green",
+            secondary: "black",
+          },
+          style: {
+            background: "#fff",
+            color: "teal",
+            width: "100%",
+            fontSize: "16px",
+            fontFamily: "PublicSans-SemiBold",
+          },
         },
-      },
-      success: {
-        duration: 3000,
-        theme: {
-          primary: "green",
-          secondary: "black",
+        error: {
+          duration: 3000,
+          theme: {
+            primary: "green",
+            secondary: "black",
+          },
+          style: {
+            background: "#fff",
+            color: "#f10b0b",
+            width: "100%",
+            fontSize: "16px",
+            fontFamily: "PublicSans-SemiBold",
+          },
         },
-        style: {
-          background: "#363636",
-          color: "#fff",
-          width: "100%",
-        },
-      },
-      error: {
-        duration: 3000,
-        theme: {
-          primary: "green",
-          secondary: "black",
-        },
-        style: {
-          background: "#363636",
-          color: "#fff",
-          width: "100%",
-        },
-      },
-    }}
-  />
-  )
+      }}
+    />
+  );
 }

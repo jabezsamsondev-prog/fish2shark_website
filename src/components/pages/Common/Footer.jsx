@@ -14,7 +14,7 @@ function Footer({ toggle }) {
     <footer className="footer">
       <div className="container">
         <Row>
-          <Col sm="12" lg="3" md="6">
+          <Col sm="12" lg="5" md="5">
             <div className="logo">
               <img src={logo} alt="Logo" />
             </div>
@@ -25,24 +25,11 @@ function Footer({ toggle }) {
                 a plethora of offline marketing solutions for your business.
               </p>
             </div>
-            <ul className="footer-social-links">
-              <li>
-                <i class="bx bxl-facebook-circle"></i>
-              </li>
-              <li>
-                <i class="bx bxl-instagram"></i>
-              </li>
-              <li>
-                <img src={x} alt="X" />
-              </li>
-            </ul>
-          </Col>
-          <Col sm="12" lg="3" md="3">
-            <h4>CONTACT INFO</h4>
+            {/* <h4>CONTACT INFO</h4> */}
             <ul className="footer-contact-info-wrap">
               <li>
                 <i class="bx bx-phone-call"></i>
-                <h6>+1 (519) 868-2699</h6>
+                <h6>+1 (548) 888-3355</h6>
               </li>
               <li>
                 <i class="bx bx-envelope"></i>
@@ -56,7 +43,7 @@ function Footer({ toggle }) {
               </li>
             </ul>
           </Col>
-          <Col sm="12" lg="2" md="3">
+          <Col sm="12" lg="3" md="3">
             <h4>Quick Links</h4>
             <ul className="footer-links-info-wrap">
               <li>
@@ -106,6 +93,17 @@ function Footer({ toggle }) {
                 <button className="footer-connect-btn">Connect</button>
               </div>
             </div>
+            <ul className="footer-social-links">
+              <li>
+                <i class="bx bxl-facebook-circle"></i>
+              </li>
+              <li>
+                <i class="bx bxl-instagram"></i>
+              </li>
+              <li>
+                <img src={x} alt="X" />
+              </li>
+            </ul>
           </Col>
         </Row>
       </div>

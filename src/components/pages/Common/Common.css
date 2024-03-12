@@ -2,17 +2,69 @@
 
 /* Header */
 
+.header-top {
+  display: flex;
+  align-items: center;
+  position: fixed;
+  z-index: 10;
+  width: 100%;
+  padding: 1rem;
+  background: var(--primary-red);
+  min-height: 4rem;
+  max-height: 4rem;
+}
+
+.header-top .header-content {
+  display: flex;
+  align-content: center;
+  justify-content: space-between;
+}
+
+.header-top .header-content ul.header-top-right {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  margin: 0;
+}
+
+.header-top .header-content ul.header-top-right li {
+  border-right: 1px solid var(--white);
+  padding-inline: 2rem;
+}
+
+.header-top .header-content ul.header-top-right li:last-child {
+  border-right: none;
+}
+
+.header-top .header-content a.header-links {
+  font-family: var(--semibold);
+  font-size: var(--font-16);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--white);
+}
+
+.header-top .header-content h6 {
+  font-family: var(--semibold);
+  font-size: var(--font-16);
+  color: var(--white);
+  margin: 0 0 0 1rem;
+  line-height: 1.5;
+}
+
 header.header {
   position: fixed;
+  top: 4rem;
   z-index: 10;
   width: 100%;
   padding: 1.5rem 0;
   transition: 0.1s linear;
+  background: var(--white);
 }
 
 header.header.scrolled {
-  background: var(--white);
-  /* box-shadow: 0 15px 25px 0 rgba(0, 0, 0, 0.1); */
+  box-shadow: 0 5px 10px 5px rgba(0, 0, 0, 0.1);
 }
 
 header.header .container {
@@ -26,12 +78,12 @@ header.header .logo {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 6rem;
-  height: 6rem;
-  min-width: 6rem;
-  max-width: 6rem;
-  min-height: 6rem;
-  max-height: 6rem;
+  width: 6.5rem;
+  height: 6.5rem;
+  min-width: 6.5rem;
+  max-width: 6.5rem;
+  min-height: 6.5rem;
+  max-height: 6.5rem;
 }
 
 header.header .logo img {
@@ -45,45 +97,54 @@ header.header .middle-menu-items {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 30px;
+  gap: 35px;
 }
 
-header.header .middle-menu-items ul.header-menu-items {
+header.header ul.header-menu-items {
   display: flex;
   align-items: center;
-  gap: 35px;
+  gap: 30px;
   list-style-type: none;
   padding: 0;
   margin: 0;
 }
 
-header.header .middle-menu-items ul.header-menu-items a.menu-link.active {
+header.header ul.header-menu-items a.menu-link {
+  line-height: 1;
+}
+
+header.header ul.header-menu-items li {
+  font-family: var(--semibold);
+  font-size: 1.7rem;
+  color: var(--black-2e);
+  padding: 0;
+  border-radius: 4px;
+}
+
+header.header ul.header-menu-items a.menu-link.active {
   position: relative;
   transition: 0.2s ease;
 }
 
-header.header .middle-menu-items ul.header-menu-items a.menu-link.active li {
+header.header ul.header-menu-items a.menu-link.active li {
   font-family: var(--bold);
-  color: var(--black);
+  color: var(--primary-red);
 }
-
-header.header
-  .middle-menu-items
-  ul.header-menu-items
-  a.menu-link.active::before {
+/* 
+header.header ul.header-menu-items a.menu-link.active::before {
   content: "";
   position: absolute;
-  bottom: -0.6rem;
+  bottom: -0.9rem;
   left: 0;
   background: var(--primary-red);
-  width: 2.5rem;
+  width: 100%;
   height: 0.3rem;
-}
+} */
 
-header.header .middle-menu-items ul.header-menu-items li {
-  font-family: var(--medium);
-  font-size: var(--font-16);
-  color: var(--black-2e);
+header.header .right-contact-options {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 header.header .right-contact-options .home-contact-btn {
@@ -93,15 +154,15 @@ header.header .right-contact-options .home-contact-btn {
   align-items: center;
   justify-content: center;
   gap: 7px;
-  padding: 0.75rem 2rem;
+  padding: 0.75rem 1.75rem;
   outline-color: transparent;
   border: 2px solid var(--black-2e);
   border-radius: 8px;
   background: none;
   transition: 0.2s ease;
   transform: scale(1);
-  line-height: 1;
-  letter-spacing: -0.025rem;
+  text-transform: uppercase;
+  min-height: 4rem;
 }
 
 header.header .right-contact-options .home-contact-btn:hover {
@@ -109,6 +170,11 @@ header.header .right-contact-options .home-contact-btn:hover {
   background: var(--neon);
 }
 
+header.header .right-contact-options .home-contact-btn img {
+  width: 1.8rem;
+  max-width: 1.8rem;
+  min-width: 1.8rem;
+}
 /* End of Header */
 
 /* Floating Menu */
@@ -135,33 +201,28 @@ section.floating-menu ul li {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 3.4rem;
-  height: 3.4rem;
-  min-width: 3.4rem;
-  min-height: 3.4rem;
-  max-width: 3.4rem;
-  max-height: 3.4rem;
-  line-height: 3.4rem;
-  background: var(--primary-blue);
-  box-shadow: 0 10px 15px 0 rgba(0, 0, 0, 0.1);
+  width: 4rem;
+  height: 4rem;
+  min-width: 4rem;
+  min-height: 4rem;
+  max-width: 4rem;
+  max-height: 4rem;
+  line-height: 4rem;
+  background: var(--neon);
+  box-shadow: 0 15px 15px 0 rgba(0, 0, 0, 0.1);
   border-radius: 50%;
   cursor: pointer;
-  border: 2px solid var(--white);
+  border: 2px solid var(--black-21);
   transition: 0.19s ease all;
-  opacity: 0.7;
-}
-
-section.floating-menu ul li:hover {
-  opacity: 1;
 }
 
 section.floating-menu ul li:hover::before {
   content: attr(data-content);
   position: absolute;
-  left: 3.5rem;
-  font-family: var(--medium);
-  font-size: var(--font-14);
-  color: var(--white);
+  left: 4rem;
+  font-family: var(--semibold);
+  font-size: var(--font-16);
+  color: var(--black-21);
   padding: 0.25rem 1rem;
   min-width: auto;
   background: inherit;
@@ -171,8 +232,12 @@ section.floating-menu ul li:hover::before {
 }
 
 section.floating-menu ul li i {
-  font-size: var(--font-18);
-  color: #25d366;
+  font-size: var(--font-20);
+  color: var(--black);
+}
+
+section.floating-menu ul li i.bxl-whatsapp {
+  font-size: var(--font-24);
 }
 
 /* End of Floating Menu */
@@ -181,10 +246,10 @@ section.floating-menu ul li i {
 
 section.breadcrumbs-wrapper {
   margin: 0 0 1rem 0;
-  background: rgb(255, 49, 49);
+  background: var(--light-ee);
   padding: 1rem 0;
   position: sticky;
-  top: 9rem;
+  top: calc(9rem + 4rem);
   z-index: 10;
 }
 
@@ -192,6 +257,7 @@ section.breadcrumbs-wrapper .container.bdc h6 {
   display: flex;
   align-items: center;
   gap: 6px;
+  font-size: var(--font-16);
   text-transform: initial;
   letter-spacing: normal;
   margin: 0;
@@ -199,20 +265,20 @@ section.breadcrumbs-wrapper .container.bdc h6 {
 
 section.breadcrumbs-wrapper .container.bdc h6 a {
   font-family: var(--light);
-  color: var(--white);
+  color: var(--black-21);
   line-height: 1;
 }
 
 section.breadcrumbs-wrapper .container.bdc h6 i {
   font-size: var(--font-18);
-  color: var(--white);
+  color: var(--black-21);
   margin-top: 0.2rem;
   line-height: 1;
 }
 
 section.breadcrumbs-wrapper .container.bdc h6 span {
   font-family: var(--semibold);
-  color: var(--white);
+  color: var(--primary-red);
 }
 
 /* End of Breadcrumbs */
@@ -227,8 +293,8 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
   border-radius: 16px;
   background: linear-gradient(
       to right,
-      rgba(20, 29, 54, 0.98) 30%,
-      rgba(0, 36, 137, 0.68)
+      rgba(20, 29, 54, 0.9),
+      rgba(0, 36, 137, 0.5)
     ),
     url("../../../images/bg_consulting.jpg");
   background-size: cover;
@@ -255,7 +321,7 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
 
 .consulting-wrap h4 {
   font-family: var(--extrabold);
-  font-size: var(--font-24);
+  font-size: var(--font-28);
   color: var(--white);
   margin: 1.5rem 0;
   text-transform: uppercase;
@@ -320,12 +386,12 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
   right: 3rem;
   bottom: 3rem;
   cursor: pointer;
-  width: 3.2rem;
-  height: 3.2rem;
-  min-width: 3.2rem;
-  min-height: 3.2rem;
-  max-width: 3.2rem;
-  max-height: 3.2rem;
+  width: 4rem;
+  height: 4rem;
+  min-width: 4rem;
+  min-height: 4rem;
+  max-width: 4rem;
+  max-height: 4rem;
   border: 1px solid var(--white);
   background: var(--primary-blue);
   border-radius: 50%;
@@ -348,7 +414,7 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
 }
 
 .go-to-top i {
-  font-size: var(--font-22);
+  font-size: var(--font-24);
   color: var(--white);
 }
 
@@ -383,16 +449,17 @@ footer.footer .logo img {
 
 footer.footer .logo-text h5 {
   font-family: var(--bold);
-  font-size: var(--font-16);
+  font-size: var(--font-18);
   color: var(--black-2e);
   margin: 1.5rem 0 1rem;
 }
 
 footer.footer .logo-text p {
   font-family: var(--medium);
-  font-size: var(--font-14);
-  color: var(--black-61);
+  font-size: var(--font-16);
+  color: var(--black-21);
   max-width: 90%;
+  line-height: 1.65;
 }
 
 footer.footer h4 {
@@ -430,7 +497,7 @@ footer.footer ul.footer-contact-info-wrap li:hover i {
 
 footer.footer ul.footer-contact-info-wrap li h6 {
   font-family: var(--semibold);
-  font-size: var(--font-14);
+  font-size: var(--font-16);
   color: var(--black-21);
   margin: 0;
   line-height: 1.5;
@@ -445,10 +512,11 @@ footer.footer ul.footer-links-info-wrap li a {
   display: inline-flex;
   align-items: center;
   font-family: var(--semibold);
-  font-size: var(--font-14);
+  font-size: var(--font-16);
   color: var(--black-75);
   padding: 0.75rem 0;
   transition: 0.18s ease;
+  letter-spacing: -0.02rem;
 }
 
 footer.footer ul.footer-links-info-wrap li a:hover {
@@ -475,7 +543,7 @@ footer.footer ul.footer-links-info-wrap li span {
 }
 
 footer.footer ul.footer-links-info-wrap li h6 {
-  font-size: var(--font-14);
+  font-size: var(--font-16);
 }
 
 footer.footer ul.footer-social-links {

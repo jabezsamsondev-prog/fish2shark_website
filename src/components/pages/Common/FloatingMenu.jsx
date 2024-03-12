@@ -13,7 +13,7 @@ function FloatingMenu() {
             <i class="bx bxl-whatsapp"></i>
           </li>
         </a>
-        <a href="tel:+15198682699" rel="noreferrer noopener">
+        <a href="tel:+15488883355" rel="noreferrer noopener">
           <li data-content="Call">
             <i class="bx bxs-phone"></i>
           </li>

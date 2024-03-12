@@ -30,6 +30,16 @@
   src: url("./fonts/PublicSans/PublicSans-ExtraBold.ttf");
 }
 
+@font-face {
+  font-family: "Muli-SemiBold";
+  src: url("./fonts/Muli/Muli-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: "Muli-Bold";
+  src: url("./fonts/Muli/Muli-Bold.ttf");
+}
+
 /* End of Font Imports */
 
 /* Root */
@@ -42,6 +52,8 @@
   --semibold: "PublicSans-SemiBold";
   --bold: "PublicSans-Bold";
   --extrabold: "PublicSans-ExtraBold";
+  --muli-semibold: "Muli-SemiBold";
+  --muli-bold: "Muli-Bold";
   /* Font Size */
   --font-10: 1rem;
   --font-12: 1.2rem;
@@ -114,7 +126,6 @@ html {
 
 ::-webkit-scrollbar-thumb {
   background: #888;
-  border-radius: 10px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
@@ -125,16 +136,9 @@ html {
 
 /* Common Styles */
 
-h4,
-h5,
-h6 {
-  letter-spacing: -0.035rem;
-}
-
 p {
   font-size: var(--font-14);
   line-height: 2.4rem;
-  letter-spacing: -0.035rem;
 }
 
 a {
@@ -146,7 +150,7 @@ section.section-wrapper {
 }
 
 section.common-wrapper {
-  padding: 9rem 0 2rem;
+  padding: calc(9rem + 4rem) 0 2rem;
 }
 
 section.common-wrapper .common-header {
@@ -156,8 +160,9 @@ section.common-wrapper .common-header {
 section.common-wrapper h2 {
   position: relative;
   font-family: var(--semibold);
-  font-size: 4.5rem;
-  letter-spacing: -0.09rem;
+  font-size: 5rem;
+  letter-spacing: -0.05rem;
+  text-transform: uppercase;
 }
 
 section.common-wrapper h2::before {
@@ -176,21 +181,21 @@ section.common-wrapper h2 span {
 }
 
 section.common-wrapper h6 {
-  font-family: var(--medium);
-  font-size: var(--font-14);
-  color: var(--black-75);
+  font-family: var(--semibold);
+  font-size: var(--font-18);
+  color: var(--primary-red);
   text-transform: uppercase;
-  letter-spacing: 2px;
-  margin: 1rem 0;
+  letter-spacing: 0.25rem;
+  margin: 1rem 0 1.5rem;
 }
 
 button.section-btn {
   font-family: var(--semibold);
-  font-size: var(--font-14);
+  font-size: var(--font-16);
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 0.75rem 1.5rem;
+  padding: 0.8rem 2rem;
   border-radius: 8px;
   background: var(--neon);
   border: 2px solid var(--black-21);
@@ -201,12 +206,60 @@ button.section-btn {
 
 button.section-btn i {
   font-size: var(--font-18);
-  margin-top: 0.2rem;
+  margin-top: 0.1rem;
 }
 
 button.section-btn:hover {
   background: var(--black-21);
   color: var(--white);
+}
+
+/* React Select */
+
+.input__select__control {
+  font-family: var(--medium) !important;
+  font-size: var(--font-14) !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  min-height: 4.4rem !important;
+  letter-spacing: -0.01rem !important;
+  border-radius: 5px !important;
+  background: rgba(26, 33, 52, 0.03) !important;
+  border-width: 2px !important;
+  outline-width: 2px !important;
+  border-color: var(--light-e0) !important;
+}
+
+.input__select__control:focus {
+  box-shadow: none !important;
+}
+
+.input__select__control--is-focused {
+  outline-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  background: var(--white) !important;
+}
+
+.input__select__input-container,
+.input__select__placeholder,
+.input__select__single-value {
+  padding-left: 0.5rem !important;
+}
+
+.input__select__placeholder {
+  font-family: var(--medium) !important;
+  color: var(--black-75) !important;
+  letter-spacing: -0.02rem !important;
+}
+
+.input__select__indicator-separator {
+  display: none !important;
+}
+
+/* End of React Select */
+
+.custom-toast {
+  top: 15% !important;
 }
 
 /* End of Common Styles */

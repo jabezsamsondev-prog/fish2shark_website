@@ -1,0 +1,189 @@
+/***** CAREERS  *****/
+
+section.careers-wrapper .careers-header {
+  margin: 4rem 0;
+  padding-right: 2rem;
+}
+
+section.careers-wrapper .intern-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: auto;
+  padding: 0;
+  background: var(--neon);
+  margin: 1rem 4rem;
+  border-radius: 16px;
+}
+
+section.careers-wrapper .intern-banner::before {
+  content: "";
+  position: absolute;
+  top: 3rem;
+  left: -4.5rem;
+  z-index: 1;
+  background: var(--primary-red);
+  width: 10rem;
+  height: 0.75rem;
+}
+
+section.careers-wrapper .intern-banner img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+section.careers-wrapper .careers-header h4 {
+  font-family: var(--extrabold);
+  font-size: 5.5rem;
+  color: var(--black-21);
+  letter-spacing: normal;
+  line-height: 1.25;
+  margin: 2rem 0;
+  text-transform: uppercase;
+}
+
+section.careers-wrapper .careers-header h4 span {
+  font-family: inherit;
+  color: var(--primary-red);
+}
+
+section.careers-wrapper .careers-header h5 {
+  font-family: var(--extrabold);
+  font-size: var(--font-20);
+  color: var(--primary-red);
+  letter-spacing: normal;
+  line-height: 1.25;
+  margin: 1rem 0 2rem;
+}
+
+section.careers-wrapper .careers-header p {
+  font-family: var(--muli-semibold);
+  font-size: var(--font-18);
+  color: var(--black-21);
+  text-transform: initial;
+  letter-spacing: normal;
+  line-height: 1.75;
+  margin: 0;
+}
+
+section.careers-wrapper .careers-header h6 {
+  font-family: var(--semibold);
+  font-size: var(--font-18);
+  color: var(--primary-red);
+  text-transform: uppercase;
+  letter-spacing: 0.25rem;
+  margin: 1rem 0 1.5rem;
+}
+
+section.careers-wrapper .resumes-email {
+  padding: 1.5rem;
+  background: #ffebeb;
+  border-radius: 8px;
+  border: 2px dashed var(--primary-red);
+  margin: 3rem 0 0;
+}
+
+section.careers-wrapper .resumes-email i {
+  font-size: var(--font-30);
+  color: var(--primary-red);
+  margin-top: 0.1rem;
+}
+
+section.careers-wrapper .resumes-email h5 {
+  font-family: var(--muli-semibold);
+  font-size: var(--font-20);
+  color: var(--black-21);
+  margin: 1rem 0;
+  line-height: 1.3;
+}
+
+section.careers-wrapper .resumes-email h5 span {
+  font-family: var(--muli-bold);
+  color: var(--primary-red);
+  margin: 0;
+}
+
+section.careers-wrapper h3 {
+  font-family: var(--bold);
+  font-size: var(--font-20);
+  color: var(--black-21);
+  margin: 2rem 0;
+}
+
+section.careers-wrapper .careers-item-wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 2rem 0;
+}
+
+section.careers-wrapper .careers-item-wrap .carr-item {
+  padding: 1.75rem;
+  background: var(--light-fa);
+  border-radius: 8px;
+  transition: 0.18s ease;
+  margin-bottom: 2rem;
+  flex-basis: 100%;
+  border: 1px solid var(--light-e0);
+}
+
+section.careers-wrapper .careers-item-wrap .carr-item:hover {
+  background: var(--white);
+  box-shadow: 0 10px 15px 0 rgba(0, 0, 0, 0.1);
+  border-color: transparent;
+}
+
+section.careers-wrapper .careers-item-wrap .carr-item h4 {
+  font-family: var(--semibold);
+  font-size: var(--font-18);
+  color: var(--black-61);
+  margin: 0;
+}
+section.careers-wrapper .careers-item-wrap .carr-item:hover h4 {
+  color: var(--black);
+}
+
+section.careers-wrapper .careers-item-wrap .carr-item h6 {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-family: var(--semibold);
+  font-size: var(--font-14);
+  color: var(--primary-red);
+  text-transform: initial;
+  letter-spacing: -0.02rem;
+  margin: 0.75rem 0;
+}
+
+section.careers-wrapper .careers-item-wrap .carr-item h5 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--medium);
+  font-size: var(--font-14);
+  color: var(--black-61);
+  margin: 1.5rem 0 0.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--light-e0);
+}
+
+section.careers-wrapper .careers-item-wrap .carr-item h5 i {
+  font-size: var(--font-20);
+}
+
+section.careers-wrapper .careers-item-wrap .carr-item p {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--semibold);
+  font-size: var(--font-16);
+  color: var(--black-21);
+  margin: 0;
+}
+
+/***** END OF CAREERS  *****/

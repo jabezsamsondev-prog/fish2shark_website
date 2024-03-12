@@ -5,6 +5,12 @@ import Breadcrumbs from "../Common/Breadcrumbs";
 import Consulting from "../Common/Consulting";
 import "./Services.css";
 
+// Image Imports
+
+import servicesImg from "../../../images/services.jpg";
+
+// End of Image Imports
+
 function Services() {
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -13,8 +19,9 @@ function Services() {
 
   const servicesList = [
     {
-      title: "Adveristing Flyers",
-      subtitle: "Design, Direction and Distribution",
+      title: "Adveristing via Flyers",
+      subtitle:
+        "A flyer is the most ancient way of marketing your business but an effective one since your prospect gets a physical copy of your business information which can also potential spread through word of mouth. We design inspiring flyers to showcase your business and we distribute them for you.",
       iconName: "book-content",
       categories: [
         {
@@ -37,7 +44,8 @@ function Services() {
     },
     {
       title: "Content Creation",
-      subtitle: "Scripting, Shooting and Post Production",
+      subtitle: `A brilliant video can get the attention of a
+      potential customer very quickly as psychology suggests. We offer a complete package of product Photography, Marketing Video Creation services involving scripting, direction, shooting and post production.`,
       iconName: "video-recording",
       categories: [
         {
@@ -56,7 +64,9 @@ function Services() {
     },
     {
       title: "Jingle/Song for your business",
-      subtitle: "Composing, Recording, Mixing/Mastering and Publishing",
+      subtitle: `A catchy jingle of any brand tend to reverberate
+      in our ears making an impact. We can compose a fitting Jingle 
+      for your brand your audience will love bringing prominence to your business.`,
       iconName: "music",
       categories: [
         {
@@ -74,8 +84,9 @@ function Services() {
       ],
     },
     {
-      title: "Sales and Marketing Workshops",
-      subtitle: "Event Planning, Execution and Management",
+      title: "Sales and Marketing Workshops / Training",
+      subtitle:
+        "Sales is the epicenter of a company's success. We can analyze your company's sales and marketing strategies to attain best results. We will train your sales professionals and also the entire marketing team to boost your sales ultimately raising your brand value in the market.",
       iconName: "bar-chart-square",
       categories: [
         {
@@ -89,8 +100,9 @@ function Services() {
       ],
     },
     {
-      title: "Lead Generation",
-      subtitle: "Ads to target audience using Data-Driven Approach",
+      title: "Lead Generation using Data",
+      subtitle:
+        "Data of targetted audience are like gold. We possess enormous data of potential clients your business can strategically target. This will make sure your conversion rate becomes more prominent.",
       iconName: "network-chart",
       categories: [
         {
@@ -113,7 +125,8 @@ function Services() {
     },
     {
       title: "Fractional Hiring",
-      subtitle: "Hire a fractional Professional for a day",
+      subtitle:
+        "Worried about building a sales team or not getting the right professional for your marketing needs? Now you can hire a professional as per your wish with a day's cost less than the average salary.",
       iconName: "briefcase",
       categories: [
         {
@@ -132,7 +145,27 @@ function Services() {
       iconName: "podcast",
       categories: [
         {
-          type: "Domain and Hosting",
+          type: "Recording Podcast",
+          price: "CA$ 49 / per session",
+        },
+        {
+          type: "Publising",
+          price: "CA$ 199",
+        },
+        {
+          type: "For Enquiry",
+          price: false,
+        },
+      ],
+    },
+    {
+      title: "Fulfillment Center Facility",
+      subtitle:
+        "Planning to sell your products in bulk here in Canada and worrying about a warehouse facility? We got you covered! We offer warehouse facility at a low cost to store your products safe and sound.",
+      iconName: "podcast",
+      categories: [
+        {
+          type: "Recording Podcast",
           price: "CA$ 49 / per session",
         },
         {
@@ -151,8 +184,8 @@ function Services() {
       iconName: "code-alt",
       categories: [
         {
-          type: "Podcast",
-          price: "CA$ 49 / 2 years",
+          type: "Domain / Hosting",
+          price: "CA$ 199 / 2 years",
         },
         {
           type: "Content / Design / Development",
@@ -171,25 +204,39 @@ function Services() {
   ];
 
   return (
-    <section className="services-wrapper common-wrapper section-wrapper">
+    <section className="services-wrapper common-wrapper">
       <Breadcrumbs name="Services" />
       <div className="container">
         <div className="serv-header common-header">
-          <h6>What we offer</h6>
-          <h2>
-            Our <span>Services</span>
-          </h2>
-          <p>
-            We offer premium customized marketing solutions for your dream
-            business at affordable costs and an hassle-free experience to make
-            your money's worth. We have an entire package of solutions which
-            cater to your business needs making you not worry for anything. Our
-            services are precisely formulated with practical strategies and
-            curation to ace through the competition and stand out in the market.
-            Choose from our variety of services and experience the difference!
-          </p>
+          <Row>
+            <Col sm="12" lg="6" md="6">
+              <h6>What we offer</h6>
+              <h2>
+                Our <span>Services</span>
+              </h2>
+              <p>
+                We offer the best personalized marketing solutions in North
+                America for your dream business at affordable costs to make your
+                money's worth. We have an entire package of solutions which
+                cater to your business needs making you not worry about any
+                phase of your company's advertising journey. Our services are
+                precisely formulated with practical strategies and curation to
+                ace through the competition and stand out in the market. Choose
+                from our variety of services and experience the difference!
+              </p>
+            </Col>
+            <Col
+              sm="12"
+              lg="6"
+              md="6"
+              className="d-flex align-items-center justify-content-center"
+            >
+              <div className="serv-img">
+                <img src={servicesImg} alt="Services" />
+              </div>
+            </Col>
+          </Row>
         </div>
-        <Consulting />
         <div className="services-list-wrap">
           <Row>
             {servicesList.map((item) => {
@@ -226,6 +273,7 @@ function Services() {
             })}
           </Row>
         </div>
+        <Consulting />
       </div>
     </section>
   );

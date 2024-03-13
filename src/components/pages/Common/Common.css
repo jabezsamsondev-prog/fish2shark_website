@@ -138,6 +138,7 @@
 
 .header-top .header-content ul.header-top-right li:last-child {
   border-right: none;
+  padding-right: 0;
 }
 
 .header-top .header-content a.header-links {

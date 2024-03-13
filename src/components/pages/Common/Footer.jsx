@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import { Row, Col } from "reactstrap";
 import { Link } from "react-router-dom";
+import moment from "moment";
+import toast from "react-hot-toast";
 import RequestCallback from "./RequestCallback";
 
 // Image Imports
@@ -10,7 +12,62 @@ import x from "../../../images/x.svg";
 
 // End of Image Imports
 
+const initialValues = {
+  email: "",
+  timestamp: "",
+};
+
 function Footer() {
+  // Initial Values
+
+  const [loading, setLoading] = useState(false);
+  const [values, setValues] = useState(initialValues);
+  const { email, timestamp } = values;
+
+  const handleChange = (event) => {
+    const { target } = event;
+    const { name, value } = target;
+    event.persist();
+
+    setValues({ ...values, [name]: value });
+  };
+
+  const validateEmail = (email) => {
+    const re =
+      /^(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+    return re.test(email);
+  };
+
+  const submitHandler = (e) => {
+    e.preventDefault();
+    if (email === "") {
+      return toast.error("Please give us your email", {
+        id: "email",
+      });
+    } else if (!validateEmail(email)) {
+      return toast.error("Seems like an invalid email", {
+        id: "email",
+      });
+    }
+    const data = new FormData();
+    data.append("Email", data[email]);
+    data.append("Timestamp", data[timestamp]);
+
+    const form = document.getElementById("contact_form_email");
+
+    setLoading(true);
+    fetch(form.action, {
+      method: "POST",
+      body: new FormData(document.getElementById("contact_form_email")),
+    })
+      .then((response) => response.json())
+      .then(async () => {
+        setValues(initialValues);
+        setLoading(false);
+        toast.success(" Thanks for your email! We will contact you shortly!");
+      });
+  };
+
   // Modal
   const [modal, setModal] = useState(false);
 
@@ -21,7 +78,7 @@ function Footer() {
       <footer className="footer">
         <div className="container">
           <Row>
-            <Col sm="12" lg="5" md="5">
+            <Col sm="12" lg="4" md="5">
               <div className="logo">
                 <img src={logo} alt="Logo" />
               </div>
@@ -106,7 +163,7 @@ function Footer() {
                 </li>
               </ul>
             </Col>
-            <Col sm="12" lg="4" md="6">
+            <Col sm="12" lg="5" md="6">
               <h4>FOR INTERNSHIPS</h4>
               <ul className="footer-links-info-wrap">
                 <li>
@@ -120,10 +177,34 @@ function Footer() {
               </ul>
               <div className="connect-input">
                 <h4>CONNECT WITH US</h4>
-                <div className="connect-inp">
-                  <input type="text" placeholder="Enter Email Address" />
-                  <button className="footer-connect-btn">Connect</button>
-                </div>
+                <form
+                  id="contact_form_email"
+                  action="https://sheetdb.io/api/v1/8sidz5qcnzfp0?sheet=email"
+                  name="contact_form_email"
+                  method="POST"
+                  onSubmit={submitHandler}
+                >
+                  <div className="connect-inp">
+                    <input
+                      type="email"
+                      name="email"
+                      id="email"
+                      value={email}
+                      placeholder="Enter Email Address"
+                      onChange={handleChange}
+                    />
+                    <input
+                      hidden
+                      type="text"
+                      value={moment().format("DD-MM-YYYY hh:mm a")}
+                      name="timestamp"
+                      onChange={handleChange}
+                    />
+                    <button className="footer-connect-btn" type="submit">
+                      {loading ? "Connecting..." : "Connect"}
+                    </button>
+                  </div>
+                </form>
               </div>
               <ul className="footer-social-links">
                 <a

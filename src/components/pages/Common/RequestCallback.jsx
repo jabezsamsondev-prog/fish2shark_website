@@ -1,14 +1,15 @@
-import React, { useState } from "react";
+import React, { useState, useRef } from "react";
 import moment from "moment";
 import toast from "react-hot-toast";
+import emailjs from "emailjs-com";
 import { Modal, ModalHeader, ModalBody } from "reactstrap";
 
 function RequestCallback(props) {
   // Initial Values
 
   const initialValues = {
-    full_name: "",
-    phone_number: "",
+    fullname: "",
+    phonenumber: "",
     email: "",
     message: props.message,
     timestamp: "",
@@ -17,7 +18,7 @@ function RequestCallback(props) {
   const [loading, setLoading] = useState(false);
   const [values, setValues] = useState(initialValues);
 
-  const { full_name, phone_number, email, message, timestamp } = values;
+  const { fullname, phonenumber, email, message, timestamp } = values;
 
   const handleChange = (event) => {
     const { target } = event;
@@ -46,12 +47,14 @@ function RequestCallback(props) {
     return re.test(email);
   };
 
+  const form = useRef();
+
   const submitHandler = (e) => {
     e.preventDefault();
-    if (full_name === "") {
+    if (fullname === "") {
       return toast.error("Please let us know your name");
     }
-    if (phone_number === "") {
+    if (phonenumber === "") {
       return toast.error("Please give us your contact number");
     }
     if (email === "") {
@@ -67,8 +70,8 @@ function RequestCallback(props) {
       return toast.error("Please enter your message");
     }
     const data = new FormData();
-    data.append("Name", data[full_name]);
-    data.append("Contact", data[phone_number]);
+    data.append("Name", data[fullname]);
+    data.append("Contact", data[phonenumber]);
     data.append("Email", data[email]);
     data.append("Message", data[message]);
     data.append("Timestamp", data[timestamp]);
@@ -88,6 +91,21 @@ function RequestCallback(props) {
           " We received your message. We will contact you shortly!"
         );
       });
+
+    // Send Email
+    emailjs
+      .sendForm(
+        "service_o2kguex",
+        "template_a9tn4ia",
+        document.getElementById("contact_form"),
+        "wPsroGNxdux6_ofuz"
+      )
+      .then(
+        () => {},
+        (error) => {
+          toast.error("Sorry, try again!", error);
+        }
+      );
   };
 
   return (
@@ -101,6 +119,7 @@ function RequestCallback(props) {
       <ModalBody>
         <div className="contact-form-wrap">
           <form
+            ref={form}
             id="contact_form"
             action="https://sheetdb.io/api/v1/8sidz5qcnzfp0"
             name="contact_form"
@@ -114,8 +133,8 @@ function RequestCallback(props) {
                 type="text"
                 placeholder="Enter your Full Name"
                 id="full_name"
-                name="full_name"
-                value={full_name}
+                name="fullname"
+                value={fullname}
                 onChange={handleChange}
               />
             </div>
@@ -125,8 +144,8 @@ function RequestCallback(props) {
                 type="text"
                 placeholder="Enter your Mobile Number"
                 id="phone_number"
-                name="phone_number"
-                value={phone_number}
+                name="phonenumber"
+                value={phonenumber}
                 onChange={onChangeNumber}
                 maxLength="11"
               />

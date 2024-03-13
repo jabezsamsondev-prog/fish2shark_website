@@ -49,6 +49,7 @@ function Header() {
                 biz@fish2shark.com
               </a>
             </li>
+            <span>&#9679;</span>
             <li>
               <a href="tel:+15488883355" className="header-links">
                 <box-icon
@@ -60,11 +61,13 @@ function Header() {
                 +1 (548) 888-3355
               </a>
             </li>
+            <span>&#9679;</span>
             <li>
               <Link to="/about" className="header-links">
                 About us
               </Link>
             </li>
+            <span>&#9679;</span>
             <li>
               <h6 onClick={toggle} className="header-links m-0 cursor-pointer">
                 Request a call

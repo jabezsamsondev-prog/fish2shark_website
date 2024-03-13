@@ -10,7 +10,7 @@ section.careers-wrapper .intern-banner {
   height: 100%;
   padding: 0;
   background: none;
-  margin: 1rem 4rem;
+  margin: 1rem 0 0 2rem;
   border-radius: 16px;
 }
 
@@ -18,7 +18,7 @@ section.careers-wrapper .intern-banner::before {
   content: "";
   position: absolute;
   top: -4.5rem;
-  left: 3rem;
+  left: 9rem;
   z-index: 2;
   background: var(--primary-red);
   width: 0.75rem;
@@ -27,7 +27,8 @@ section.careers-wrapper .intern-banner::before {
 
 section.careers-wrapper .intern-banner img {
   width: 100%;
-  max-width: 100%;
+  max-width: 90%;
+  margin-left: auto;
   object-fit: contain;
   transform: scale3d(1, 1, 1);
   transition: 500ms ease transform;

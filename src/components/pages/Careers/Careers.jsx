@@ -42,7 +42,7 @@ function Careers() {
 
   const options = {
     loop: true,
-    margin: 10,
+    margin: 20,
     items: 1,
     nav: false,
     dots: false,

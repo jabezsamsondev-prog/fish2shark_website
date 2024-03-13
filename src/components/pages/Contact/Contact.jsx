@@ -32,35 +32,59 @@ function Contact() {
             <div className="contact-info-item-wrap">
               <Row>
                 <Col sm="12" lg="6" md="6">
-                  <div className="contact-info-item">
-                    <i class="bx bxs-phone"></i>
-                    <h5>Call us</h5>
-                    <h4>+1 (548) 888-3355</h4>
-                  </div>
+                  <a
+                    href="tel:+15488883355"
+                    rel="noreferrer noopener"
+                    target="_blank"
+                  >
+                    <div className="contact-info-item">
+                      <i class="bx bxs-phone"></i>
+                      <h5>Call us</h5>
+                      <h4>+1 (548) 888-3355</h4>
+                    </div>
+                  </a>
                 </Col>
                 <Col sm="12" lg="6" md="6">
-                  <div className="contact-info-item">
-                    <i class="bx bxs-envelope"></i>
-                    <h5>Email us</h5>
-                    <h4>biz@fish2shark.com</h4>
-                  </div>
+                  <a
+                    href="mailto:biz@fish2shark.com"
+                    rel="noreferrer noopener"
+                    target="_blank"
+                  >
+                    <div className="contact-info-item">
+                      <i class="bx bxs-envelope"></i>
+                      <h5>Email us</h5>
+                      <h4>biz@fish2shark.com</h4>
+                    </div>
+                  </a>
                 </Col>
                 <Col sm="12" lg="6" md="6">
-                  <div className="contact-info-item">
-                    <img src={whatsappIcon} alt="WhatsApp" />
-                    <h5>WhatsApp</h5>
-                    <h4>+1 (548) 888-3355</h4>
-                  </div>
+                  <a
+                    href="https://wa.me/+15488883355"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div className="contact-info-item">
+                      <img src={whatsappIcon} alt="WhatsApp" />
+                      <h5>WhatsApp</h5>
+                      <h4>+1 (548) 888-3355</h4>
+                    </div>
+                  </a>
                 </Col>
                 <Col sm="12" lg="6" md="6">
-                  <div className="contact-info-item">
-                    <i class="bx bxs-map"></i>
-                    <h5>Locate us</h5>
-                    <h4>
-                      99, Pond Mills Road, London, <br /> Ontario, Canada N5Z
-                      0B4
-                    </h4>
-                  </div>
+                  <a
+                    href="https://maps.app.goo.gl/cbUV9XK2V1iqcpC4A"
+                    rel="noreferrer noopener"
+                    target="_blank"
+                  >
+                    <div className="contact-info-item">
+                      <i class="bx bxs-map"></i>
+                      <h5>Locate us</h5>
+                      <h4>
+                        99, Pond Mills Road, London, <br /> Ontario, Canada N5Z
+                        0B4
+                      </h4>
+                    </div>
+                  </a>
                 </Col>
               </Row>
             </div>

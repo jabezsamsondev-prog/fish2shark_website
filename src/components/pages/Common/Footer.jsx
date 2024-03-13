@@ -118,14 +118,23 @@ function Footer() {
                   </h6>
                 </li>
               </ul>
-              {/* <div className="connect-input">
-              <h4>CONNECT WITH US</h4>
-              <div className="connect-inp">
-                <input type="text" placeholder="Enter Email Address" />
-                <button className="footer-connect-btn">Connect</button>
+              <div className="connect-input">
+                <h4>CONNECT WITH US</h4>
+                <div className="connect-inp">
+                  <input type="text" placeholder="Enter Email Address" />
+                  <button className="footer-connect-btn">Connect</button>
+                </div>
               </div>
-            </div> */}
               <ul className="footer-social-links">
+                <a
+                  href="https://wa.me/+15488883355"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <li>
+                    <i class="bx bxl-whatsapp"></i>
+                  </li>
+                </a>
                 <li>
                   <i class="bx bxl-facebook-circle"></i>
                 </li>

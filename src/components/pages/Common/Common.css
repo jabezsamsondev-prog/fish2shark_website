@@ -852,12 +852,13 @@ footer.footer ul.footer-social-links li {
 }
 
 footer.footer ul.footer-social-links li i {
-  font-size: var(--font-24);
+  font-size: var(--font-28);
+  color: var(--black-21);
 }
 
 footer.footer ul.footer-social-links li img {
-  width: 1.8rem;
-  max-width: 1.8rem;
+  width: 2rem;
+  max-width: 2rem;
 }
 
 footer.footer .footer-bottom {
@@ -913,7 +914,7 @@ footer .connect-input input:focus {
 
 footer .connect-input button.footer-connect-btn {
   font-family: var(--semibold);
-  font-size: var(--font-14);
+  font-size: 1.5rem;
   padding: 0.5rem 2rem;
   min-height: 4rem;
   border-radius: 5px;

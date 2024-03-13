@@ -1,5 +1,4 @@
 import React, { useEffect } from "react";
-import { Row, Col } from "reactstrap";
 
 import "./Legal.css";
 

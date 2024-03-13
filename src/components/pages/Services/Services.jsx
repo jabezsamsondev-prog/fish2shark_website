@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Row, Col } from "reactstrap";
 import Breadcrumbs from "../Common/Breadcrumbs";
@@ -230,7 +230,12 @@ function Services() {
               className="d-flex align-items-center justify-content-center"
             >
               <div className="serv-img">
-                <img src={servicesImg} alt="Services" />
+                <img
+                  src={servicesImg}
+                  alt="Services"
+                  data-mdb-lazy-load-init
+                  data-mdb-lazy-src
+                />
               </div>
             </Col>
           </Row>
@@ -271,7 +276,7 @@ function Services() {
             })}
           </Row>
         </div>
-        <Consulting />
+        <Consulting message="I want to know more about your services!" />
       </div>
     </section>
   );

@@ -7,12 +7,9 @@ section.careers-wrapper .careers-header {
 
 section.careers-wrapper .intern-banner {
   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: auto;
+  height: 100%;
   padding: 0;
-  background: var(--neon);
+  background: none;
   margin: 1rem 4rem;
   border-radius: 16px;
 }
@@ -21,26 +18,23 @@ section.careers-wrapper .intern-banner::before {
   content: "";
   position: absolute;
   top: -4.5rem;
-  right: 3rem;
-  z-index: 1;
+  left: 3rem;
+  z-index: 2;
   background: var(--primary-red);
   width: 0.75rem;
   height: 10rem;
 }
 
 section.careers-wrapper .intern-banner img {
-  position: absolute;
-  top: 0;
-  left: 0;
   width: 100%;
   max-width: 100%;
   object-fit: contain;
-  transform: scale(1);
-  transition: 350ms ease transform;
+  transform: scale3d(1, 1, 1);
+  transition: 500ms ease transform;
 }
 
 section.careers-wrapper .intern-banner:hover img {
-  transform: scale(1.02);
+  transform: scale3d(1.03, 1.03, 1.03);
 }
 
 section.careers-wrapper .careers-header h4 {
@@ -87,6 +81,9 @@ section.careers-wrapper .careers-header h6 {
 }
 
 section.careers-wrapper .resumes-email {
+  display: flex;
+  align-items: center;
+  gap: 20px;
   padding: 1.5rem;
   background: #ffebeb;
   border-radius: 8px;
@@ -101,8 +98,8 @@ section.careers-wrapper .resumes-email i {
 }
 
 section.careers-wrapper .resumes-email h5 {
-  font-family: var(--muli-semibold);
-  font-size: var(--font-20);
+  font-family: var(--muli-bold);
+  font-size: var(--font-18);
   color: var(--black-21);
   margin: 1rem 0;
   line-height: 1.3;
@@ -140,7 +137,7 @@ section.careers-wrapper .careers-item-wrap .carr-item {
 
 section.careers-wrapper .careers-item-wrap .carr-item:hover {
   background: var(--white);
-  box-shadow: 0 10px 15px 0 rgba(0, 0, 0, 0.1);
+  box-shadow: 0 15px 25px 0 rgba(241, 11, 11, 0.2);
   border-color: transparent;
 }
 

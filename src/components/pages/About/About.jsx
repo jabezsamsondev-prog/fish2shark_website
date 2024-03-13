@@ -23,7 +23,12 @@ function About() {
           <Row>
             <Col sm="12" lg="6" md="6">
               <div className="abt-img-left">
-                <img src={aboutImg} alt="About" />
+                <img
+                  src={aboutImg}
+                  data-mdb-lazy-load-init
+                  data-mdb-lazy-src
+                  alt="About"
+                />
               </div>
             </Col>
             <Col sm="12" lg="6" md="6">
@@ -34,29 +39,29 @@ function About() {
                 </h2>
                 <div className="abt-body">
                   <p>
-                    The inception of this company is the conjugation of few
-                    like-minded people aiming to provide best-in-class marketing
-                    solutions for companies, especially early-bird startups
-                    which struggle in the initial phase. The prime aim was to
-                    propel the growth of a startup multi-fold amid the growing
-                    competition. It requires enormous planning, strategizing
-                    practical scenerios upfront and executing them to
-                    perfection. We as a team have the expertise to sculpt a
-                    startup from day one and thus offering our range of
-                    marketing solutions.
+                    The inception of this company in Canada is the conjugation
+                    of few like-minded people aiming to provide best-in-class
+                    marketing solutions for companies, especially early-bird
+                    startups which struggle in the initial phase. The prime aim
+                    was to propel the growth of a startup multi-fold amid the
+                    growing competition in North America. It requires enormous
+                    planning, strategizing practical scenerios upfront and
+                    executing them to perfection.
                   </p>
                 </div>
               </div>
             </Col>
             <Col sm="12" lg="12" md="12">
               <p>
-                We came up with the name denoting our ability to transform a
-                company which is initially a fish in the market to becoming a
-                shark, outlasting all competition with smart planning and
-                strategies. We offer customized solutions which differ from
-                business to business and our market research helps us to find
-                the best strategy/plan there is which suits your business need
-                to the fullest.
+                We as a team are the best advertising agency in Canada having
+                the expertise to sculpt a startup from day one and thus offering
+                our range of marketing solutions. We came up with the name
+                denoting our ability to transform a company which is initially a
+                fish in the market to becoming a shark, outlasting all
+                competition with smart planning and strategies. We offer
+                customized solutions which differ from business to business and
+                our market research helps us to find the best strategy/plan
+                there is which suits your business need to the fullest.
               </p>
               <p>
                 We have a data-driven approach to target the right audience in
@@ -79,7 +84,7 @@ function About() {
             </Col>
           </Row>
         </div>
-        <Consulting />
+        <Consulting message="I want to know more about your services!" />
       </div>
     </section>
   );

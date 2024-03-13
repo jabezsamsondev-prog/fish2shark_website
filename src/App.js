@@ -31,7 +31,7 @@ function App() {
       <FloatingMenu />
       <BrowserRouter>
         <AppToaster />
-        {/* <Preloader /> */}
+        <Preloader />
         <Header />
         <Routes>
           <Route exact path="/" element={<Home />} />

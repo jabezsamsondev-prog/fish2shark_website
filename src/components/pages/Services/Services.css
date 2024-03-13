@@ -10,13 +10,13 @@ section.services-wrapper p {
 
 section.services-wrapper .serv-img {
   position: relative;
-  width: 3100%;
+  width: 100%;
   max-width: 100%;
   margin: 0;
   padding: 0;
-  border-radius: 16px;
+  overflow: hidden;
 }
-
+/* 
 section.services-wrapper .serv-img::before {
   content: "";
   position: absolute;
@@ -26,16 +26,16 @@ section.services-wrapper .serv-img::before {
   background: var(--primary-red);
   width: 10rem;
   height: 0.75rem;
-}
+} */
 
 section.services-wrapper .serv-img img {
   max-width: 100%;
-  transform: scale(1);
-  transition: 350ms ease transform;
+  transform: scale3d(1, 1, 1);
+  transition: 500ms ease transform;
 }
 
 section.services-wrapper .serv-img:hover img {
-  transform: scale(1.02);
+  transform: scale3d(1.1, 1.1, 1.1);
 }
 
 section.services-wrapper .services-list-wrap {
@@ -44,19 +44,20 @@ section.services-wrapper .services-list-wrap {
 
 section.services-wrapper .services-list-wrap .serv-list-item {
   position: relative;
-  padding: 2.5rem 2rem;
-  border-radius: 16px;
+  padding: 2.5rem;
+  border-radius: 8px;
   background: var(--light-fa);
   height: calc(100% - 2.5rem);
   min-height: 30rem;
   margin-bottom: 4rem;
   transition: 0.18s ease;
-  border: 2px solid var(--light-ee);
+  border-top: 4px solid transparent;
 }
 
 section.services-wrapper .services-list-wrap .serv-list-item:hover {
   background: var(--white);
-  border-color: var(--primary-red);
+  box-shadow: 0 15px 25px 0 rgba(241, 11, 11, 0.2);
+  border-top: 4px solid var(--primary-red);
 }
 
 section.services-wrapper .services-list-wrap .serv-list-head {
@@ -113,7 +114,7 @@ section.services-wrapper .services-list-wrap .serv-list-head h4 {
   font-size: 1.65rem;
   color: var(--black-2e);
   margin: 1rem 0;
-  line-height: 1.5;
+  line-height: 1.4;
 }
 
 section.services-wrapper .services-list-wrap .serv-list-item:hover h4 {

@@ -3,14 +3,16 @@ import { Toaster } from "react-hot-toast";
 export default function AppToaster() {
   return (
     <Toaster
+      isOpen={true}
       position="top-center"
       reverseOrder={false}
       containerClassName="custom-toast"
       containerStyle={{}}
       toastOptions={{
         // Define default options
-        top: "3rem",
-
+        style: {
+          fontFamily: "var(--bold)",
+        },
         // Default options for specific types
         loading: {
           theme: {
@@ -24,7 +26,7 @@ export default function AppToaster() {
           },
         },
         success: {
-          duration: 3000,
+          duration: 7000,
           theme: {
             primary: "green",
             secondary: "black",
@@ -33,12 +35,11 @@ export default function AppToaster() {
             background: "#fff",
             color: "teal",
             width: "100%",
-            fontSize: "16px",
-            fontFamily: "PublicSans-SemiBold",
+            fontSize: "18px",
           },
         },
         error: {
-          duration: 3000,
+          duration: 4000,
           theme: {
             primary: "green",
             secondary: "black",
@@ -47,8 +48,7 @@ export default function AppToaster() {
             background: "#fff",
             color: "#f10b0b",
             width: "100%",
-            fontSize: "16px",
-            fontFamily: "PublicSans-SemiBold",
+            fontSize: "18px",
           },
         },
       }}

@@ -3,10 +3,17 @@ import { Row, Col } from "reactstrap";
 import "./Careers.css";
 import Breadcrumbs from "../Common/Breadcrumbs";
 import Consulting from "../Common/Consulting";
+import OwlCarousel from "react-owl-carousel";
+import "owl.carousel/dist/assets/owl.carousel.css";
+import "owl.carousel/dist/assets/owl.theme.default.css";
 
 // Image Imports
 
-import careersImg from "../../../images/carr.jpg";
+import careersImg_1 from "../../../images/careerImage_1.jpg";
+import careersImg_2 from "../../../images/careerImage_2.jpg";
+import careersImg_3 from "../../../images/careerImage_3.jpg";
+import careersImg_4 from "../../../images/careerImage_4.jpg";
+import careersImg_5 from "../../../images/careerImage_5.jpg";
 
 // End of Image Imports
 
@@ -32,6 +39,29 @@ function Careers() {
       skills: "Sales & Marketing Management",
     },
   ];
+
+  const options = {
+    loop: true,
+    margin: 10,
+    items: 1,
+    nav: false,
+    dots: false,
+    autoplay: true,
+    autoplayTimeout: 5000,
+    autoplayHoverPause: true,
+    responsiveClass: true,
+    animateOut: "fadeOut",
+    smartSpeed: 450,
+  };
+
+  const careerImages = [
+    { title: "Careers 1", imgURL: careersImg_1 },
+    { title: "Careers 2", imgURL: careersImg_2 },
+    { title: "Careers 3", imgURL: careersImg_3 },
+    { title: "Careers 4", imgURL: careersImg_4 },
+    { title: "Careers 5", imgURL: careersImg_5 },
+  ];
+
   return (
     <section className="careers-wrapper common-wrapper">
       <Breadcrumbs name="Careers" />
@@ -41,7 +71,8 @@ function Careers() {
             <Col sm="12" lg="6" md="6">
               <h6>The perfect start to your career</h6>
               <h4>
-                Get <span>Paid Internships</span> to kickstart your <span>career</span>
+                Get <span>Paid Internships</span> to kickstart your{" "}
+                <span>career</span>
               </h4>
               <h5>
                 North America's Favourite Marketing and Advertising Agency
@@ -62,7 +93,20 @@ function Careers() {
             </Col>
             <Col sm="12" lg="6" md="6">
               <div className="intern-banner">
-                <img src={careersImg} alt="Careers" />
+                <OwlCarousel className="owl-theme" {...options}>
+                  {careerImages.map((item) => {
+                    return (
+                      <div className="item">
+                        <img
+                          src={item.imgURL}
+                          data-mdb-lazy-load-init
+                          data-mdb-lazy-src
+                          alt="Careers"
+                        />
+                      </div>
+                    );
+                  })}
+                </OwlCarousel>
               </div>
             </Col>
           </Row>
@@ -83,7 +127,10 @@ function Careers() {
             );
           })}
         </div>
-        <Consulting />
+        <Consulting
+          title="Get Free Consulting"
+          message="I am interested to join your company as an Intern!"
+        />
       </div>
     </section>
   );

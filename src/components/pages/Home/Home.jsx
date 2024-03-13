@@ -1,6 +1,7 @@
-import React, { useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { Row, Col } from "reactstrap";
 import { Link } from "react-router-dom";
+import RequestCallback from "../Common/RequestCallback";
 import "./Home.css";
 
 // Image Imports
@@ -20,6 +21,14 @@ function Home() {
     window.scrollTo(0, 0);
     document.title = `Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
   }, []);
+
+  // Modal
+
+  const [modal, setModal] = useState(false);
+
+  //  Toggle Modal
+
+  const toggle = () => setModal(!modal);
 
   const services = [
     {
@@ -109,7 +118,7 @@ function Home() {
                     </button>
                   </a>
                   <a
-                    href="https://wa.me/+15198682699"
+                    href="https://wa.me/+15488883355"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -170,7 +179,12 @@ function Home() {
       <section className="home-consulting-wrap">
         <div className="container">
           <div className="cw-left">
-            <img src={consulting} alt="Consulting" />
+            <img
+              src={consulting}
+              alt="Consulting"
+              data-mdb-lazy-load-init
+              data-mdb-lazy-src
+            />
             <div>
               <h4>
                 Get <span>Business Consulting</span> worth CA$ 49 for{" "}
@@ -178,7 +192,7 @@ function Home() {
               </h4>
             </div>
           </div>
-          <Link to="/contact">
+          <Link onClick={toggle}>
             <button className="consult-btn">
               <i class="bx bx-conversation"></i>
               Get Free Consulting
@@ -222,7 +236,12 @@ function Home() {
                       <Col sm="12" lg="6" md="6">
                         <div className="wcu-item">
                           <div className="wcu-img">
-                            <img src={item.imgURL} alt="Affordable" />
+                            <img
+                              src={item.imgURL}
+                              alt="Affordable"
+                              data-mdb-lazy-load-init
+                              data-mdb-lazy-src
+                            />
                           </div>
                           <h5>{item.title}</h5>
                           <div className="wcu-back">
@@ -244,7 +263,12 @@ function Home() {
           <Row>
             <Col sm="12" lg="6" md="6">
               <div className="abt-img-left">
-                <img src={aboutHome} alt="About" />
+                <img
+                  src={aboutHome}
+                  alt="About"
+                  data-mdb-lazy-load-init
+                  data-mdb-lazy-src
+                />
               </div>
             </Col>
             <Col sm="12" lg="6" md="6">
@@ -277,6 +301,12 @@ function Home() {
           </Row>
         </div>
       </section>
+      <RequestCallback
+        isOpen={modal}
+        toggle={toggle}
+        title="Get Free Consulting"
+        message="I want to know more about your company!"
+      />
     </main>
   );
 }

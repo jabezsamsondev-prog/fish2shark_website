@@ -1,5 +1,109 @@
 /***** COMMON STYLES *****/
 
+/* Preloader */
+
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999999999;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--white);
+  visibility: visible;
+  opacity: 1;
+  transition: all 0.4s ease-in-out;
+}
+
+.preloader.pre-hide {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.preloader-content {
+  width: 100%;
+  max-width: 25rem;
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.preloader-content img {
+  width: 100%;
+  max-width: 4rem;
+}
+
+.preloader-content #pre {
+  width: 4rem;
+  margin-top: 1.5rem;
+}
+
+.preloader-content h5 {
+  font-family: var(--medium);
+  font-size: var(--font-14);
+  text-transform: uppercase;
+  margin: 2rem 0 3rem;
+  letter-spacing: 2px;
+  animation: flash 3000ms infinite linear forwards;
+}
+
+.preloader-content h6 {
+  font-family: var(--muli-bold);
+  font-size: var(--font-18);
+  color: var(--primary-blue);
+  margin: 1rem 0 0;
+}
+
+.preloader-content h6 span {
+  font-family: inherit;
+  color: var(--primary-red);
+}
+
+.pre-progress {
+  width: 100%;
+  height: 0.5rem;
+  background: var(--light-ee);
+  isolation: isolate;
+  margin: 3rem 0 0;
+  border-radius: 16px;
+}
+
+.pre-progress .prog-line {
+  width: 0;
+  height: 100%;
+  background: var(--primary-red);
+  border-radius: 16px;
+  animation: loading 2100ms linear forwards;
+  animation-delay: 300ms;
+}
+
+@keyframes flash {
+  0%,
+  50%,
+  100% {
+    opacity: 1;
+  }
+  25%,
+  75% {
+    opacity: 0;
+  }
+}
+
+@keyframes loading {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
 /* Header */
 
 .header-top {
@@ -74,16 +178,35 @@ header.header .container {
   padding: 0;
 }
 
+header.header .logo-link {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+header.header .logo-link h6 {
+  font-family: var(--muli-bold);
+  font-size: var(--font-20);
+  color: var(--primary-blue);
+  line-height: 1;
+  margin: 1rem 0;
+}
+
+header.header .logo-link h6 span {
+  font-family: inherit;
+  color: var(--primary-red);
+}
+
 header.header .logo {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 6.5rem;
-  height: 6.5rem;
-  min-width: 6.5rem;
-  max-width: 6.5rem;
-  min-height: 6.5rem;
-  max-height: 6.5rem;
+  width: 6rem;
+  height: 6rem;
+  min-width: 6rem;
+  max-width: 6rem;
+  min-height: 6rem;
+  max-height: 6rem;
 }
 
 header.header .logo img {
@@ -119,6 +242,11 @@ header.header ul.header-menu-items li {
   color: var(--black-2e);
   padding: 0;
   border-radius: 4px;
+  transition: 200ms ease;
+}
+
+header.header ul.header-menu-items li:hover {
+  color: var(--primary-red);
 }
 
 header.header ul.header-menu-items a.menu-link.active {
@@ -130,16 +258,16 @@ header.header ul.header-menu-items a.menu-link.active li {
   font-family: var(--bold);
   color: var(--primary-red);
 }
-/* 
+
 header.header ul.header-menu-items a.menu-link.active::before {
   content: "";
   position: absolute;
-  bottom: -0.9rem;
-  left: 0;
+  bottom: -1rem;
+  left: 0.1rem;
   background: var(--primary-red);
-  width: 100%;
-  height: 0.3rem;
-} */
+  width: 2.4rem;
+  height: 0.35rem;
+}
 
 header.header .right-contact-options {
   display: flex;
@@ -217,16 +345,18 @@ section.floating-menu ul li {
 section.floating-menu ul li:hover::before {
   content: attr(data-content);
   position: absolute;
-  left: 4rem;
+  left: 4.5rem;
   font-family: var(--semibold);
   font-size: var(--font-16);
   color: var(--black-21);
   padding: 0.25rem 1rem;
-  min-width: auto;
+  width: max-content;
+  min-width: 100%;
   background: inherit;
   border-radius: 8px;
   text-align: center;
   line-height: 1.65;
+  border: 2px solid var(--black-21);
 }
 
 section.floating-menu ul li i {
@@ -418,6 +548,168 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
 
 /* End of Go To Top */
 
+/* Request a call */
+
+.contact-modal-wrap .contact-form-wrap {
+  margin: 0;
+  padding: 1rem;
+}
+
+.contact-modal-wrap .modal-title {
+  font-family: var(--semibold);
+  font-size: var(--font-18);
+  color: var(--black-21);
+  margin: 0.5rem 1rem;
+  line-height: 1;
+}
+
+.contact-modal-wrap .modal-header button.btn-close {
+  --bs-btn-close-bg: url("../../../images/closeIcon.svg");
+  font-size: var(--font-28);
+  color: var(--white);
+  margin-right: 0.5rem;
+  opacity: 0.9 !important;
+}
+
+.contact-modal-wrap .modal-header button.btn-close:focus {
+  box-shadow: none;
+}
+
+.contact-modal-wrap .success-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--semibold);
+  font-size: var(--font-14);
+  padding: 1.25rem 1rem;
+  background: #2ab06f;
+  color: var(--white);
+  border-radius: 5px;
+  margin: 0 0 1rem 0;
+}
+
+.contact-modal-wrap .success-wrap i {
+  font-size: var(--font-24);
+}
+
+.contact-modal-wrap .contact-form-wrap form.contact-form .contact-input {
+  width: 100%;
+  padding: 0.5rem 0;
+}
+
+.contact-modal-wrap .contact-form-wrap form.contact-form .contact-input label {
+  font-family: var(--semibold);
+  font-size: var(--font-12);
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01rem;
+  text-transform: uppercase;
+}
+
+.contact-modal-wrap .contact-form-wrap form.contact-form .contact-input input {
+  font-family: var(--medium);
+  font-size: var(--font-14);
+  color: var(--black-21);
+  width: 100%;
+  padding: 1.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.02rem;
+  outline-color: transparent;
+  border: 2px solid var(--light-e0);
+  border-radius: 5px;
+  transition: 0.18s ease;
+  background: rgba(26, 33, 52, 0.03);
+}
+
+.contact-modal-wrap
+  .contact-form-wrap
+  form.contact-form
+  .contact-input
+  input::placeholder {
+  color: var(--black-75);
+}
+
+.contact-modal-wrap
+  .contact-form-wrap
+  form.contact-form
+  .contact-input
+  input:focus {
+  border-color: var(--primary-blue);
+  outline-color: var(--primary-blue);
+  background: var(--white);
+}
+
+.contact-modal-wrap
+  .contact-form-wrap
+  form.contact-form
+  .contact-input
+  textarea {
+  font-family: var(--medium);
+  font-size: var(--font-14);
+  color: var(--black-21);
+  width: 100%;
+  padding: 1.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.02rem;
+  outline-color: transparent;
+  border: 2px solid var(--light-e0);
+  border-radius: 5px;
+  transition: 0.18s ease;
+  background: rgba(26, 33, 52, 0.03);
+  resize: none;
+}
+
+.contact-modal-wrap
+  .contact-form-wrap
+  form.contact-form
+  .contact-input
+  textarea:focus {
+  border-color: var(--primary-blue);
+  outline-color: var(--primary-blue);
+  background: var(--white);
+}
+
+.contact-modal-wrap .contact-form-wrap form.contact-form .contact-input span {
+  display: inline-block;
+  font-family: var(--semibold);
+  font-size: var(--font-14);
+  color: var(--primary-red);
+  margin-top: 0.25rem;
+}
+
+.contact-modal-wrap .contact-form-wrap form.contact-form button.submit-form {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-family: var(--semibold);
+  font-size: var(--font-18);
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid currentColor;
+  color: var(--primary-red);
+  border-radius: 5px;
+  margin: 0;
+  background: none;
+  overflow: hidden;
+  letter-spacing: -0.01rem;
+  transition: 0.18s ease;
+}
+
+.contact-modal-wrap .contact-form-wrap form.contact-form button.submit-form i {
+  font-size: var(--font-20);
+}
+
+.contact-modal-wrap
+  .contact-form-wrap
+  form.contact-form
+  button.submit-form:hover {
+  background: var(--primary-red);
+  color: var(--white);
+}
+
+/* End of Request a call */
+
 /* Footer */
 
 footer.footer {
@@ -476,8 +768,8 @@ footer.footer ul.footer-links-info-wrap {
   padding: 0;
 }
 
-footer.footer ul.footer-contact-info-wrap li {
-  display: flex;
+footer.footer ul.footer-contact-info-wrap li a {
+  display: inline-flex;
   align-items: center;
   gap: 15px;
   padding: 1rem 0;
@@ -486,10 +778,11 @@ footer.footer ul.footer-contact-info-wrap li {
 
 footer.footer ul.footer-contact-info-wrap li i {
   font-size: var(--font-18);
+  color: var(--black-21);
   transition: 0.2s ease;
 }
 
-footer.footer ul.footer-contact-info-wrap li:hover i {
+footer.footer ul.footer-contact-info-wrap li a:hover i {
   color: var(--primary-red);
 }
 
@@ -502,7 +795,7 @@ footer.footer ul.footer-contact-info-wrap li h6 {
   transition: 0.18s ease;
 }
 
-footer.footer ul.footer-contact-info-wrap li:hover h6 {
+footer.footer ul.footer-contact-info-wrap li a:hover h6 {
   color: var(--primary-red);
 }
 

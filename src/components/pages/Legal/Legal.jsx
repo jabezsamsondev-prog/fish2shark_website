@@ -57,18 +57,18 @@ function Legal() {
                 General Data Protection Regulation Compliance
               </NavLink>
             </NavItem>
-            <TabContent activeTab={activeTab}>
-              <TabPane tabId="1">
-                <Terms toggle={toggle} />
-              </TabPane>
-              <TabPane tabId="2">
-                <Privacy />
-              </TabPane>
-              <TabPane tabId="3">
-                <GDPR />
-              </TabPane>
-            </TabContent>
           </Nav>
+          <TabContent activeTab={activeTab}>
+            <TabPane tabId="1">
+              <Terms toggle={toggle} />
+            </TabPane>
+            <TabPane tabId="2">
+              <Privacy />
+            </TabPane>
+            <TabPane tabId="3">
+              <GDPR />
+            </TabPane>
+          </TabContent>
         </div>
       </section>
     </>

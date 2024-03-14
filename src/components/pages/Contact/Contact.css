@@ -98,6 +98,10 @@ section.contact-wrapper .map-wrap {
 /***** MEDIA QUERIES  *****/
 
 @media only screen and (max-width: 600px) {
+  section.contact-wrapper .contact-header {
+    margin: 3rem 0 2rem;
+    padding: 1rem;
+  }
   section.contact-wrapper .contact-info-item-wrap {
     margin: 3rem 0 0;
     padding: 1rem;

@@ -32,7 +32,7 @@ function Home() {
 
   const services = [
     {
-      name: "Peronalized Design, Direction and Distribution of Flyers",
+      name: "Personalized Design, Direction and Distribution of Flyers",
       iconName: "book-content",
       desc: `The heart of business is marketing and that is
       where our part comes where we can design a
@@ -215,7 +215,7 @@ function Home() {
                   there with personalized marketing solutions along with free
                   consulting and long-term support. We stand apart from the
                   market in offering you a complete package of service ranging
-                  from adveristing and marketing plans, strategy, design,
+                  from advertising and marketing plans, strategy, design,
                   content creation, videography and photography without injuring
                   your pockets making us the ultimate marketing solution for
                   your dream business in North America.
@@ -281,7 +281,7 @@ function Home() {
                   As a cohesive unit, Fish2Shark was initiated in Ontario,
                   Canada with an intention to provide the ultimate marketing
                   solution in North America. Our prime goal is to make a
-                  early-bird startup survive the competiton which aptly
+                  early-bird startup survive the competition which aptly
                   describes our name, taking a fish in the world of business and
                   making them a shark to stand out amongst their competitors. We
                   offer a wide variety of service in Canada ranging from

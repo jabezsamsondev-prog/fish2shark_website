@@ -121,22 +121,46 @@ section.legal-section-wrapper .nav .nav-item .nav-link.active::before {
   background: var(--primary-red);
   border-radius: 8px 8px 0 0;
 }
+/***** MEDIA QUERIES  *****/
 
-/* Media Queries */
-
-@media only screen and (max-width: 767px) {
-  section.legal-section {
-    padding: 5.5em 1em 2em;
+@media only screen and (max-width: 600px) {
+  section.legal-section-wrapper {
+    padding: 30% 0 3rem;
   }
-
-  .legal-wrap img {
+  section.legal-section-wrapper .container.custom {
     width: 100%;
-    margin: 20px 0;
+    max-width: 100%;
+    padding: 1.5rem;
   }
+  section.legal-section .legal-wrap h2 {
+    margin-top: 1rem;
+  }
+  section.legal-section p,
+  section.legal-section ul li,
+  section.legal-section span {
+    font-size: var(--font-14);
+  }
+  section.legal-section-wrapper .container.custom .nav.nav-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 2rem 0;
+  }
+  section.legal-section-wrapper
+    .container.custom
+    .nav.nav-tabs::-webkit-scrollbar {
+    height: 0;
+  }
+  section.legal-section-wrapper
+    .container.custom
+    .nav.nav-tabs
+    .nav-item
+    .nav-link {
+    white-space: nowrap;
+  }
+  section.legal-section-wrapper .nav .nav-item .nav-link.active::before {
+    bottom: -0.1rem;
+}
 }
 
-@media only screen and (min-width: 768px) and (max-width: 1200px) {
-  .legal-wrap img {
-    margin: 30px 0 40px 0;
-  }
-}
+/***** END OF MEDIA QUERIES  *****/

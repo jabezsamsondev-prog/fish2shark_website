@@ -457,6 +457,7 @@ section.why-choose-us-wrap {
 
 section.why-choose-us-wrap .common-header {
   margin: 1rem 0 0;
+  padding: 0;
 }
 
 section.why-choose-us-wrap h2 {
@@ -686,7 +687,7 @@ section.about-wrap .about-wrap-right {
   /* Header Text */
 
   section.home-wrapper {
-    padding: 50% 0 3rem;
+    padding: 45% 0 3rem;
     background-position: 45% top;
     background-image: linear-gradient(
         to right,
@@ -703,7 +704,7 @@ section.about-wrap .about-wrap-right {
   section.home-wrapper .text-content h1 {
     font-size: 3.15rem;
     max-width: 95%;
-    margin-top: 0;
+    margin-top: 1rem;
   }
 
   section.home-wrapper .text-content h6 {
@@ -820,7 +821,7 @@ section.about-wrap .about-wrap-right {
   }
 
   section.why-choose-us-wrap .wcu-item .wcu-back p {
-    font-size: var(--font-14);
+    font-size: 1.5rem;
     line-height: 1.7;
   }
 

@@ -47,7 +47,7 @@ function Careers() {
     nav: false,
     dots: false,
     autoplay: true,
-    autoplayTimeout: 5000,
+    autoplayTimeout: 4000,
     autoplayHoverPause: true,
     responsiveClass: true,
     animateOut: "fadeOut",
@@ -83,13 +83,19 @@ function Careers() {
                 of their homes. Start your career with us for exponential growth
                 and make a difference in the world of marketing.
               </p>
-              <div className="resumes-email">
-                <i class="bx bx-mail-send"></i>
-                <h5>
-                  Send your resumes at <span>biz@fish2shark.com</span> to apply
-                  for the internship
-                </h5>
-              </div>
+              <a
+                href="mailto:biz@fish2shark.com"
+                rel="noreferrer noopener"
+                target="_blank"
+              >
+                <div className="resumes-email">
+                  <i class="bx bx-mail-send"></i>
+                  <h5>
+                    Send your resumes at <span>biz@fish2shark.com</span> to
+                    apply for the internship
+                  </h5>
+                </div>
+              </a>
             </Col>
             <Col sm="12" lg="6" md="6">
               <div className="intern-banner">

@@ -23,6 +23,8 @@ import GoToTop from "./components/pages/Common/GoToTop";
 
 import Legal from "./components/pages/Legal/Legal";
 
+import PageNotFound from "./components/pages/Common/PageNotFound";
+
 // End of Components Import
 
 function App() {
@@ -40,6 +42,7 @@ function App() {
           <Route exact path="/services" element={<Services />} />
           <Route exact path="/careers" element={<Careers />} />
           <Route exact path="/legal" element={<Legal />} />
+          <Route exact path="*" element={<PageNotFound />} />
         </Routes>
         <Footer />
         <GoToTop />

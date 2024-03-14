@@ -78,7 +78,7 @@ function Footer() {
       <footer className="footer">
         <div className="container">
           <Row>
-            <Col sm="12" lg="4" md="5">
+            <Col sm="12" lg="5" md="5">
               <div className="logo">
                 <img src={logo} alt="Logo" />
               </div>
@@ -163,7 +163,7 @@ function Footer() {
                 </li>
               </ul>
             </Col>
-            <Col sm="12" lg="5" md="6">
+            <Col sm="12" lg="4" md="6">
               <h4>FOR INTERNSHIPS</h4>
               <ul className="footer-links-info-wrap">
                 <li>

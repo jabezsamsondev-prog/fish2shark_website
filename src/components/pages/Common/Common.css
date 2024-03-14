@@ -132,8 +132,7 @@
 }
 
 .header-top .header-content ul.header-top-right li {
-  /* border-right: 1px solid var(--white); */
-  padding-inline: 2rem;
+  padding-inline: 1.25rem;
 }
 
 .header-top .header-content ul.header-top-right li:last-child {
@@ -142,7 +141,7 @@
 }
 
 .header-top .header-content ul.header-top-right span {
-  font-size: var(--font-12);
+  font-size: var(--font-10);
   color: var(--white);
 }
 
@@ -249,6 +248,7 @@ header.header ul.header-menu-items li {
   padding: 0;
   border-radius: 4px;
   transition: 200ms ease;
+  overflow: hidden;
 }
 
 header.header ul.header-menu-items li:hover {
@@ -261,11 +261,10 @@ header.header ul.header-menu-items a.menu-link.active {
 }
 
 header.header ul.header-menu-items a.menu-link.active li {
-  font-family: var(--bold);
   color: var(--primary-red);
 }
 
-header.header ul.header-menu-items a.menu-link.active::before {
+header.header ul.header-menu-items a.menu-link::before {
   content: "";
   position: absolute;
   bottom: -1rem;
@@ -273,6 +272,16 @@ header.header ul.header-menu-items a.menu-link.active::before {
   background: var(--primary-red);
   width: 2.4rem;
   height: 0.35rem;
+  transition: 150ms ease transform;
+  transform: translateX(-100%);
+  opacity: 0;
+  visibility: hidden;
+}
+
+header.header ul.header-menu-items a.menu-link.active::before {
+  transform: translateX(0);
+  opacity: 1;
+  visibility: visible;
 }
 
 header.header .right-contact-options {
@@ -561,6 +570,11 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
   padding: 1rem;
 }
 
+.contact-modal-wrap .modal-header {
+  background: var(--neon);
+  border-bottom: 1px solid var(--black-21);
+}
+
 .contact-modal-wrap .modal-title {
   font-family: var(--semibold);
   font-size: var(--font-18);
@@ -573,7 +587,7 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
   --bs-btn-close-bg: url("../../../images/closeIcon.svg");
   font-size: var(--font-28);
   color: var(--white);
-  margin-right: 0.5rem;
+  margin-right: 0;
   opacity: 0.9 !important;
 }
 
@@ -693,7 +707,7 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
   width: 100%;
   padding: 0.75rem 1rem;
   border: 2px solid currentColor;
-  color: var(--primary-red);
+  color: var(--black);
   border-radius: 5px;
   margin: 0;
   background: none;
@@ -710,8 +724,8 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
   .contact-form-wrap
   form.contact-form
   button.submit-form:hover {
-  background: var(--primary-red);
-  color: var(--white);
+  background: var(--neon);
+  color: var(--black);
 }
 
 /* End of Request a call */

@@ -278,3 +278,29 @@ button.section-btn:hover {
 }
 
 /* End of Common Styles */
+
+/***** MEDIA QUERIES  *****/
+
+@media only screen and (max-width: 600px) {
+  section.common-wrapper h2 {
+    font-size: 3.5rem;
+  }
+  section.section-wrapper {
+    padding: 3rem 0;
+  }
+  button.section-btn {
+    font-size: var(--font-14);
+    margin: 1.5rem 0 2rem;
+  }
+
+  section.common-wrapper .common-header {
+    margin: 4rem 0 2rem;
+    padding: 1rem;
+  }
+
+  section.common-wrapper h6 {
+    font-size: var(--font-14);
+  }
+}
+
+/***** END OF MEDIA QUERIES  *****/

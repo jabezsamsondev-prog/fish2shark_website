@@ -94,3 +94,23 @@ section.contact-wrapper .map-wrap {
 }
 
 /***** END OF CONTACT US *****/
+
+/***** MEDIA QUERIES  *****/
+
+@media only screen and (max-width: 600px) {
+  section.contact-wrapper .contact-info-item-wrap {
+    margin: 3rem 0 0;
+    padding: 1rem;
+    max-width: 100%;
+  }
+  section.contact-wrapper .contact-right-img {
+    padding: 1rem;
+    margin: 0;
+  }
+  section.contact-wrapper .map-wrap {
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+}
+
+/***** END OF MEDIA QUERIES  *****/

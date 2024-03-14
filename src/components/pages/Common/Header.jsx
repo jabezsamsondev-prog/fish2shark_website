@@ -38,26 +38,16 @@ function Header() {
         <div className="container header-content">
           <h6>Fish2Shark Inc., Ontario, CA</h6>
           <ul className="header-top-right">
-            <li>
+            <li className="mob-hide">
               <a href="mailto:biz@fish2shark.com" className="header-links">
-                <box-icon
-                  type="solid"
-                  color="#fff"
-                  name="envelope"
-                  size="md"
-                ></box-icon>
+                <i class="bx bxs-envelope"></i>
                 biz@fish2shark.com
               </a>
             </li>
-            <span>&#9679;</span>
+            <span className="mob-hide">&#9679;</span>
             <li>
               <a href="tel:+15488883355" className="header-links">
-                <box-icon
-                  type="solid"
-                  color="#fff"
-                  name="phone-call"
-                  size="md"
-                ></box-icon>
+                <i class="bx bxs-phone-call"></i>
                 +1 (548) 888-3355
               </a>
             </li>

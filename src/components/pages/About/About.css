@@ -56,3 +56,26 @@ section.about-wrapper .abt-img-left:hover img {
 }
 
 /***** END OF ABOUT *****/
+
+
+/***** MEDIA QUERIES  *****/
+
+@media only screen and (max-width: 600px) {
+  section.about-wrapper .abt-header {
+    padding: 1rem;
+  }
+  section.about-wrapper .abt-content {
+    padding: 0;
+  }
+  section.about-wrapper .abt-body {
+    margin-top: 3.5rem;
+  }
+  section.about-wrapper .abt-body p, section.about-wrapper p {
+    font-size: var(--font-16);
+    line-height: 1.5;
+  }
+}
+
+
+
+/***** END OF MEDIA QUERIES  *****/

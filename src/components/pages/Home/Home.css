@@ -679,3 +679,178 @@ section.about-wrap .about-wrap-right {
 /* End of About */
 
 /***** END OF HOME STYLES *****/
+
+/***** MEDIA QUERIES  *****/
+
+@media only screen and (max-width: 600px) {
+  /* Header Text */
+
+  section.home-wrapper {
+    padding: 50% 0 3rem;
+    background-position: 45% top;
+    background-image: linear-gradient(
+        to right,
+        rgba(2, 0, 51, 0.9),
+        rgba(115, 0, 0, 0.75)
+      ),
+      url("../../../images/herobg.jpg");
+  }
+
+  section.home-wrapper .text-content {
+    padding-inline: 0.75rem;
+  }
+
+  section.home-wrapper .text-content h1 {
+    font-size: 3.15rem;
+    max-width: 95%;
+    margin-top: 0;
+  }
+
+  section.home-wrapper .text-content h6 {
+    font-size: 1.75rem;
+    max-width: 90%;
+    line-height: 1.5;
+  }
+
+  section.home-wrapper .hero-cta-wrap {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 1rem 0 0;
+  }
+
+  section.home-wrapper .hero-cta-wrap a {
+    display: block;
+    width: 100%;
+  }
+
+  section.home-wrapper .hero-cta-wrap button.hero-cta-btn {
+    width: 100%;
+    font-size: var(--font-16);
+    padding-inline: 5rem;
+  }
+
+  section.home-wrapper .hero-cta-wrap button.hero-cta-btn.whatsapp {
+    width: 100%;
+  }
+
+  .cta-arrow-down {
+    transform: translateY(0);
+  }
+
+  /* End of Header Text */
+
+  /* Home Consulting */
+
+  section.home-consulting-wrap {
+    padding: 2rem 1rem;
+  }
+
+  section.home-consulting-wrap .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  section.home-consulting-wrap .container .cw-left {
+    gap: 10px;
+  }
+
+  section.home-consulting-wrap .container h4 {
+    font-size: var(--font-20);
+    margin: 0;
+  }
+
+  section.home-consulting-wrap a {
+    width: 100%;
+    display: block;
+  }
+
+  section.home-consulting-wrap button.consult-btn {
+    width: 100%;
+    font-size: var(--font-14);
+    margin: 2rem 0 0;
+  }
+
+  /* End of Home Consulting */
+
+  section.home-wrapper section.services-wrap .serv-item-wrap {
+    padding-bottom: 0;
+  }
+
+  section.home-wrapper section.services-wrap .serv-item-wrap .serv-item {
+    margin: 0.5rem 0;
+  }
+
+  section.home-wrapper section.services-wrap .serv-item-wrap .serv-item h4 {
+    font-family: var(--bold);
+    font-size: 1.5rem;
+  }
+
+  section.floating-menu {
+    display: none;
+  }
+  /* Why Choose us */
+  section.why-choose-us-wrap {
+    padding: 3rem 1rem;
+  }
+
+  section.why-choose-us-wrap h2 {
+    font-size: 3.5rem;
+  }
+
+  section.why-choose-us-wrap p {
+    font-size: var(--font-16);
+    line-height: 1.4;
+    max-width: 100%;
+  }
+
+  section.why-choose-us-wrap .wcu-item-wrap {
+    padding: 1rem;
+  }
+
+  section.why-choose-us-wrap .wcu-item-wrap .wcu-item {
+    margin: 0.5rem 0;
+    height: 20rem;
+    min-height: 20rem;
+    max-height: 20rem;
+  }
+
+  section.why-choose-us-wrap .wcu-item-wrap .wcu-item h5 {
+    font-size: var(--font-16);
+  }
+
+  section.why-choose-us-wrap .wcu-item .wcu-back p {
+    font-size: var(--font-14);
+    line-height: 1.7;
+  }
+
+  /* End of Why Choose us */
+
+  /* Home About */
+
+  section.about-wrap {
+    padding: 2rem 1rem 0;
+  }
+
+  section.about-wrap h2 {
+    font-size: 3.5rem;
+  }
+
+  section.about-wrap .about-wrap-right {
+    padding: 1.5rem 0;
+  }
+
+  section.about-wrap .about-wrap-right h6 {
+    font-size: var(--font-14);
+  }
+
+  section.about-wrap .about-wrap-right p {
+    font-size: var(--font-16);
+    line-height: 1.4;
+    max-width: 100%;
+  }
+
+  /* End of Home About */
+}
+
+/***** END OF MEDIA QUERIES  *****/

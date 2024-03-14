@@ -191,3 +191,71 @@ section.careers-wrapper .careers-item-wrap .carr-item p {
 }
 
 /***** END OF CAREERS  *****/
+
+/***** MEDIA QUERIES  *****/
+
+@media only screen and (max-width: 600px) {
+  section.careers-wrapper .careers-header {
+    margin: 3.5rem 0 2rem;
+    padding: 1rem;
+  }
+  section.careers-wrapper .careers-header h6 {
+    font-size: var(--font-14);
+    line-height: 1.5;
+  }
+  section.careers-wrapper .careers-header h4 {
+    font-size: 3.5rem;
+  }
+  section.careers-wrapper .careers-header h5 {
+    font-size: var(--font-16);
+    line-height: 1.5;
+  }
+  section.careers-wrapper .careers-header p {
+    font-size: var(--font-14);
+    line-height: 1.6;
+    max-width: 100%;
+  }
+  section.careers-wrapper .resumes-email {
+    gap: 10px;
+    margin: 1.75rem 0;
+    padding: 1rem;
+    flex-direction: column;
+  }
+  section.careers-wrapper .resumes-email h5 {
+    font-size: var(--font-14);
+    margin: 0;
+    text-align: center;
+  }
+  section.careers-wrapper .intern-banner {
+    margin: 2rem 0 0;
+  }
+  section.careers-wrapper .intern-banner::before {
+    top: -1.5rem;
+    left: 2rem;
+    height: 5rem;
+  }
+  section.careers-wrapper .intern-banner img {
+    max-width: 100%;
+  }
+  section.careers-wrapper h3 {
+    padding-left: 1rem;
+    margin: 0;
+  }
+  section.careers-wrapper .careers-item-wrap {
+    flex-direction: column;
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+  section.careers-wrapper .careers-item-wrap .carr-item {
+    width: 100%;
+    margin-bottom: 0;
+  }
+  section.careers-wrapper .careers-item-wrap .carr-item h4 {
+    font-size: var(--font-16);
+  }
+  section.careers-wrapper .careers-item-wrap .carr-item p {
+    font-size: var(--font-14);
+  }
+}
+
+/***** END OF MEDIA QUERIES  *****/

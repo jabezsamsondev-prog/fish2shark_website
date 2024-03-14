@@ -202,3 +202,39 @@ section.services-wrapper
 }
 
 /***** END OF SERVICES *****/
+
+/***** MEDIA QUERIES  *****/
+
+@media only screen and (max-width: 600px) {
+  section.services-wrapper .services-list-wrap {
+    padding: 1.5rem 1rem 0;
+  }
+  section.services-wrapper .services-list-wrap .serv-list-item {
+    padding: 1.5rem;
+  }
+  section.services-wrapper .services-list-wrap .serv-list-head .serv-icon {
+    width: 4rem;
+    height: 4rem;
+    min-width: 4rem;
+    min-height: 4rem;
+    max-width: 4rem;
+    max-height: 4rem;
+  }
+  section.services-wrapper .services-list-wrap .serv-list-item .serv-icon i {
+    font-size: var(--font-22);
+  }
+  section.services-wrapper .services-list-wrap .serv-list-head h3 {
+    font-size: var(--font-18);
+  }
+  section.services-wrapper .services-list-wrap .serv-list-head h4 {
+    font-size: var(--font-14);
+    line-height: 1.5;
+  }
+  section.services-wrapper p {
+    font-size: var(--font-16);
+    max-width: 100%;
+    margin: 4.5rem 0 2.5rem;
+  }
+}
+
+/***** END OF MEDIA QUERIES  *****/

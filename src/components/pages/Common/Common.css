@@ -309,6 +309,7 @@ header.header .right-contact-options .home-contact-btn {
   transition: 0.2s ease;
   transform: scale(1);
   min-height: 4rem;
+  animation: pulse 1000ms ease infinite;
 }
 
 header.header .right-contact-options .home-contact-btn:hover {
@@ -320,6 +321,19 @@ header.header .right-contact-options .home-contact-btn img {
   max-width: 2rem;
   min-width: 2rem;
 }
+
+@keyframes pulse {
+  0% {
+    transform: scale3d(0.97, 0.97, 0.97);
+  }
+  50% {
+    transform: scale3d(1.02, 1.02, 1.02);
+  }
+  100% {
+    transform: scale3d(0.97, 0.97, 0.97);
+  }
+}
+
 /* End of Header */
 
 /* Floating Menu */
@@ -453,8 +467,8 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
 .consulting-wrap:hover {
   background: linear-gradient(
       to right,
-      rgba(20, 29, 54, 0.99) 30%,
-      rgba(0, 36, 137, 0.9)
+      rgba(20, 29, 54, 1) 30%,
+      rgba(0, 36, 137, 1)
     ),
     url("../../../images/bg_consulting.jpg");
   background-size: cover;
@@ -511,7 +525,8 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
   background: var(--neon);
   border: 2px solid var(--white);
   transition: 0.18s ease;
-  transform-origin: center;
+  transform: scale3d(1, 1, 1);
+  animation: pulse 1000ms ease infinite;
 }
 
 .consulting-wrap button.consult-btn i {
@@ -521,6 +536,18 @@ section.breadcrumbs-wrapper .container.bdc h6 span {
 .consulting-wrap button.consult-btn:hover {
   background: var(--white);
   color: var(--black-21);
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale3d(0.97, 0.97, 0.97);
+  }
+  50% {
+    transform: scale3d(1.02, 1.02, 1.02);
+  }
+  100% {
+    transform: scale3d(0.97, 0.97, 0.97);
+  }
 }
 
 /* Go To Top */

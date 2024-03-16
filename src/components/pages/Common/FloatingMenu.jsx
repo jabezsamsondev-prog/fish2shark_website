@@ -25,6 +25,15 @@ function FloatingMenu() {
               <i class="bx bxs-phone"></i>
             </li>
           </a>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            rel="noreferrer noopener"
+          >
+            <li data-content="Instagram">
+              <i class="bx bxl-instagram"></i>
+            </li>
+          </a>
           <a href="mailto:biz@fish2shark.com" rel="noreferrer noopener">
             <li data-content="Email">
               <i class="bx bx-envelope"></i>

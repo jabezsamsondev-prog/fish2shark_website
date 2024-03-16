@@ -32,6 +32,7 @@
   padding: 1rem;
   text-align: center;
   margin: 0 auto;
+  padding-bottom: 5rem;
 }
 
 .preloader-content img {
@@ -341,7 +342,7 @@ header.header .right-contact-options .home-contact-btn img {
 section.floating-menu {
   position: fixed;
   top: 30%;
-  left: 30px;
+  left: -0.25rem;
   z-index: 99;
 }
 
@@ -360,18 +361,19 @@ section.floating-menu ul li {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 4rem;
-  height: 4rem;
-  min-width: 4rem;
-  min-height: 4rem;
-  max-width: 4rem;
-  max-height: 4rem;
-  line-height: 4rem;
+  width: 4.25rem;
+  height: 4.25rem;
+  min-width: 4.25rem;
+  min-height: 4.25rem;
+  max-width: 4.25rem;
+  max-height: 4.25rem;
+  line-height: 4.25rem;
   background: var(--neon);
   box-shadow: 0 15px 15px 0 rgba(0, 0, 0, 0.1);
-  border-radius: 50%;
+  border-radius: 0 50% 50% 0;
   cursor: pointer;
   border: 2px solid var(--black-21);
+  border-left: none;
   transition: 0.19s ease all;
 }
 
@@ -393,7 +395,7 @@ section.floating-menu ul li:hover::before {
 }
 
 section.floating-menu ul li i {
-  font-size: var(--font-20);
+  font-size: var(--font-22);
   color: var(--black);
 }
 
@@ -1161,14 +1163,6 @@ section.error-404-wrapper.common-wrapper .error-404-content img {
   }
 
   /* End of Common Consulting */
-
-  /* Preloader */
-
-  .preloader-content {
-    padding-bottom: 4rem;
-  }
-
-  /* End of Preloader */
 
   /* Footer */
 

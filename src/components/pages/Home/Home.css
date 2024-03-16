@@ -744,7 +744,7 @@ section.about-wrap .about-wrap-right {
   section.home-wrapper .hero-cta-wrap button.hero-cta-btn {
     width: 100%;
     font-size: var(--font-16);
-    padding-inline: 5rem;
+    padding-inline: 2rem;
   }
 
   section.home-wrapper .hero-cta-wrap button.hero-cta-btn.whatsapp {

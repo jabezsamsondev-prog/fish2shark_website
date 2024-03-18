@@ -33,7 +33,7 @@ function About() {
             </Col>
             <Col sm="12" lg="6" md="6">
               <div className="abt-content">
-                <h6>Our Story</h6>
+                <h6>Who we are</h6>
                 <h2>
                   About the <span>Company</span>
                 </h2>

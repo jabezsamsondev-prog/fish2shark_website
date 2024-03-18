@@ -100,17 +100,19 @@ function Contact() {
             </div>
           </Col>
         </Row>
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2919.3913366940906!2d-81.2070557239968!3d42.970029471142716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882ef347d01531cf%3A0x5cb17a276e3a7b2e!2s99%20Pond%20Mills%20Rd%2C%20London%2C%20ON%20N5Z%203X3%2C%20Canada!5e0!3m2!1sen!2sin!4v1710269729541!5m2!1sen!2sin"
-          width={"100%"}
-          height={"350"}
-          style={{ border: "0" }}
-          allowfullscreen=""
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          title="Fish2Shark Location"
-          className="map-wrap"
-        ></iframe>
+      </div>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2919.3913366940906!2d-81.2070557239968!3d42.970029471142716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882ef347d01531cf%3A0x5cb17a276e3a7b2e!2s99%20Pond%20Mills%20Rd%2C%20London%2C%20ON%20N5Z%203X3%2C%20Canada!5e0!3m2!1sen!2sin!4v1710269729541!5m2!1sen!2sin"
+        width={"100%"}
+        height={"350"}
+        style={{ border: "0" }}
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Fish2Shark Location"
+        className="map-wrap"
+      ></iframe>
+      <div className="container">
         <Consulting message="I want to know more about your company!" />
       </div>
     </section>

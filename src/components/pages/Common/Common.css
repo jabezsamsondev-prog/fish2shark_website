@@ -195,7 +195,7 @@ header.header .logo-link {
 }
 
 header.header .logo-link h6 {
-  font-family: var(--muli-bold);
+  font-family: var(--bold);
   font-size: var(--font-20);
   color: var(--primary-blue);
   line-height: 1;
@@ -304,7 +304,7 @@ header.header .right-contact-options .home-contact-btn {
   gap: 7px;
   padding: 0.5rem 1.5rem;
   outline-color: transparent;
-  border: 2px solid var(--black-2e);
+  border: 2px solid var(--black-21);
   border-radius: 8px;
   background: var(--neon);
   transition: 0.2s ease;
@@ -361,13 +361,13 @@ section.floating-menu ul li {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 4.25rem;
-  height: 4.25rem;
-  min-width: 4.25rem;
-  min-height: 4.25rem;
-  max-width: 4.25rem;
-  max-height: 4.25rem;
-  line-height: 4.25rem;
+  width: 4.5rem;
+  height: 4.5rem;
+  min-width: 4.5rem;
+  min-height: 4.5rem;
+  max-width: 4.5rem;
+  max-height: 4.5rem;
+  line-height: 4.5rem;
   background: var(--neon);
   box-shadow: 0 15px 15px 0 rgba(0, 0, 0, 0.1);
   border-radius: 0 50% 50% 0;
@@ -395,7 +395,7 @@ section.floating-menu ul li:hover::before {
 }
 
 section.floating-menu ul li i {
-  font-size: var(--font-22);
+  font-size: var(--font-20);
   color: var(--black);
 }
 

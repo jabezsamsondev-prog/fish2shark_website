@@ -6,29 +6,30 @@ section.home-wrapper {
   isolation: isolate;
   padding: 12.5% 0 4rem;
   background-image: linear-gradient(
-      to right,
-      rgba(2, 0, 51, 0.95),
-      rgba(255, 1, 1, 0.35)
+      to bottom right,
+      rgba(3, 0, 97, 0.8),
+      rgba(169, 0, 0, 0.8)
     ),
     url("../../../images/herobg.jpg");
-  background-position: center -40%;
-  background-size: contain cover;
+  background-position: center top;
+  background-size: cover contain;
   background-repeat: no-repeat;
-  /* background-attachment: fixed; */
 }
 
 section.home-wrapper .text-content {
+  position: relative;
   padding: 0 0 0 0.5rem;
   isolation: isolate;
 }
 
 section.home-wrapper .text-content h1 {
   font-family: var(--extrabold);
-  font-size: 5rem;
+  font-size: 3.75rem;
   color: var(--white);
-  margin: 2rem 0;
-  letter-spacing: -0.01rem;
-  max-width: 85%;
+  letter-spacing: 0.02rem;
+  margin: 1rem 0;
+  max-width: 90%;
+  line-height: 1.4;
 }
 
 section.home-wrapper .text-content h1 span {
@@ -36,16 +37,35 @@ section.home-wrapper .text-content h1 span {
   font-family: var(--extrabold);
   color: var(--neon);
   padding-inline: 1rem;
-  letter-spacing: 1px;
-  letter-spacing: -0.2rem;
+  letter-spacing: 0.02rem;
+}
+
+section.home-wrapper .text-content h1 span[data-red] {
+  color: var(--red);
+}
+
+section.home-wrapper .text-content span[data-testid="react-typed"] span {
+  font-family: var(--extrabold);
+  font-size: 5rem;
+  color: var(--primary-blue);
+  background: var(--neon);
+  padding-inline: 1rem;
+}
+
+section.home-wrapper
+  .text-content
+  span[data-testid="react-typed"]
+  span.typed-cursor {
+  background: none;
+  color: var(--white);
 }
 
 section.home-wrapper .text-content h6 {
-  font-family: var(--muli-bold);
-  font-size: var(--font-20);
+  font-family: var(--medium);
+  font-size: var(--font-18);
   color: var(--white);
   margin: 20px 0;
-  line-height: 1.7;
+  line-height: 1.65;
   max-width: 70%;
 }
 
@@ -85,11 +105,11 @@ section.home-wrapper .hero-cta-wrap input.hero-email-input::placeholder {
 section.home-wrapper .hero-cta-wrap button.hero-cta-btn {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 10px;
   font-family: var(--muli-bold);
   font-size: var(--font-18);
   border-radius: 8px;
-  border: 3px solid var(--white);
+  border: none;
   background: var(--neon);
   color: var(--black-21);
   line-height: 1;
@@ -101,9 +121,8 @@ section.home-wrapper .hero-cta-wrap button.hero-cta-btn {
 
 section.home-wrapper .hero-cta-wrap button.hero-cta-btn.whatsapp {
   /* background: #67ff9e; */
-  background: var(--primary-blue);
-  color: var(--white);
-  border-color: var(--white);
+  background: var(--white);
+  color: var(--black-21);
 }
 
 section.home-wrapper .hero-cta-wrap button.hero-cta-btn i {
@@ -120,13 +139,13 @@ section.home-wrapper .hero-cta-wrap button.hero-cta-btn.whatsapp img {
 }
 
 section.home-wrapper .hero-cta-wrap button.hero-cta-btn:hover {
-  background: var(--black);
+  background: var(--primary-blue);
   color: var(--white);
-  border-color: var(--neon);
+  /* border-color: var(--neon); */
 }
 
 section.home-wrapper .hero-cta-wrap button.hero-cta-btn.whatsapp:hover {
-  background: var(--black);
+  background: var(--primary-blue);
   color: var(--white);
 }
 
@@ -307,13 +326,20 @@ section.home-wrapper section.services-wrap .serv-item-wrap .serv-item {
   position: relative;
   background: var(--white);
   border-radius: 12px;
-  flex-grow: 1;
   padding: 2rem;
   box-shadow: 0 7px 20px 6px rgba(0, 0, 0, 0.1);
   overflow: hidden;
   cursor: pointer;
-  margin: 1rem 0;
+  margin: 2rem 0;
   width: 100%;
+  height: 100%;
+}
+
+section.home-wrapper
+  section.services-wrap
+  .serv-item-wrap
+  .serv-item:first-child {
+  margin-top: 0;
 }
 
 section.home-wrapper
@@ -323,7 +349,7 @@ section.home-wrapper
   .serv-front {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 20px;
 }
 
 section.home-wrapper
@@ -361,10 +387,10 @@ section.home-wrapper section.services-wrap .serv-item-wrap .serv-item box-icon {
 }
 
 section.home-wrapper section.services-wrap .serv-item-wrap .serv-item h4 {
-  font-family: var(--muli-bold);
-  font-size: 1.8rem;
+  font-family: var(--semibold);
+  font-size: var(--font-18);
   color: var(--black);
-  padding-left: 0.5rem;
+  padding-left: 0;
   margin: 0;
   line-height: 1.35;
   letter-spacing: -0.5px;
@@ -703,8 +729,9 @@ section.about-wrap .about-wrap-right {
   /* Header Text */
 
   section.home-wrapper {
-    padding: 45% 0 3rem;
-    background-position: 45% top;
+    padding: 45% 0 1rem;
+    background-position: center;
+    background-size: fill;
     background-image: linear-gradient(
         to right,
         rgba(2, 0, 51, 0.9),
@@ -718,9 +745,15 @@ section.about-wrap .about-wrap-right {
   }
 
   section.home-wrapper .text-content h1 {
-    font-size: 3.15rem;
-    max-width: 95%;
+    font-size: 2.8rem;
+    max-width: 100%;
     margin-top: 1rem;
+  }
+
+  section.home-wrapper .text-content span[data-testid="react-typed"] span {
+    font-size: 3.15rem;
+    white-space: nowrap;
+    padding-inline: 0.3rem;
   }
 
   section.home-wrapper .text-content h6 {
@@ -742,9 +775,9 @@ section.about-wrap .about-wrap-right {
   }
 
   section.home-wrapper .hero-cta-wrap button.hero-cta-btn {
+    justify-content: center;
     width: 100%;
-    font-size: var(--font-16);
-    padding-inline: 2rem;
+    font-size: var(--font-18);
   }
 
   section.home-wrapper .hero-cta-wrap button.hero-cta-btn.whatsapp {

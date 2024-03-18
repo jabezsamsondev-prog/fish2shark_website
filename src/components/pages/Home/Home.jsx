@@ -2,6 +2,8 @@ import React, { useState, useEffect } from "react";
 import { Row, Col } from "reactstrap";
 import { Link } from "react-router-dom";
 import RequestCallback from "../Common/RequestCallback";
+import { ReactTyped } from "react-typed";
+
 import "./Home.css";
 
 // Image Imports
@@ -40,7 +42,7 @@ function Home() {
       in bulk as per your needs to your target audience.`,
     },
     {
-      name: "Content Creation, Scripting, Video Advertisements and Photography",
+      name: "Content Creation, End-to-End Videography and Photography",
       iconName: "video-recording",
       desc: `A brilliant video can get the attention of a
       potential customer very quickly as psychology
@@ -93,13 +95,20 @@ function Home() {
       <section className="home-wrapper">
         <div className="container">
           <Row>
-            <Col sm="12" lg="7" md="7">
+            <Col sm="12" lg="8" md="8">
               <div className="text-content">
                 <h1>
-                  Looking to
-                  <span className="underline">advertise your brand</span>in
-                  Canada? You are in the right place!
+                  Looking to<span>advertise</span>your
                 </h1>
+                <ReactTyped
+                  strings={["Businesses", "Brands", "Professional Services"]}
+                  typeSpeed={40}
+                  loop
+                  backSpeed={25}
+                  showCursor={true}
+                  backDelay={3000}
+                />
+                <h1>in Canada? You are in the right place!</h1>
                 <h6>
                   Fish2Shark is the only end-to-end advertising and marketing
                   solution you will ever need to grow your business across North
@@ -114,7 +123,7 @@ function Home() {
                   <a href="tel:+15488883355">
                     <button className="hero-cta-btn">
                       <i class="bx bx-phone-outgoing"></i>
-                      Connect via Call
+                      Call us
                     </button>
                   </a>
                   <a
@@ -124,39 +133,37 @@ function Home() {
                   >
                     <button className="hero-cta-btn whatsapp">
                       <img src={whatsappIcon} alt="WhatsApp" />
-                      Connect via WhatsApp
+                      WhatsApp
                     </button>
                   </a>
                 </div>
               </div>
             </Col>
-            <Col sm="12" lg="5" md="5">
+            <Col sm="12" lg="4" md="4">
               {/* Services */}
               <section className="services-wrap section-wrapper">
                 <div className="container">
                   <div className="serv-right">
                     <div className="serv-item-wrap">
-                      <Row>
-                        {services.map((item) => {
-                          return (
-                            <Link to="services">
-                              <div className="serv-item">
-                                <div className="serv-front">
-                                  <div className="serv-icon">
-                                    <box-icon
-                                      name={item.iconName}
-                                      type="regular"
-                                      color="#fff"
-                                    ></box-icon>
-                                  </div>
-                                  <h4>{item.name}</h4>
+                      {services.map((item) => {
+                        return (
+                          <Link to="services">
+                            <div className="serv-item">
+                              <div className="serv-front">
+                                <div className="serv-icon">
+                                  <box-icon
+                                    name={item.iconName}
+                                    type="regular"
+                                    color="#fff"
+                                  ></box-icon>
                                 </div>
-                                <i class="bx bx-right-arrow-alt arrow-cta"></i>
+                                <h4>{item.name}</h4>
                               </div>
-                            </Link>
-                          );
-                        })}
-                      </Row>
+                              <i class="bx bx-right-arrow-alt arrow-cta"></i>
+                            </div>
+                          </Link>
+                        );
+                      })}
                     </div>
                   </div>
                 </div>
@@ -206,7 +213,7 @@ function Home() {
           <Row>
             <Col sm="12" lg="6" md="6">
               <div className="common-header">
-                <h6>Choosing us is a no-brainer</h6>
+                <h6>Choose us to make a difference</h6>
                 <h2>
                   Why <span>Fish2Shark?</span>
                 </h2>

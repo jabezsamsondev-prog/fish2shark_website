@@ -19,12 +19,12 @@ section.legal-section .legal-wrap h2 {
   z-index: 1;
   display: inline-block;
   position: relative;
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-24);
 }
 
 section.legal-section .legal-wrap h2 span {
-  font-family: var(--regular);
+  font-family: var(--fregular);
   font-size: 2.5rem;
   color: var(--primary-red);
 }
@@ -55,7 +55,7 @@ section.legal-section span {
 }
 
 section.legal-section h5 {
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-16);
   margin: 1.5rem 0;
 }
@@ -76,7 +76,7 @@ section.legal-section ul li::first-letter {
 }
 
 section.legal-section .legal-wrap span.highlight {
-  font-family: var(--bold);
+  font-family: var(--fbold);
   color: var(--primary-red);
 }
 
@@ -98,7 +98,7 @@ section.legal-section-wrapper .nav .nav-item {
 
 section.legal-section-wrapper .nav .nav-item .nav-link {
   position: relative;
-  font-family: var(--medium);
+  font-family: var(--fmedium);
   font-size: var(--font-14);
   color: var(--black-61);
   border: none;

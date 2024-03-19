@@ -1,43 +1,38 @@
 /* Font Imports */
 
 @font-face {
-  font-family: "PublicSans-Light";
-  src: url("./fonts/PublicSans/PublicSans-Light.ttf");
+  font-family: "DMSans-Light";
+  src: url("./fonts/DMSans/DMSans-Light.ttf");
 }
 
 @font-face {
-  font-family: "PublicSans-Regular";
-  src: url("./fonts/PublicSans/PublicSans-Regular.ttf");
+  font-family: "DMSans-Regular";
+  src: url("./fonts/DMSans/DMSans-Regular.ttf");
 }
 
 @font-face {
-  font-family: "PublicSans-Medium";
-  src: url("./fonts/PublicSans/PublicSans-Medium.ttf");
+  font-family: "DMSans-Medium";
+  src: url("./fonts/DMSans/DMSans-Medium.ttf");
 }
 
 @font-face {
-  font-family: "PublicSans-SemiBold";
-  src: url("./fonts/PublicSans/PublicSans-SemiBold.ttf");
+  font-family: "DMSans-SemiBold";
+  src: url("./fonts/DMSans/DMSans-SemiBold.ttf");
 }
 
 @font-face {
-  font-family: "PublicSans-Bold";
-  src: url("./fonts/PublicSans/PublicSans-Bold.ttf");
+  font-family: "DMSans-Bold";
+  src: url("./fonts/DMSans/DMSans-Bold.ttf");
 }
 
 @font-face {
-  font-family: "PublicSans-ExtraBold";
-  src: url("./fonts/PublicSans/PublicSans-ExtraBold.ttf");
+  font-family: "DMSans-ExtraBold";
+  src: url("./fonts/DMSans/DMSans-ExtraBold.ttf");
 }
 
 @font-face {
-  font-family: "Muli-SemiBold";
-  src: url("./fonts/Muli/Muli-SemiBold.ttf");
-}
-
-@font-face {
-  font-family: "Muli-Bold";
-  src: url("./fonts/Muli/Muli-Bold.ttf");
+  font-family: "DMSans-Black";
+  src: url("./fonts/DMSans/DMSans-Black.ttf");
 }
 
 /* End of Font Imports */
@@ -46,14 +41,13 @@
 
 :root {
   /* Fonts */
-  --light: "PublicSans-Light";
-  --regular: "PublicSans-Regular";
-  --medium: "PublicSans-Medium";
-  --semibold: "PublicSans-SemiBold";
-  --bold: "PublicSans-Bold";
-  --extrabold: "PublicSans-ExtraBold";
-  --muli-semibold: "Muli-SemiBold";
-  --muli-bold: "Muli-Bold";
+  --flight: "DMSans-Light";
+  --fregular: "DMSans-Regular";
+  --fmedium: "DMSans-Medium";
+  --fsemibold: "DMSans-SemiBold";
+  --fbold: "DMSans-Bold";
+  --fextrabold: "DMSans-ExtraBold";
+  --fblack: "DMSans-Black";
   /* Font Size */
   --font-10: 1rem;
   --font-12: 1.2rem;
@@ -100,7 +94,7 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
-  font-family: "PublicSans-Regular", sans-serif;
+  font-family: "DMSans-Regular", sans-serif;
 }
 
 html {
@@ -159,9 +153,8 @@ section.common-wrapper .common-header {
 
 section.common-wrapper h2 {
   position: relative;
-  font-family: var(--bold);
+  font-family: var(--fbold);
   font-size: 5rem;
-  letter-spacing: -0.05rem;
   text-transform: uppercase;
 }
 
@@ -176,12 +169,12 @@ section.common-wrapper h2::before {
 }
 
 section.common-wrapper h2 span {
-  font-family: var(--bold);
+  font-family: var(--fbold);
   color: var(--primary-red);
 }
 
 section.common-wrapper h6 {
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-18);
   color: var(--primary-red);
   text-transform: uppercase;
@@ -190,7 +183,7 @@ section.common-wrapper h6 {
 }
 
 button.section-btn {
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-16);
   display: flex;
   align-items: center;
@@ -217,7 +210,7 @@ button.section-btn:hover {
 /* React Select */
 
 .input__select__control {
-  font-family: var(--medium) !important;
+  font-family: var(--fmedium) !important;
   font-size: var(--font-14) !important;
   box-shadow: none !important;
   cursor: pointer !important;
@@ -247,7 +240,7 @@ button.section-btn:hover {
 }
 
 .input__select__placeholder {
-  font-family: var(--medium) !important;
+  font-family: var(--fmedium) !important;
   color: var(--black-75) !important;
   letter-spacing: -0.02rem !important;
 }
@@ -269,7 +262,7 @@ button.section-btn:hover {
 }
 
 .custom-toast .go3958317564 {
-  font-family: var(--bold) !important;
+  font-family: var(--fbold) !important;
   padding-left: -1.5rem !important;
 }
 

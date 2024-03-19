@@ -36,16 +36,20 @@ section.contact-wrapper .contact-info-item-wrap .contact-info-item:hover i {
 }
 
 section.contact-wrapper .contact-info-item-wrap .contact-info-item h5 {
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-14);
-  color: var(--primary-red);
+  color: var(--black-75);
   margin: 1.5rem 0;
   text-transform: uppercase;
   letter-spacing: 0.19rem;
 }
 
+section.contact-wrapper .contact-info-item-wrap .contact-info-item:hover h5 {
+  color: var(--primary-red);
+}
+
 section.contact-wrapper .contact-info-item-wrap .contact-info-item h4 {
-  font-family: var(--bold);
+  font-family: var(--fbold);
   font-size: var(--font-18);
   color: var(--black);
   margin: 0;

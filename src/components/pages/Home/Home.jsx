@@ -35,7 +35,7 @@ function Home() {
   const services = [
     {
       name: "Personalized Design, Direction and Distribution of Flyers",
-      iconName: "book-content",
+      iconName: "book-open",
       desc: `The heart of business is marketing and that is
       where our part comes where we can design a
       eye-catching flyer for you, print and distribute

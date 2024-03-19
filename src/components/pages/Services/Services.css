@@ -1,7 +1,7 @@
 /***** SERVICES *****/
 
 section.services-wrapper p {
-  font-family: var(--medium);
+  font-family: var(--fmedium);
   font-size: var(--font-18);
   margin: 6rem 1rem 3rem 0;
   line-height: 1.75;
@@ -95,7 +95,7 @@ section.services-wrapper .services-list-wrap .serv-list-item .serv-icon i {
 }
 
 section.services-wrapper .services-list-wrap .serv-list-head h3 {
-  font-family: var(--bold);
+  font-family: var(--fbold);
   font-size: var(--font-22);
   color: var(--black-21);
   margin: 0 0 0.75rem 0;
@@ -110,7 +110,7 @@ section.services-wrapper .services-list-wrap .serv-list-item:hover h3 {
 }
 
 section.services-wrapper .services-list-wrap .serv-list-head h4 {
-  font-family: var(--muli-semibold);
+  font-family: var(--fsemibold);
   font-size: 1.65rem;
   color: var(--black-2e);
   margin: 1rem 0;
@@ -122,7 +122,7 @@ section.services-wrapper .services-list-wrap .serv-list-item:hover h4 {
 }
 
 section.services-wrapper .services-list-wrap .serv-list-head h6 {
-  font-family: var(--medium);
+  font-family: var(--fmedium);
   font-size: var(--font-12);
   color: var(--black-75);
   letter-spacing: 1px;
@@ -130,7 +130,7 @@ section.services-wrapper .services-list-wrap .serv-list-head h6 {
 
 section.services-wrapper .services-list-wrap .serv-list-head h6 span {
   display: block;
-  font-family: var(--bold);
+  font-family: var(--fbold);
   font-size: var(--font-20);
   color: var(--primary-red);
   margin: 0.5rem 0;
@@ -171,7 +171,7 @@ section.services-wrapper
   .serv-list-content
   .sr-rt-item
   h5 {
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-14);
   color: var(--black-21);
   margin: 0;
@@ -184,7 +184,7 @@ section.services-wrapper
   .serv-list-content
   .sr-rt-item
   h4 {
-  font-family: var(--bold);
+  font-family: var(--fbold);
   font-size: var(--font-16);
   color: var(--primary-red);
   margin: 0;
@@ -197,7 +197,7 @@ section.services-wrapper
   .sr-rt-item
   h4
   a {
-  font-family: var(--bold);
+  font-family: var(--fbold);
   color: var(--primary-blue);
 }
 

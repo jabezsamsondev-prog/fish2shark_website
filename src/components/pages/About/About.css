@@ -15,7 +15,7 @@ section.about-wrapper .abt-body {
 
 section.about-wrapper .abt-body p,
 section.about-wrapper p {
-  font-family: var(--muli-semibold);
+  font-family: var(--fmedium);
   font-size: var(--font-18);
   color: var(--black-21);
   line-height: 1.75;
@@ -55,8 +55,65 @@ section.about-wrapper .abt-img-left:hover img {
   transform: scale3d(1.1, 1.1, 1.1);
 }
 
-/***** END OF ABOUT *****/
+section.about-wrapper .mvv-items-wrap {
+  margin: 3rem 0 5rem;
+}
 
+section.about-wrapper .mvv-items-wrap .mvv-item {
+  height: 100%;
+  padding: 0;
+  border-radius: 16px;
+  background: var(--light-f5);
+  overflow: hidden;
+  transition: 0.18s ease all;
+}
+
+section.about-wrapper .mvv-items-wrap .mvv-item:hover {
+  background: var(--white);
+  box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.1);
+}
+
+section.about-wrapper .mvv-items-wrap .mvv-item .mvv-img {
+  width: 100%;
+  overflow: hidden;
+}
+
+section.about-wrapper .mvv-items-wrap .mvv-item .mvv-img img {
+  width: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform: scale3d(1, 1, 1);
+  transition: 500ms ease transform;
+}
+
+section.about-wrapper .mvv-items-wrap .mvv-item .mvv-img:hover img {
+  transform: scale3d(1.1, 1.1, 1.1);
+}
+
+section.about-wrapper .mvv-items-wrap .mvv-item .mvv-body {
+  height: 100%;
+  padding: 2.5rem;
+}
+
+section.about-wrapper .mvv-items-wrap .mvv-item .mvv-body h4 {
+  font-family: var(--fbold);
+  font-size: var(--font-20);
+}
+
+section.about-wrapper .mvv-items-wrap .mvv-item:hover h4 {
+  color: var(--primary-red);
+}
+
+section.about-wrapper .mvv-items-wrap .mvv-item .mvv-body p {
+  font-family: var(--fregular);
+  font-size: 1.7rem;
+  color: var(--black-21);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/***** END OF ABOUT *****/
 
 /***** MEDIA QUERIES  *****/
 
@@ -70,12 +127,11 @@ section.about-wrapper .abt-img-left:hover img {
   section.about-wrapper .abt-body {
     margin-top: 3.5rem;
   }
-  section.about-wrapper .abt-body p, section.about-wrapper p {
+  section.about-wrapper .abt-body p,
+  section.about-wrapper p {
     font-size: var(--font-16);
     line-height: 1.5;
   }
 }
-
-
 
 /***** END OF MEDIA QUERIES  *****/

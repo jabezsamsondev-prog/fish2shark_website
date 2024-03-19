@@ -7,6 +7,9 @@ import "./About.css";
 // Image Imports
 
 import aboutImg from "../../../images/about.jpg";
+import vision from "../../../images/vision.jpg";
+import mission from "../../../images/mission.jpg";
+import values from "../../../images/values.jpg";
 
 // End of Image Imports
 
@@ -81,6 +84,52 @@ function About() {
                 marketing solutions to choose from making us the ultimate choice
                 for your marketing needs.
               </p>
+            </Col>
+          </Row>
+        </div>
+        <div className="mvv-items-wrap">
+          <Row>
+            <Col sm="12" lg="4" md="4">
+              <div className="mvv-item">
+                <div className="mvv-img">
+                  <img src={vision} alt="Vision" />
+                </div>
+                <div className="mvv-body">
+                  <h4>Our Vision</h4>
+                  <p>
+                    To create a customer-first, personalized approach for
+                    marketing solutions.
+                  </p>
+                </div>
+              </div>
+            </Col>
+            <Col sm="12" lg="4" md="4">
+              <div className="mvv-item">
+                <div className="mvv-img">
+                  <img src={mission} alt="Mission" />
+                </div>
+                <div className="mvv-body">
+                  <h4>Our Mission</h4>
+                  <p>
+                    To provide the best advertising and marketing solution at an
+                    affordable cost.
+                  </p>
+                </div>
+              </div>
+            </Col>
+            <Col sm="12" lg="4" md="4">
+              <div className="mvv-item">
+                <div className="mvv-img">
+                  <img src={values} alt="Values" />
+                </div>
+                <div className="mvv-body">
+                  <h4>Our Values</h4>
+                  <p>
+                    To be consistent in what we do and stay focused on solving
+                    customer's problems at affordable cost.
+                  </p>
+                </div>
+              </div>
             </Col>
           </Row>
         </div>

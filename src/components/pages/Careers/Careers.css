@@ -39,7 +39,7 @@ section.careers-wrapper .intern-banner:hover img {
 }
 
 section.careers-wrapper .careers-header h4 {
-  font-family: var(--extrabold);
+  font-family: var(--fblack);
   font-size: 5rem;
   color: var(--black-21);
   letter-spacing: normal;
@@ -54,7 +54,7 @@ section.careers-wrapper .careers-header h4 span {
 }
 
 section.careers-wrapper .careers-header h5 {
-  font-family: var(--extrabold);
+  font-family: var(--fextrabold);
   font-size: var(--font-20);
   color: var(--primary-red);
   letter-spacing: normal;
@@ -63,7 +63,7 @@ section.careers-wrapper .careers-header h5 {
 }
 
 section.careers-wrapper .careers-header p {
-  font-family: var(--muli-semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-18);
   color: var(--black-21);
   text-transform: initial;
@@ -73,7 +73,7 @@ section.careers-wrapper .careers-header p {
 }
 
 section.careers-wrapper .careers-header h6 {
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-18);
   color: var(--primary-red);
   text-transform: uppercase;
@@ -99,7 +99,7 @@ section.careers-wrapper .resumes-email i {
 }
 
 section.careers-wrapper .resumes-email h5 {
-  font-family: var(--muli-bold);
+  font-family: var(--fbold);
   font-size: var(--font-18);
   color: var(--black-21);
   margin: 1rem 0;
@@ -107,13 +107,13 @@ section.careers-wrapper .resumes-email h5 {
 }
 
 section.careers-wrapper .resumes-email h5 span {
-  font-family: var(--muli-bold);
+  font-family: var(--fbold);
   color: var(--primary-red);
   margin: 0;
 }
 
 section.careers-wrapper h3 {
-  font-family: var(--bold);
+  font-family: var(--fbold);
   font-size: var(--font-20);
   color: var(--black-21);
   margin: 2rem 0;
@@ -143,7 +143,7 @@ section.careers-wrapper .careers-item-wrap .carr-item:hover {
 }
 
 section.careers-wrapper .careers-item-wrap .carr-item h4 {
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-18);
   color: var(--black-61);
   margin: 0;
@@ -156,7 +156,7 @@ section.careers-wrapper .careers-item-wrap .carr-item h6 {
   display: flex;
   align-items: center;
   gap: 2px;
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-14);
   color: var(--primary-red);
   text-transform: initial;
@@ -168,7 +168,7 @@ section.careers-wrapper .careers-item-wrap .carr-item h5 {
   display: flex;
   align-items: center;
   gap: 5px;
-  font-family: var(--medium);
+  font-family: var(--fmedium);
   font-size: var(--font-14);
   color: var(--black-61);
   margin: 1.5rem 0 0.5rem;
@@ -184,7 +184,7 @@ section.careers-wrapper .careers-item-wrap .carr-item p {
   display: flex;
   align-items: center;
   gap: 5px;
-  font-family: var(--semibold);
+  font-family: var(--fsemibold);
   font-size: var(--font-16);
   color: var(--black-21);
   margin: 0;

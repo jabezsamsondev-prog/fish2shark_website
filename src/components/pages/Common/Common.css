@@ -148,7 +148,7 @@
 
 .header-top .header-content a.header-links {
   font-family: var(--fsemibold);
-  font-size: var(--font-14);
+  font-size: 1.5rem;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -247,13 +247,15 @@ header.header ul.header-menu-items a.menu-link {
 }
 
 header.header ul.header-menu-items li {
-  font-family: var(--fsemibold);
-  font-size: 1.7rem;
+  font-family: var(--fmedium);
+  font-size: var(--font-16);
   color: var(--black-2e);
   padding: 0;
   border-radius: 4px;
   transition: 200ms ease;
   overflow: hidden;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 header.header ul.header-menu-items li:hover {
@@ -266,6 +268,7 @@ header.header ul.header-menu-items a.menu-link.active {
 }
 
 header.header ul.header-menu-items a.menu-link.active li {
+  font-family: var(--fsemibold);
   color: var(--primary-red);
 }
 
@@ -808,9 +811,8 @@ footer.footer .logo-text h5 {
 }
 
 footer.footer .logo-text p {
-  font-family: var(--fmedium);
   font-size: var(--font-16);
-  color: var(--black-21);
+  color: var(--black-61);
   max-width: 90%;
   line-height: 1.65;
 }
@@ -865,7 +867,6 @@ footer.footer ul.footer-contact-info-wrap li a:hover h6 {
 footer.footer ul.footer-links-info-wrap li a {
   display: inline-flex;
   align-items: center;
-  font-family: var(--fsemibold);
   font-size: var(--font-16);
   color: var(--black-21);
   padding: 0.75rem 0;

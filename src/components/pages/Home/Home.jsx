@@ -181,6 +181,10 @@ function Home() {
             <span>Scroll for more</span>
           </div>
         </div>
+        {/* <video className="home-wrapper-video" autoPlay loop muted playsInline>
+          <source src={main_video} type="video/mp4" />
+        </video>
+        <div className="home-wrapper-video-overlay"></div> */}
       </section>
       {/* Consulting */}
       <section className="home-consulting-wrap">

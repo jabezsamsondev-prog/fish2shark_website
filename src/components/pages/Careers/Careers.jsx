@@ -14,6 +14,7 @@ import careersImg_2 from "../../../images/careerImage_2.jpg";
 import careersImg_3 from "../../../images/careerImage_3.jpg";
 import careersImg_4 from "../../../images/careerImage_4.jpg";
 import careersImg_5 from "../../../images/careerImage_5.jpg";
+import careersImg_6 from "../../../images/careerImage_6.jpg";
 
 // End of Image Imports
 
@@ -60,6 +61,7 @@ function Careers() {
     { title: "Careers 3", imgURL: careersImg_3 },
     { title: "Careers 4", imgURL: careersImg_4 },
     { title: "Careers 5", imgURL: careersImg_5 },
+    { title: "Careers 6", imgURL: careersImg_6 },
   ];
 
   return (

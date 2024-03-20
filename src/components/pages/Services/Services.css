@@ -96,7 +96,7 @@ section.services-wrapper .services-list-wrap .serv-list-item .serv-icon i {
 
 section.services-wrapper .services-list-wrap .serv-list-head h3 {
   font-family: var(--fbold);
-  font-size: var(--font-22);
+  font-size: var(--font-20);
   color: var(--black-21);
   margin: 0 0 0.75rem 0;
   letter-spacing: -0.05rem;
@@ -110,7 +110,7 @@ section.services-wrapper .services-list-wrap .serv-list-item:hover h3 {
 }
 
 section.services-wrapper .services-list-wrap .serv-list-head h4 {
-  font-family: var(--fsemibold);
+  font-family: var(--fmedium);
   font-size: 1.65rem;
   color: var(--black-2e);
   margin: 1rem 0;

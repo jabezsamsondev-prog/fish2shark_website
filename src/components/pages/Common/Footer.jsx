@@ -83,10 +83,10 @@ function Footer() {
                 <img src={logo} alt="Logo" />
               </div>
               <div className="logo-text">
-                <h5>Fish2Shark Inc.</h5>
+                <h5>Fish2shark Inc.</h5>
                 <p>
                   We are a Marketing Agency based out of Ontario, Canada
-                  offering a plethora of offline marketing solutions for your
+                  offering a plethora of offline and online marketing solutions for your
                   business.
                 </p>
               </div>
@@ -104,12 +104,12 @@ function Footer() {
                 </li>
                 <li>
                   <a
-                    href="mailto:biz@fish2shark.com"
+                    href="mailto:support@fish2shark.com"
                     rel="noreferrer noopener"
                     target="_blank"
                   >
                     <i class="bx bx-envelope"></i>
-                    <h6>biz@fish2shark.com</h6>
+                    <h6>support@fish2shark.com</h6>
                   </a>
                 </li>
                 <li>
@@ -169,8 +169,8 @@ function Footer() {
                 <li>
                   <h6>
                     Send your resumes to{" "}
-                    <a href="mailto:biz@fish2shark.com">
-                      <span>biz@fish2shark.com</span>
+                    <a href="mailto:support@fish2shark.com">
+                      <span>support@fish2shark.com</span>
                     </a>
                   </h6>
                 </li>
@@ -216,22 +216,34 @@ function Footer() {
                     <i class="bx bxl-whatsapp"></i>
                   </li>
                 </a>
-                <li>
-                  <i class="bx bxl-facebook-circle"></i>
-                </li>
-                <li>
-                  <i class="bx bxl-instagram"></i>
-                </li>
-                <li>
+                <a
+                  href="https://www.facebook.com/Fish2shark/"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <li>
+                    <i class="bx bxl-facebook-circle"></i>
+                  </li>
+                </a>
+                <a
+                  href="https://www.instagram.com/fish2shark2024/"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <li>
+                    <i class="bx bxl-instagram"></i>
+                  </li>
+                </a>
+                {/* <li>
                   <img src={x} alt="X" />
-                </li>
+                </li> */}
               </ul>
             </Col>
           </Row>
         </div>
         <div className="footer-bottom">
           <p className="copy-text">
-            {new Date().getFullYear()} &copy; Fish2Shark Inc. | All Rights
+            {new Date().getFullYear()} &copy; fish2shark Inc. | All Rights
             Reserved <span>&#x2022;</span>{" "}
             <Link to="/legal">Terms and Conditions</Link>
           </p>

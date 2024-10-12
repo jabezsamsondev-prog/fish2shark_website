@@ -36,12 +36,12 @@ function Header() {
     <>
       <div className="header-top">
         <div className="container header-content">
-          <h6>Fish2Shark Inc., Ontario, CA</h6>
+          <h6>fish2shark Inc., Ontario, CA</h6>
           <ul className="header-top-right">
             <li className="mob-hide">
-              <a href="mailto:biz@fish2shark.com" className="header-links">
+              <a href="mailto:support@fish2shark.com" className="header-links">
                 <i class="bx bxs-envelope"></i>
-                biz@fish2shark.com
+                support@fish2shark.com
               </a>
             </li>
             <span className="mob-hide">&#9679;</span>

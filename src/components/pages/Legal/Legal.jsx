@@ -10,7 +10,7 @@ import GDPR from "./GDPR";
 function Legal() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Terms & Conditions | Fish2Shark Inc., Ontario, CA";
+    document.title = "Terms & Conditions | Fish2shark Inc., Ontario, CA";
   }, []);
   //   Tabs
   const [activeTab, setActiveTab] = useState("1");
@@ -27,7 +27,7 @@ function Legal() {
                 onClick={() => {
                   toggle("1");
                   document.title =
-                    "Terms & Conditions | Fish2Shark Inc., Ontario, CA";
+                    "Terms & Conditions | Fish2shark Inc., Ontario, CA";
                 }}
               >
                 Terms &amp; Conditions
@@ -39,7 +39,7 @@ function Legal() {
                 onClick={() => {
                   toggle("2");
                   document.title =
-                    "Privacy Policy | Fish2Shark Inc., Ontario, CA";
+                    "Privacy Policy | Fish2shark Inc., Ontario, CA";
                 }}
               >
                 Privacy Policy
@@ -51,7 +51,7 @@ function Legal() {
                 onClick={() => {
                   toggle("3");
                   document.title =
-                    "General Data Protection Regulation Policy | Fish2Shark Inc., Ontario, CA";
+                    "General Data Protection Regulation Policy | Fish2shark Inc., Ontario, CA";
                 }}
               >
                 General Data Protection Regulation Compliance

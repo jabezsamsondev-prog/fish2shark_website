@@ -15,13 +15,14 @@ import wcu_personalized from "../../../images/wcu_personalized.jpg";
 import wcu_customer from "../../../images/wcu_customer.jpg";
 import whatsappIcon from "../../../images/whatsapp.svg";
 import consulting from "../../../images/consulting.gif";
+import star_icon from "../../../images/star_icon.png";
 
 // End of Image Imports
 
 function Home() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
+    document.title = `Fish2shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2shark Inc., Ontario, CA`;
   }, []);
 
   // Modal
@@ -42,8 +43,8 @@ function Home() {
       in bulk as per your needs to your target audience.`,
     },
     {
-      name: "Content Creation, End-to-End Videography and Photography",
-      iconName: "video-recording",
+      name: "Programmatic Advertisement with Ad Banners",
+      iconName: "laptop",
       desc: `A brilliant video can get the attention of a
       potential customer very quickly as psychology
       suggests. We offer product Photography,
@@ -110,7 +111,7 @@ function Home() {
                 />
                 <h1>in Canada? You are in the right place!</h1>
                 <h6>
-                  Fish2Shark is the only end-to-end advertising and marketing
+                  Fish2shark is the only end-to-end advertising and marketing
                   solution you will ever need to grow your business across North
                   America.
                 </h6>
@@ -219,10 +220,10 @@ function Home() {
               <div className="common-header">
                 <h6>Choose us to make a difference</h6>
                 <h2>
-                  Why <span>Fish2Shark?</span>
+                  Why <span>Fish2shark?</span>
                 </h2>
                 <p>
-                  We at Fish2Shark are focused to provide the best service out
+                  We at Fish2shark are focused to provide the best service out
                   there with personalized marketing solutions along with free
                   consulting and long-term support. We stand apart from the
                   market in offering you a complete package of service ranging
@@ -289,7 +290,7 @@ function Home() {
                   About <span>Us</span>
                 </h2>
                 <p>
-                  As a cohesive unit, Fish2Shark was initiated in Ontario,
+                  As a cohesive unit, Fish2shark was initiated in Ontario,
                   Canada with an intention to provide the ultimate marketing
                   solution in North America. Our prime goal is to make a
                   early-bird startup survive the competition which aptly
@@ -310,6 +311,63 @@ function Home() {
               </div>
             </Col>
           </Row>
+        </div>
+      </section>
+      {/* FAQ */}
+      <section className="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div className="faq-item-wrap">
+          <div className="faq-item">
+            <h4>What is the response time for my enquiry?</h4>
+            <h6>
+              We will try our level best to respond to your queries as soon as
+              possible. It generally takes a maximum time of 2 - 3 business
+              days.
+            </h6>
+          </div>
+          <div className="faq-item">
+            <h4>Can I customize my schedule for the consultancy?</h4>
+            <h6>
+              Yes, of course! You can customize your schedule when you opt for
+              our consultancy as per your desired timeframe. You just need to
+              inform us before 24 hours and we will do the needful.
+            </h6>
+          </div>
+          <div className="faq-item">
+            <h4>
+              How can I know the status of my application when I apply for an
+              internship with you?
+            </h4>
+            <h6>
+              We will contact you at the earliest if you're shortlisted or you
+              can contact us anytime to our WhatsApp or Email to know the status
+              of your application.
+            </h6>
+          </div>
+          <div className="faq-item">
+            <h4>Which is the right service for me?</h4>
+            <h6>
+              We will understand your need and suggest the best service for you.
+              Our experts will walk you through all the services helping you
+              pick the perfect service that caters to your business needs. You
+              can also choose multiple products to avail special discounts!
+            </h6>
+          </div>
+        </div>
+      </section>
+      {/* Rating */}
+      <section className="rating-section">
+        <div className="container">
+          <div className="rating-text">
+            <h2>
+              We have over 300 happy clients and look what they have rated
+              us on average
+            </h2>
+            <h5>
+              <img src={star_icon} alt="Star" />
+              4.8 / 5
+            </h5>
+          </div>
         </div>
       </section>
       <RequestCallback

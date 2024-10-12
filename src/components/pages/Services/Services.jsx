@@ -14,14 +14,14 @@ import servicesImg from "../../../images/services.jpg";
 function Services() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `Our Services - Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
+    document.title = `Our Services - Fish2shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2shark Inc., Ontario, CA`;
   }, []);
 
   const servicesList = [
     {
       title: "Adveristing via Flyers",
       subtitle:
-        "A flyer is the most ancient way of marketing your business but an effective one since your prospect gets a physical copy of your business information which can also potential spread through word of mouth. We design inspiring flyers to showcase your business and we distribute them for you.",
+        "A flyer is the most ancient way of marketing your business but an effective one since your prospect gets a physical copy of your business information which can also potentially spread through word of mouth. We design inspiring flyers to showcase your business and we distribute them by running a  campaign for you to your target audience.",
       iconName: "book-content",
       categories: [
         {
@@ -167,7 +167,7 @@ function Services() {
       categories: [
         {
           type: "Inventory Storage",
-          price: "CA$ 99 / per month",
+          price: "CA$ 149 / per month",
         },
         {
           type: "For Enquiry",
@@ -242,6 +242,36 @@ function Services() {
         </div>
         <div className="services-list-wrap">
           <Row>
+            <Col sm="12" lg="12" md="12">
+              <div className="serv-list-item highlighted">
+                <div className="serv-list-head">
+                  <div className="serv-icon">
+                    <i class="bx bx-laptop"></i>
+                  </div>
+                  <div>
+                    <h3>Programmatic Advertisements</h3>
+                    <h4>
+                      We offer programmatic advertisements by displaying ad
+                      banners in various targeted websites to register your
+                      online presence to your potential audience which is a key
+                      factor in the modern day of internet.
+                    </h4>
+                  </div>
+                </div>
+                <div className="serv-list-content">
+                  <div className="sr-rt-item">
+                    <h5>Programmatic Ads</h5>
+                    <h4>CA$ 499</h4>
+                  </div>
+                  <div className="sr-rt-item">
+                    <h5>For Enquiry</h5>
+                    <h4>
+                      <Link to="/contact">Contact Us</Link>
+                    </h4>
+                  </div>
+                </div>
+              </div>
+            </Col>
             {servicesList.map((item) => {
               return (
                 <Col sm="12" lg="4" md="6">

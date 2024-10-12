@@ -3,7 +3,7 @@
 section.home-wrapper {
   position: relative;
   z-index: 1;
-  padding: 12.5% 0 4rem;
+  padding: 12.5% 0 6rem;
   background-image: linear-gradient(
       to right,
       rgba(2, 0, 69, 0.95),
@@ -747,6 +747,115 @@ section.about-wrap .about-wrap-right {
 
 /* End of About */
 
+/* FAQ */
+
+section.faq-section {
+  max-width: 60%;
+  margin: 0 auto;
+  padding: 7rem 0;
+}
+
+section.faq-section h2 {
+  font-size: var(--font-28);
+  font-family: var(--fbold);
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+section.faq-section .faq-item-wrap {
+  margin: 0;
+  padding: 0;
+}
+
+section.faq-section .faq-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--black-21);
+}
+
+section.faq-section .faq-item:last-child {
+  border-bottom: none;
+}
+
+section.faq-section .faq-item h4 {
+  font-family: var(--fsemibold);
+  font-size: var(--font-18);
+  margin-bottom: 1.25rem;
+}
+
+section.faq-section .faq-item h6 {
+  font-family: var(--fregular);
+  font-size: var(--font-16);
+  line-height: 1.6;
+}
+
+/* End of FAQ */
+
+/* Rating */
+
+section.rating-section {
+  position: relative;
+  padding: 0;
+  background: url("../../../images/rating_banner.jpg");
+  background-size: contain;
+  background-position: center;
+  height: 100%;
+  min-height: 50vh;
+}
+
+section.rating-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(2, 0, 69, 0.7),
+    rgba(3, 1, 71, 0.85) 80%
+  );
+}
+
+section.rating-section .rating-text {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  min-height: 50vh;
+}
+
+section.rating-section h2 {
+  font-family: var(--fbold);
+  font-size: 3.75rem;
+  color: var(--white);
+  text-align: center;
+  max-width: 70%;
+  margin: 0 auto;
+}
+
+section.rating-section h5 {
+  font-family: var(--fbold);
+  font-size: 5rem;
+  color: #ffc107;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  margin: 3.5rem 0 0;
+}
+
+section.rating-section h5 img {
+  width: 5rem;
+  min-width: 5rem;
+  max-width: 5rem;
+}
+
+/* End of Rating */
+
 /***** END OF HOME STYLES *****/
 
 /***** MEDIA QUERIES  *****/
@@ -756,14 +865,15 @@ section.about-wrap .about-wrap-right {
 
   section.home-wrapper {
     padding: 45% 0 1rem;
-    background-position: center;
-    background-size: fill;
     background-image: linear-gradient(
         to right,
-        rgba(2, 0, 51, 0.9),
-        rgba(115, 0, 0, 0.75)
+        rgba(2, 0, 69, 0.95),
+        rgba(180, 0, 0, 0.5) 80%
       ),
       url("../../../images/herobg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 42% top;
   }
 
   section.home-wrapper .text-content {
@@ -927,6 +1037,69 @@ section.about-wrap .about-wrap-right {
   }
 
   /* End of Home About */
+
+  /* FAQ */
+
+  section.faq-section {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 3rem 1.75rem;
+  }
+
+  section.faq-section h2 {
+    font-size: var(--font-24);
+    text-align: left;
+    margin-bottom: 1rem;
+  }
+
+  section.faq-section .faq-item h4 {
+    font-size: var(--font-16);
+    margin-bottom: 1rem;
+    line-height: 1.5;
+  }
+
+  section.faq-section .faq-item h6 {
+    font-size: var(--font-14);
+    line-height: 1.6;
+  }
+  /* End of FAQ */
+  /* Rating */
+
+  section.rating-section {
+    position: relative;
+    padding: 0;
+    height: 100%;
+    min-height: 30vh;
+  }
+
+  section.rating-section .rating-text {
+    min-height: 30vh;
+  }
+
+  section.rating-section h2 {
+    font-family: var(--fbold);
+    font-size: 2.25rem;
+    color: var(--white);
+    line-height: 1.4;
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 1rem;
+  }
+
+  section.rating-section h5 {
+    gap: 10px;
+    font-size: 3rem;
+    margin-top: 1.5rem;
+  }
+
+  section.rating-section h5 img {
+    width: 3rem;
+    min-width: 3rem;
+    max-width: 3rem;
+  }
+
+  /* End of Rating */
 }
 
 /***** END OF MEDIA QUERIES  *****/

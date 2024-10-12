@@ -13,7 +13,7 @@ function Privacy() {
           Privacy <span>Policy</span>
         </h2>
         <p>
-          At Fish2Shark, accessible from{" "}
+          At Fish2shark, accessible from{" "}
           <a
             href="https://www.fish2shark.com"
             target="_blank"
@@ -23,7 +23,7 @@ function Privacy() {
           </a>
           , one of our main priorities is the privacy of our visitors. This
           Privacy Policy document contains types of information that is
-          collected and recorded by Fish2Shark and how we use it.
+          collected and recorded by Fish2shark and how we use it.
         </p>
         <p>
           If you have additional questions or require more information about our
@@ -32,7 +32,7 @@ function Privacy() {
         <p>
           This Privacy Policy applies only to our online activities and is valid
           for visitors to our website with regards to the information that they
-          shared and/or collect in Fish2Shark. This policy is not applicable to
+          shared and/or collect in Fish2shark. This policy is not applicable to
           any information collected offline or via channels other than this
           website.
         </p>
@@ -76,7 +76,7 @@ function Privacy() {
         </ul>
         <h5>Log Files</h5>
         <p>
-          Fish2Shark follows a standard procedure of using log files. These
+          Fish2shark follows a standard procedure of using log files. These
           files log visitors when they visit websites. All hosting companies do
           this as part of hosting services' analytics. The information collected
           by log files include internet protocol (IP) addresses, browser type,
@@ -89,17 +89,17 @@ function Privacy() {
         <h5>Advertising Partners Privacy Policies</h5>
         <p>
           You may consult this list to find the Privacy Policy for each of the
-          advertising partners of Fish2Shark. Third-party ad servers or ad
+          advertising partners of Fish2shark. Third-party ad servers or ad
           networks use technologies like cookies, JavaScript, or Web Beacons
           that are used in their respective advertisements and links that appear
-          on Fish2Shark, which are sent directly to users' browsers. They
+          on Fish2shark, which are sent directly to users' browsers. They
           automatically receive your IP address when this occurs. These
           technologies are used to measure the effectiveness of their
           advertising campaigns and/or to personalize the advertising content
           that you see on websites that you visit.
         </p>
         <p>
-          Note that Fish2Shark has no access to or control over these cookies
+          Note that Fish2shark has no access to or control over these cookies
           that are used by third-party advertisers.
         </p>
         <h5>Third Party Privacy Policies</h5>
@@ -124,7 +124,7 @@ function Privacy() {
         <hr />
         <p>
           You can contact us via email at{" "}
-          <span className="highlight">biz@fish2shark.com</span> for any futher
+          <span className="highlight">support@fish2shark.com</span> for any futher
           queries or clarifications.
         </p>
       </div>

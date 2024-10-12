@@ -21,8 +21,9 @@ import careersImg_6 from "../../../images/careerImage_6.jpg";
 function Careers() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `Careers - Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
+    document.title = `Careers - Fish2shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2shark Inc., Ontario, CA`;
   }, []);
+
   const careersList = [
     {
       title: "Graphic Designer Intern",
@@ -39,6 +40,15 @@ function Careers() {
       location: "Work from Home",
       skills: "Sales & Marketing Management",
     },
+  ];
+
+  const rolesList = [
+    "We are looking for candidates who are energetic, keen in learning, hard-working and who are ready to prove their core competencies.",
+    "The candidate should have the ability to build a conversation with clients and build a prospect for conversion of sales.",
+    "The work timing will be based on the Canadian EST and the candidate should be able to adapt to it.",
+    "The tasks assigned from time to time are expected to be completed at the stipulated time.",
+    "This internship attracts a high pay for top performing candidates and certificates will be provided as well for the internship period.",
+    "Anyone can apply for this internship regardless of the nationality, race or gender.",
   ];
 
   const options = {
@@ -86,14 +96,14 @@ function Careers() {
                 and make a difference in the world of marketing.
               </p>
               <a
-                href="mailto:biz@fish2shark.com"
+                href="mailto:support@fish2shark.com"
                 rel="noreferrer noopener"
                 target="_blank"
               >
                 <div className="resumes-email">
                   <i class="bx bx-mail-send"></i>
                   <h5>
-                    Send your resumes at <span>biz@fish2shark.com</span> to
+                    Send your resumes at <span>support@fish2shark.com</span> to
                     apply for the internship
                   </h5>
                 </div>
@@ -134,6 +144,19 @@ function Careers() {
               </div>
             );
           })}
+        </div>
+        <h3>Job Description</h3>
+        <div className="role-item-wrap">
+          <ul className="role-item">
+            {rolesList.map((item) => {
+              return (
+                <li>
+                  <i class="bx bx-check"></i>
+                  {item}
+                </li>
+              );
+            })}
+          </ul>
         </div>
         <Consulting
           title="Get Free Consulting"

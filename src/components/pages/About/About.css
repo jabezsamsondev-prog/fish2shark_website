@@ -132,6 +132,13 @@ section.about-wrapper .mvv-items-wrap .mvv-item .mvv-body p {
     font-size: var(--font-16);
     line-height: 1.5;
   }
+  section.about-wrapper .mvv-items-wrap .mvv-item {
+    height: calc(100% - 2rem);
+    margin-bottom: 2rem;
+  }
+  section.about-wrapper .mvv-items-wrap .mvv-item:last-child {
+    margin-bottom: 0;
+  }
 }
 
 /***** END OF MEDIA QUERIES  *****/

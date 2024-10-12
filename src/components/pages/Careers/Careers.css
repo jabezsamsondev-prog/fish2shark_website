@@ -116,7 +116,7 @@ section.careers-wrapper h3 {
   font-family: var(--fbold);
   font-size: var(--font-20);
   color: var(--black-21);
-  margin: 2rem 0;
+  margin: 1.5rem 0;
 }
 
 section.careers-wrapper .careers-item-wrap {
@@ -133,13 +133,27 @@ section.careers-wrapper .careers-item-wrap .carr-item {
   transition: 0.18s ease;
   margin-bottom: 2rem;
   flex-basis: 100%;
-  border: 1px solid var(--light-e0);
+  border: none;
+  border-top: 4px solid transparent;
+  transition: 0.18s ease;
 }
 
 section.careers-wrapper .careers-item-wrap .carr-item:hover {
   background: var(--white);
   box-shadow: 0 15px 25px 0 rgba(241, 11, 11, 0.2);
-  border-color: transparent;
+  border-top: 4px solid var(--primary-red);
+  animation: changeColor 1500ms forwards ease;
+}
+
+@keyframes changeColor {
+  from {
+    border-top: 4px solid var(--primary-red);
+    box-shadow: 0 15px 25px 0 rgba(241, 11, 11, 0.2);
+  }
+  to {
+    border-top: 4px solid #228c22;
+    box-shadow: 0 15px 25px 0 rgba(34, 140, 34, 0.2);
+  }
 }
 
 section.careers-wrapper .careers-item-wrap .carr-item h4 {
@@ -162,6 +176,20 @@ section.careers-wrapper .careers-item-wrap .carr-item h6 {
   text-transform: initial;
   letter-spacing: -0.02rem;
   margin: 0.75rem 0;
+}
+
+section.careers-wrapper .careers-item-wrap .carr-item:hover h6 {
+  color: var(--primary-red);
+  animation: changeTextColor 1500ms forwards ease;
+}
+
+@keyframes changeTextColor {
+  from {
+    color: var(--primary-red);
+  }
+  to {
+    color: #228c22;
+  }
 }
 
 section.careers-wrapper .careers-item-wrap .carr-item h5 {
@@ -188,6 +216,31 @@ section.careers-wrapper .careers-item-wrap .carr-item p {
   font-size: var(--font-16);
   color: var(--black-21);
   margin: 0;
+}
+
+section.careers-wrapper .role-item-wrap {
+  margin-bottom: 3rem;
+}
+
+section.careers-wrapper ul.role-item {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+section.careers-wrapper ul li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-family: var(--fmedium);
+  font-size: var(--font-16);
+  color: var(--black);
+  padding: 0.5rem 0;
+}
+
+section.careers-wrapper ul li i {
+  font-size: var(--font-18);
+  color: var(--teal);
 }
 
 /***** END OF CAREERS  *****/

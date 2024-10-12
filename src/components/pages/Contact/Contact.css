@@ -21,8 +21,20 @@ section.contact-wrapper .contact-info-item-wrap .contact-info-item {
 
 section.contact-wrapper .contact-info-item-wrap .contact-info-item:hover {
   background: var(--white);
-  box-shadow: 0 10px 15px 0 rgba(0, 0, 0, 0.1);
+  box-shadow: 0 15px 25px 0 rgba(241, 11, 11, 0.1);
   border-top: 4px solid var(--primary-red);
+  animation: changeColor 1500ms forwards ease;
+}
+
+@keyframes changeColor {
+  from {
+    border-top: 4px solid var(--primary-red);
+    box-shadow: 0 15px 25px 0 rgba(241, 11, 11, 0.1);
+  }
+  to {
+    border-top: 4px solid #228c22;
+    box-shadow: 0 15px 25px 0 rgba(34, 140, 34, 0.1);
+  }
 }
 
 section.contact-wrapper .contact-info-item-wrap .contact-info-item i {
@@ -32,7 +44,8 @@ section.contact-wrapper .contact-info-item-wrap .contact-info-item i {
 }
 
 section.contact-wrapper .contact-info-item-wrap .contact-info-item:hover i {
-  color: var(--primary-red);
+  transition-delay: 500ms;
+  color: #228c22;
 }
 
 section.contact-wrapper .contact-info-item-wrap .contact-info-item h5 {
@@ -45,7 +58,8 @@ section.contact-wrapper .contact-info-item-wrap .contact-info-item h5 {
 }
 
 section.contact-wrapper .contact-info-item-wrap .contact-info-item:hover h5 {
-  color: var(--primary-red);
+  transition-delay: 500ms;
+  color: var(--teal);
 }
 
 section.contact-wrapper .contact-info-item-wrap .contact-info-item h4 {

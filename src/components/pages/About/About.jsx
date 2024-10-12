@@ -16,7 +16,7 @@ import values from "../../../images/values.jpg";
 function About() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `About Us - Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
+    document.title = `About Us - Fish2shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2shark Inc., Ontario, CA`;
   }, []);
   return (
     <section className="about-wrapper common-wrapper">

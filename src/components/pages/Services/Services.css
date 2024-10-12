@@ -54,10 +54,26 @@ section.services-wrapper .services-list-wrap .serv-list-item {
   border-top: 4px solid transparent;
 }
 
+section.services-wrapper .services-list-wrap .serv-list-item.highlighted {
+  min-height: auto;
+}
+
 section.services-wrapper .services-list-wrap .serv-list-item:hover {
   background: var(--white);
   box-shadow: 0 15px 25px 0 rgba(241, 11, 11, 0.2);
   border-top: 4px solid var(--primary-red);
+  animation: changeColor 1500ms forwards ease;
+}
+
+@keyframes changeColor {
+  from {
+    border-top: 4px solid var(--primary-red);
+    box-shadow: 0 15px 25px 0 rgba(241, 11, 11, 0.2);
+  }
+  to {
+    border-top: 4px solid #228c22;
+    box-shadow: 0 15px 25px 0 rgba(34, 140, 34, 0.2);
+  }
 }
 
 section.services-wrapper .services-list-wrap .serv-list-head {
@@ -86,7 +102,18 @@ section.services-wrapper .services-list-wrap .serv-list-head .serv-icon {
 
 section.services-wrapper .services-list-wrap .serv-list-item:hover .serv-icon {
   top: -2rem;
+  background: var(--red);
+  /* animation: changeIconColor 1500ms forwards ease; */
 }
+/* 
+@keyframes changeIconColor {
+  from {
+    background: var(--red);
+  }
+  to {
+    background: #228c22;
+  }
+} */
 
 section.services-wrapper .services-list-wrap .serv-list-item .serv-icon i {
   color: var(--white);
@@ -107,6 +134,16 @@ section.services-wrapper .services-list-wrap .serv-list-head h3 {
 
 section.services-wrapper .services-list-wrap .serv-list-item:hover h3 {
   color: var(--primary-red);
+  animation: changeTextColor 1500ms forwards ease;
+}
+
+@keyframes changeTextColor {
+  from {
+    color: var(--primary-red);
+  }
+  to {
+    color: #228c22;
+  }
 }
 
 section.services-wrapper .services-list-wrap .serv-list-head h4 {
@@ -163,6 +200,16 @@ section.services-wrapper
 
 section.services-wrapper .services-list-wrap .serv-list-item:hover .sr-rt-item {
   background: #ffebeb;
+  animation: changeBgColor 1500ms forwards ease;
+}
+
+@keyframes changeBgColor {
+  from {
+    background: #ffebeb;
+  }
+  to {
+    background: rgba(34, 140, 34,0.1);
+  }
 }
 
 section.services-wrapper
@@ -188,6 +235,24 @@ section.services-wrapper
   font-size: var(--font-16);
   color: var(--primary-red);
   margin: 0;
+}
+
+section.services-wrapper
+  .services-list-wrap
+  .serv-list-item:hover
+  .sr-rt-item
+  h4 {
+  color: var(--primary-red);
+  animation: changePriceColor 1500ms forwards ease;
+}
+
+@keyframes changePriceColor {
+  from {
+    color: var(--primary-red);
+  }
+  to {
+    color: #228c22;
+  }
 }
 
 section.services-wrapper

@@ -35,6 +35,11 @@
   src: url("./fonts/DMSans/DMSans-Black.ttf");
 }
 
+@font-face {
+  font-family: "Alata-Regular";
+  src: url("./fonts/Alata-Regular.ttf");
+}
+
 /* End of Font Imports */
 
 /* Root */
@@ -48,6 +53,7 @@
   --fbold: "DMSans-Bold";
   --fextrabold: "DMSans-ExtraBold";
   --fblack: "DMSans-Black";
+  --freg: "Alata-Regular";
   /* Font Size */
   --font-10: 1rem;
   --font-12: 1.2rem;

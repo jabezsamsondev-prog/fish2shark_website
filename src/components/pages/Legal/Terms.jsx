@@ -18,7 +18,7 @@ function Terms({ toggle }) {
         </h2>
         <p>
           These terms and conditions outline the rules and regulations for the
-          use of <span className="highlight">Fish2Shark</span>'s Website,
+          use of <span className="highlight">Fish2shark</span>'s Website,
           located at{" "}
           <a
             href="https://www.fish2shark.com"
@@ -28,7 +28,7 @@ function Terms({ toggle }) {
             www.fish2shark.com.{" "}
           </a>
           By accessing this website we assume you accept these terms and
-          conditions. Do not continue to use Fish2Shark if you do not agree to
+          conditions. Do not continue to use Fish2shark if you do not agree to
           take all of the terms and conditions stated on this page. The
           following terminology applies to these Terms and Conditions, Privacy
           Statement and Disclaimer Notice and all Agreements: "Client", "You"
@@ -47,8 +47,8 @@ function Terms({ toggle }) {
         </p>
         <h5>Cookies</h5>
         <p>
-          We employ the use of cookies. By accessing Fish2Shark, you agreed to
-          use cookies in agreement with the Fish2Shark's Privacy Policy. <br />
+          We employ the use of cookies. By accessing Fish2shark, you agreed to
+          use cookies in agreement with the Fish2shark's Privacy Policy. <br />
           Most interactive websites use cookies to let us retrieve the user’s
           details for each visit. Cookies are used by our website to enable the
           functionality of certain areas to make it easier for people visiting
@@ -57,31 +57,31 @@ function Terms({ toggle }) {
         </p>
         <h5>License</h5>
         <p>
-          Unless otherwise stated, Fish2Shark and/or its licensors own the
-          intellectual property rights for all material on Fish2Shark. All
+          Unless otherwise stated, Fish2shark and/or its licensors own the
+          intellectual property rights for all material on Fish2shark. All
           intellectual property rights are reserved. You may access this from
-          Fish2Shark for your own personal use subjected to restrictions set in
+          Fish2shark for your own personal use subjected to restrictions set in
           these terms and conditions.
         </p>
         <span>You must not:</span>
         <ul>
-          <li>Republish material from Fish2Shark</li>
-          <li>Sell, rent or sub-license material from Fish2Shark</li>
-          <li>Reproduce, duplicate or copy material from Fish2Shark</li>
-          <li>Redistribute content from Fish2Shark</li>
+          <li>Republish material from Fish2shark</li>
+          <li>Sell, rent or sub-license material from Fish2shark</li>
+          <li>Reproduce, duplicate or copy material from Fish2shark</li>
+          <li>Redistribute content from Fish2shark</li>
         </ul>
         <p>
           This Agreement shall begin on the date hereof. Parts of this website
           offer an opportunity for users to post and exchange opinions and
-          information in certain areas of the website. Fish2Shark does not
+          information in certain areas of the website. Fish2shark does not
           filter, edit, publish or review Comments prior to their presence on
           the website. Comments do not reflect the views and opinions of
-          Fish2Shark, its agents and/or affiliates. Comments reflect the views
+          Fish2shark, its agents and/or affiliates. Comments reflect the views
           and opinions of the person who post their views and opinions. To the
-          extent permitted by applicable laws, Fish2Shark shall not be liable
+          extent permitted by applicable laws, Fish2shark shall not be liable
           for the Comments or for any liability, damages or expenses caused
           and/or suffered as a result of any use of and/or posting of and/or
-          appearance of the Comments on this website. Fish2Shark reserves the
+          appearance of the Comments on this website. Fish2shark reserves the
           right to monitor all Comments and to remove any Comments which can be
           considered inappropriate, offensive or causes breach of these Terms
           and Conditions.
@@ -108,7 +108,7 @@ function Terms({ toggle }) {
           </li>
         </ul>
         <p>
-          You hereby grant Fish2Shark a non-exclusive license to use, reproduce,
+          You hereby grant Fish2shark a non-exclusive license to use, reproduce,
           edit and authorize others to use, reproduce and edit any of your
           Comments in any and all forms, formats or media.
         </p>
@@ -157,7 +157,7 @@ function Terms({ toggle }) {
           that: (a) the link would not make us look unfavorably to ourselves or
           to our accredited businesses; (b) the organization does not have any
           negative records with us; (c) the benefit to us from the visibility of
-          the hyperlink compensates the absence of Fish2Shark; and (d) the link
+          the hyperlink compensates the absence of Fish2shark; and (d) the link
           is in the context of general resource information.
         </p>
         <p>
@@ -169,7 +169,7 @@ function Terms({ toggle }) {
         <p>
           If you are one of the organizations listed in paragraph 2 above and
           are interested in linking to our website, you must inform us by
-          sending an e-mail to Fish2Shark. Please include your name, your
+          sending an e-mail to Fish2shark. Please include your name, your
           organization name, contact information as well as the URL of your
           site, a list of any URLs from which you intend to link to our Website,
           and a list of the URLs on our site to which you would like to link.
@@ -188,7 +188,7 @@ function Terms({ toggle }) {
           </li>
         </ul>
         <p>
-          No use of Fish2Shark's logo or other artwork will be allowed for
+          No use of Fish2shark's logo or other artwork will be allowed for
           linking absent a trademark license agreement.
         </p>
         <h5>iFrames</h5>
@@ -281,7 +281,7 @@ function Terms({ toggle }) {
         <hr />
         <p>
           You can contact us via email at{" "}
-          <span className="highlight">biz@fish2shark.com</span> for any futher
+          <span className="highlight">support@fish2shark.com</span> for any futher
           queries or clarifications.
         </p>
       </div>

@@ -14,7 +14,7 @@ import whatsappIcon from "../../../images/whatsapp.svg";
 function Contact() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = `Contact Us - Fish2Shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2Shark Inc., Ontario, CA`;
+    document.title = `Contact Us - Fish2shark - Canada's Favourite Marketing Agency | The Ultimate Business Solution for your Dream Business | Fish2shark Inc., Ontario, CA`;
   }, []);
 
   return (
@@ -46,14 +46,14 @@ function Contact() {
                 </Col>
                 <Col sm="12" lg="6" md="6">
                   <a
-                    href="mailto:biz@fish2shark.com"
+                    href="mailto:support@fish2shark.com"
                     rel="noreferrer noopener"
                     target="_blank"
                   >
                     <div className="contact-info-item">
                       <i class="bx bxs-envelope"></i>
                       <h5>Email us</h5>
-                      <h4>biz@fish2shark.com</h4>
+                      <h4>support@fish2shark.com</h4>
                     </div>
                   </a>
                 </Col>
@@ -109,7 +109,7 @@ function Contact() {
         allowfullscreen=""
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
-        title="Fish2Shark Location"
+        title="Fish2shark Location"
         className="map-wrap"
       ></iframe>
       <div className="container">

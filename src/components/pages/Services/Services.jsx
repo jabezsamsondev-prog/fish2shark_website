@@ -8,6 +8,7 @@ import "./Services.css";
 // Image Imports
 
 import servicesImg from "../../../images/services.jpg";
+import audio_bg from "../../../images/audio_bg.jpg";
 
 // End of Image Imports
 
@@ -239,6 +240,38 @@ function Services() {
               </div>
             </Col>
           </Row>
+        </div>
+        <div className="services-added-section">
+          <div className="container">
+            <div className="rental-audio-wrap">
+              <Row>
+                <Col sm="12" lg="6" md="6">
+                  <div className="radw-content">
+                    <h3>Audio Equipment and Speaker Rentals</h3>
+                    <h4>
+                      We provide Audio Equipment and Speaker Rental for any
+                      occasion or business need.
+                    </h4>
+                    <ul className="radw-list">
+                      <li>Wedding</li>
+                      <li>Church Services</li>
+                      <li>Birthday Party</li>
+                      <li>Light Music</li>
+                      <li>P.A System</li>
+                      <li>Live Mixing</li>
+                      <li>Recording</li>
+                      <li>DJ Events</li>
+                    </ul>
+                  </div>
+                </Col>
+                <Col sm="12" lg="6" md="6">
+                  <div className="radw-image">
+                    <img src={audio_bg} alt="Rental" />
+                  </div>
+                </Col>
+              </Row>
+            </div>
+          </div>
         </div>
         <div className="services-list-wrap">
           <Row>

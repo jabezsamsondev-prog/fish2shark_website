@@ -10,6 +10,7 @@ import About from "./components/pages/About/About";
 import Contact from "./components/pages/Contact/Contact";
 import Services from "./components/pages/Services/Services";
 import Careers from "./components/pages/Careers/Careers";
+import HomeSecurity from "./components/pages/HomeSecurity/HomeSecurity";
 
 // Common Components
 
@@ -41,6 +42,7 @@ function App() {
           <Route exact path="/contact" element={<Contact />} />
           <Route exact path="/services" element={<Services />} />
           <Route exact path="/careers" element={<Careers />} />
+          <Route exact path="/homesecurity" element={<HomeSecurity />} />
           <Route exact path="/legal" element={<Legal />} />
           <Route exact path="*" element={<PageNotFound />} />
         </Routes>

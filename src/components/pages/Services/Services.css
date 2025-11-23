@@ -208,7 +208,7 @@ section.services-wrapper .services-list-wrap .serv-list-item:hover .sr-rt-item {
     background: #ffebeb;
   }
   to {
-    background: rgba(34, 140, 34,0.1);
+    background: rgba(34, 140, 34, 0.1);
   }
 }
 
@@ -266,6 +266,82 @@ section.services-wrapper
   color: var(--primary-blue);
 }
 
+.services-added-section {
+  position: relative;
+  padding: 2.5rem;
+  background-color: var(--light-f5);
+  border-radius: 16px;
+  margin: 3rem 0 1rem;
+  background: url("../../../images/audio_bg_back.jpg");
+  background-size: cover;
+  background-position: center center;
+  overflow: hidden;
+}
+
+.services-added-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(26, 33, 52, 0.65);
+}
+
+.services-added-section .rental-audio-wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.services-added-section .rental-audio-wrap .radw-content {
+  padding: 2rem 2rem 0 0;
+}
+
+.services-added-section .rental-audio-wrap .radw-content h3 {
+  font-family: var(--fsemibold);
+  font-size: var(--font-28);
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+.services-added-section .rental-audio-wrap .radw-content h4 {
+  font-size: var(--font-16);
+  margin-bottom: 1rem;
+  color: var(--white);
+}
+
+.services-added-section .rental-audio-wrap .radw-image img {
+  max-width: 100%;
+  border-radius: 16px;
+}
+
+.services-added-section .rental-audio-wrap ul.radw-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 0;
+  margin: 3rem 0 0;
+  list-style-type: none;
+}
+
+ul.radw-list li {
+  font-family: var(--fsemibold);
+  font-size: var(--font-18);
+  padding: 1rem;
+  background: var(--white);
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.1);
+  transform: perspective(1000px) scale3d(1, 1, 1) translateY(0);
+  transition: transform 250ms ease-out;
+  cursor: pointer;
+}
+
+ul.radw-list li:hover {
+  transform: perspective(1000px) scale3d(1.03, 1.03, 1.03) translateY(-3px);
+}
+
 /***** END OF SERVICES *****/
 
 /***** MEDIA QUERIES  *****/
@@ -299,6 +375,27 @@ section.services-wrapper
     font-size: var(--font-16);
     max-width: 100%;
     margin: 4.5rem 0 2.5rem;
+  }
+  .services-added-section {
+    padding: 2.5rem 1.5rem;
+  }
+  .services-added-section .rental-audio-wrap .radw-content {
+    padding: 1rem 0;
+  }
+  .services-added-section .rental-audio-wrap .radw-content h3 {
+    font-size: var(--font-20);
+  }
+  .services-added-section .rental-audio-wrap .radw-content h4 {
+    font-size: var(--font-14);
+  }
+  .services-added-section .rental-audio-wrap ul.radw-list {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .services-added-section .rental-audio-wrap ul.radw-list li {
+    font-size: var(--font-14);
+    padding: 0.75rem;
   }
 }
 

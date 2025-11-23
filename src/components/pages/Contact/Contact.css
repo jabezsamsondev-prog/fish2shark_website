@@ -59,7 +59,7 @@ section.contact-wrapper .contact-info-item-wrap .contact-info-item h5 {
 
 section.contact-wrapper .contact-info-item-wrap .contact-info-item:hover h5 {
   transition-delay: 500ms;
-  color: var(--teal);
+  color: #228c22;
 }
 
 section.contact-wrapper .contact-info-item-wrap .contact-info-item h4 {

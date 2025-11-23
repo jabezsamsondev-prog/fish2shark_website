@@ -72,17 +72,14 @@ function Contact() {
                 </Col>
                 <Col sm="12" lg="6" md="6">
                   <a
-                    href="https://maps.app.goo.gl/cbUV9XK2V1iqcpC4A"
+                    href="https://maps.app.goo.gl/1DacZhJBU39p9W3z9"
                     rel="noreferrer noopener"
                     target="_blank"
                   >
                     <div className="contact-info-item">
                       <i class="bx bxs-map"></i>
                       <h5>Locate us</h5>
-                      <h4>
-                        99, Pond Mills Road, London, <br /> Ontario, Canada N5Z
-                        0B4
-                      </h4>
+                      <h4>London, Ontario, Canada</h4>
                     </div>
                   </a>
                 </Col>
@@ -102,7 +99,7 @@ function Contact() {
         </Row>
       </div>
       <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2919.3913366940906!2d-81.2070557239968!3d42.970029471142716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882ef347d01531cf%3A0x5cb17a276e3a7b2e!2s99%20Pond%20Mills%20Rd%2C%20London%2C%20ON%20N5Z%203X3%2C%20Canada!5e0!3m2!1sen!2sin!4v1710269729541!5m2!1sen!2sin"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d186905.6352509166!2d-81.413428640786!3d42.94876278732773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882ef20ea88d9b0b%3A0x28c7d7699a056b95!2sLondon%2C%20ON%2C%20Canada!5e0!3m2!1sen!2sin!4v1748920227639!5m2!1sen!2sin"
         width={"100%"}
         height={"350"}
         style={{ border: "0" }}

@@ -3,6 +3,7 @@
 section.home-wrapper {
   position: relative;
   z-index: 1;
+  /* padding: calc(9rem + 3rem) 0 6rem; */
   padding: 12.5% 0 6rem;
   background-image: linear-gradient(
       to right,
@@ -12,6 +13,7 @@ section.home-wrapper {
     url("../../../images/herobg.jpg");
   background-size: 110%;
   background-repeat: no-repeat;
+  /* background-position: left -100%; */
   isolation: isolate;
   overflow: hidden;
 }
@@ -44,13 +46,13 @@ section.home-wrapper .home-wrapper-video-overlay {
 
 section.home-wrapper .text-content {
   position: relative;
-  padding: 0 0 0 0.5rem;
+  padding: 3rem 0.5rem;
   isolation: isolate;
 }
 
 section.home-wrapper .text-content h1 {
   font-family: var(--fextrabold);
-  font-size: 3.75rem;
+  font-size: 3rem;
   color: var(--white);
   letter-spacing: 0.02rem;
   margin: 1rem 0;
@@ -84,6 +86,76 @@ section.home-wrapper
   span.typed-cursor {
   background: none;
   color: var(--white);
+}
+
+/* Home Security */
+
+.home-security-banner {
+  padding: 3rem 2rem;
+  border: 1px solid var(--white);
+  border-radius: 0 0 16px 16px;
+  background: linear-gradient(
+    to right,
+    rgba(5, 10, 24, 0.98) 30%,
+    rgba(0, 21, 79, 0.9)
+  );
+  color: var(--white);
+}
+
+.home-security-banner .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-security-banner .hsb-left {
+  width: 70%;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.home-security-banner img {
+  width: 7rem;
+}
+
+.home-security-banner span {
+  font-family: var(--fmedium);
+  font-size: var(--font-12);
+}
+
+.home-security-banner h4 {
+  font-family: var(--fbold);
+  font-size: var(--font-24);
+  color: var(--neon);
+}
+
+.home-security-banner h6 {
+  font-family: var(--fregular);
+  font-size: var(--font-16);
+}
+
+.home-security-banner .hsb-right {
+  width: 30%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.home-security-banner .hsb-right button {
+  font-family: var(--fsemibold);
+  font-size: var(--font-16);
+  border-radius: 3rem;
+  padding: 0.75rem 3rem;
+  border: 1px solid var(--white);
+  outline: none;
+  background: none;
+  color: var(--white);
+  transition: 200ms ease;
+}
+
+.home-security-banner .hsb-right button:hover {
+  background: var(--white);
+  color: var(--black-21);
 }
 
 section.home-wrapper .text-content h6 {
@@ -341,7 +413,7 @@ section.home-wrapper
 }
 
 section.home-wrapper section.services-wrap .serv-item-wrap {
-  padding: 3rem 0;
+  padding: 6rem 0;
 }
 
 section.home-wrapper section.services-wrap .serv-item-wrap .serv-item {

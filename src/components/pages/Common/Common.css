@@ -347,7 +347,7 @@ header.header .right-contact-options .home-contact-btn img {
 
 section.floating-menu {
   position: fixed;
-  top: 30%;
+  top: 40%;
   left: 1rem;
   z-index: 99;
 }

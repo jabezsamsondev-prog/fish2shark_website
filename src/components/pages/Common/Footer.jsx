@@ -86,8 +86,8 @@ function Footer() {
                 <h5>Fish2shark Inc.</h5>
                 <p>
                   We are a Marketing Agency based out of Ontario, Canada
-                  offering a plethora of offline and online marketing solutions for your
-                  business.
+                  offering a plethora of offline and online marketing solutions
+                  for your business.
                 </p>
               </div>
               {/* <h4>CONTACT INFO</h4> */}
@@ -114,15 +114,12 @@ function Footer() {
                 </li>
                 <li>
                   <a
-                    href="https://maps.app.goo.gl/cbUV9XK2V1iqcpC4A"
+                    href="https://maps.app.goo.gl/1DacZhJBU39p9W3z9"
                     rel="noreferrer noopener"
                     target="_blank"
                   >
                     <i class="bx bxs-map-pin"></i>
-                    <h6>
-                      99, Pond Mills Road, London, <br /> Ontario, Canada N5Z
-                      0B4
-                    </h6>
+                    <h6>London, Ontario, Canada</h6>
                   </a>
                 </li>
               </ul>

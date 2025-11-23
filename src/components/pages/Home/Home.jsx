@@ -12,6 +12,7 @@ import aboutHome from "../../../images/about-home.jpg";
 import wcu_affordable from "../../../images/wcu_affordable.jpg";
 import wcu_experienced from "../../../images/wcu_experienced.jpg";
 import wcu_personalized from "../../../images/wcu_personalized.jpg";
+import home_security from "../../../images/home_security.gif";
 import wcu_customer from "../../../images/wcu_customer.jpg";
 import whatsappIcon from "../../../images/whatsapp.svg";
 import consulting from "../../../images/consulting.gif";
@@ -95,6 +96,25 @@ function Home() {
     <main>
       <section className="home-wrapper">
         <div className="container">
+          {/* Home Security */}
+          {/* <div className="home-security-banner">
+            <div className="container">
+              <div className="hsb-left">
+                <img src={home_security} alt="Home Security" />
+                <div className="hsb-text">
+                  <span>Introducing</span>
+                  <h4>Fish2shark Home Security Services</h4>
+                  <h6>Patrol Services for your Neighborhood</h6>
+                </div>
+              </div>
+              <div className="hsb-right">
+                <Link to="/homesecurity">
+                  <button>Know more</button>
+                </Link>
+              </div>
+            </div>
+          </div> */}
+          {/* End of Home Security */}
           <Row>
             <Col sm="12" lg="8" md="8">
               <div className="text-content">
@@ -360,8 +380,8 @@ function Home() {
         <div className="container">
           <div className="rating-text">
             <h2>
-              We have over 300 happy clients and look what they have rated
-              us on average
+              We have over 300 happy clients and look what they have rated us on
+              average
             </h2>
             <h5>
               <img src={star_icon} alt="Star" />
